@@ -28063,4 +28063,15 @@
 <tr><td>INDIGO HOLDING PTE. LTD.</td><td>Programme Coordinator</td><td>D15 Joo Chiat</td><td>2026-11-29</td></tr>
 <tr><td>DLA Piper</td><td>Admin Assistant</td><td>Marina</td><td>2026-11-29</td></tr>
 <tr><td>AN ENGINEERING PTE. LTD.</td><td>ADMIN ASSISTANT</td><td>Little India</td><td>2026-11-29</td></tr>
+<tr><td>GENERATION: YOU EMPLOYED, SINGAPORE LTD.</td><td>Marketing and Recruitment Intern</td><td>Islandwide</td><td>2026-11-30</td></tr>
+<tr><td>BANK OF COMMUNICATIONS CO., LTD</td><td>Graduate Officer, IT</td><td>Golden Mile</td><td>2026-11-30</td></tr>
+<tr><td>ELMAZ GROUP PTE. LTD.</td><td>IT Support Engineer (Infocomm & AV)</td><td>Singapore</td><td>2026-11-30</td></tr>
+<tr><td>II-VI 2</td><td>Intern, Business Intelligence</td><td>Singapore</td><td>2026-11-30</td></tr>
+<tr><td>CapitaLand</td><td>Intern, Product Management (data Analyst) (jan-jul 2027 / Mar-aug 2027)</td><td>Central Singapore</td><td>2026-11-30</td></tr>
+<tr><td>LAM RESEARCH SINGAPORE PTE LTD</td><td>Data Scientist</td><td>Singapore</td><td>2026-11-30</td></tr>
+<tr><td>PERSONNEL LINK JOBHUB PTE. LTD.</td><td>Regional Business Consultant/Engineer - Up to $4250 (Fresh graduate)</td><td>Islandwide</td><td>2026-11-30</td></tr>
+<tr><td>ARS ENGINEERING AND CONSTRUCTION PTE. LTD.</td><td>Accenting</td><td>Little India</td><td>2026-11-30</td></tr>
+<tr><td>NEXTBEAT SINGAPORE PTE. LTD.</td><td>Registered Nurse (Orthopaedic clinic)</td><td>Islandwide</td><td>2026-11-30</td></tr>
+<tr><td>TMVC SINGAPORE PTE LTD</td><td>Registered Nurse</td><td>Singapore</td><td>2026-11-30</td></tr>
+<tr><td>JUST OIL & GRAIN PTE LTD</td><td>Operations Assistant (Fluent in Spoken & Written Mandarin)</td><td>Marina</td><td>2026-11-30</td></tr>
 </table>

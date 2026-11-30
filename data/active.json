@@ -1,7 +1,13 @@
 {
- "asOf": "2026-11-29",
- "count": 940,
+ "asOf": "2026-11-30",
+ "count": 936,
  "jobs": {
+  "4dc13836740a8607708c615be6246518": {
+   "id": "4dc13836740a8607708c615be6246518",
+   "company": "CMC MARKETS",
+   "role": "Marketing Intern",
+   "location": "Singapore"
+  },
   "b4ae891c89308b7dd46d39ead48570bf": {
    "id": "b4ae891c89308b7dd46d39ead48570bf",
    "company": "Roche",
@@ -474,12 +480,6 @@
    "id": "5803d32b6e9cbec1",
    "company": "GENERATION: YOU EMPLOYED, SINGAPORE LTD.",
    "role": "Employer Engagement and Placements Intern",
-   "location": "Islandwide"
-  },
-  "028f0712769bca3a": {
-   "id": "028f0712769bca3a",
-   "company": "GENERATION: YOU EMPLOYED, SINGAPORE LTD.",
-   "role": "Marketing and Recruitment Intern",
    "location": "Islandwide"
   },
   "7575533974629fbf": {
@@ -1208,12 +1208,6 @@
    "role": "Ops Support Executive, Euc & Svc Desk (ignite Ite Graduate Programme) Apply Now »",
    "location": "Singapore"
   },
-  "71b68320038aa16a": {
-   "id": "71b68320038aa16a",
-   "company": "BANK OF COMMUNICATIONS CO., LTD",
-   "role": "Graduate Officer, IT",
-   "location": "Golden Mile"
-  },
   "8ef95b966d7779d3f81144d2d4f8d735": {
    "id": "8ef95b966d7779d3f81144d2d4f8d735",
    "company": "Google",
@@ -1260,6 +1254,12 @@
    "id": "70302fa62ed8fb50",
    "company": "E3N SECURITY PTE. LTD.",
    "role": "IT Support Technician",
+   "location": "Singapore"
+  },
+  "24495f3008ec8853": {
+   "id": "24495f3008ec8853",
+   "company": "LGA TELECOM PTE LTD",
+   "role": "Technical Support / Service Desk Executive",
    "location": "Singapore"
   },
   "ca67f6906eed1b0c": {
@@ -1688,12 +1688,6 @@
    "role": "IT HelpDesk Support",
    "location": "D25 Kranji"
   },
-  "371ae26deefca9d8": {
-   "id": "371ae26deefca9d8",
-   "company": "ELMAZ GROUP PTE. LTD.",
-   "role": "IT Support Engineer (Infocomm & AV)",
-   "location": "Singapore"
-  },
   "a5cc48a2faa11d0d9a06bbc39b3dad9f": {
    "id": "a5cc48a2faa11d0d9a06bbc39b3dad9f",
    "company": "Micron Technology",
@@ -1946,18 +1940,6 @@
    "role": "Intern- Quality Associate Lab And Data Analyst",
    "location": "Singapore"
   },
-  "92cfca77113cd430506bc7f887b14235": {
-   "id": "92cfca77113cd430506bc7f887b14235",
-   "company": "II-VI 2",
-   "role": "Intern, Business Intelligence",
-   "location": "Singapore"
-  },
-  "f5f9b09e1394edddb0af80edffb1f971": {
-   "id": "f5f9b09e1394edddb0af80edffb1f971",
-   "company": "CapitaLand",
-   "role": "Intern, Product Management (data Analyst) (jan-jul 2027 / Mar-aug 2027)",
-   "location": "Central Singapore"
-  },
   "2d9d289a6c604eae2a120a102803b238": {
    "id": "2d9d289a6c604eae2a120a102803b238",
    "company": "SEA",
@@ -2166,6 +2148,12 @@
    "id": "4c6507da25cfbe2c070f8118c56fa3ba",
    "company": "TikTok Shop",
    "role": "LLM & Agent Algorithm Graduate (Search) - 2027 Start (PhD)",
+   "location": "Singapore"
+  },
+  "05b7ad5b3761bb9132342b6b38622059": {
+   "id": "05b7ad5b3761bb9132342b6b38622059",
+   "company": "Singapore Health Services Pte Ltd",
+   "role": "Data Analyst (dmoat)",
    "location": "Singapore"
   },
   "17d4bb2d9a9d1f1248708e8c44dcd69b": {
@@ -2640,12 +2628,6 @@
    "id": "ca56bd11b3e560d26cd40c0282d7cfc0",
    "company": "Amazon",
    "role": "Snr AI Strategist, Generative AI Innovation Center, Quick Deployment Engineering - QDE",
-   "location": "Singapore"
-  },
-  "202a7166f0becd73": {
-   "id": "202a7166f0becd73",
-   "company": "LAM RESEARCH SINGAPORE PTE LTD",
-   "role": "Data Scientist",
    "location": "Singapore"
   },
   "4348998c17f33e22": {
@@ -3236,11 +3218,11 @@
    "role": "PeopleSoft Consultant, Campus Solution (Education, East)",
    "location": "Singapore"
   },
-  "2cca0dff82b508d3": {
-   "id": "2cca0dff82b508d3",
-   "company": "PERSONNEL LINK JOBHUB PTE. LTD.",
-   "role": "Regional Business Consultant/Engineer - Up to $4250 (Fresh graduate)",
-   "location": "Islandwide"
+  "5627e9adda403ab53030bf604058a9ae": {
+   "id": "5627e9adda403ab53030bf604058a9ae",
+   "company": "CMC Markets",
+   "role": "Business Operations Analyst",
+   "location": "Singapore"
   },
   "81be54da0e6c95dd95d1757f0b33b84a": {
    "id": "81be54da0e6c95dd95d1757f0b33b84a",
@@ -3716,11 +3698,11 @@
    "role": "Accounts Assistant",
    "location": "Singapore"
   },
-  "6359990af581ee41": {
-   "id": "6359990af581ee41",
-   "company": "ARS ENGINEERING AND CONSTRUCTION PTE. LTD.",
-   "role": "Accenting",
-   "location": "Little India"
+  "2330ceb881c50ee0cd024f426e70ddd3": {
+   "id": "2330ceb881c50ee0cd024f426e70ddd3",
+   "company": "Ren Ci Hospital",
+   "role": "Physiotherapist (locum)",
+   "location": "Singapore"
   },
   "e10e5e075ffecb5517c083fb0057c1a8": {
    "id": "e10e5e075ffecb5517c083fb0057c1a8",
@@ -3775,6 +3757,12 @@
    "company": "THE SUPREME HR ADVISORY PTE. LTD.",
    "role": "Clinic / Staff Nurse / Training Provided / SNB / 5.5 Days / Office Hours / Up To $3.7K - 4461",
    "location": "Islandwide"
+  },
+  "54ee0030e2d0a4bf": {
+   "id": "54ee0030e2d0a4bf",
+   "company": "RECRUITPEDIA PTE. LTD.",
+   "role": "Registered Nurse (No experience needed)",
+   "location": "D01 Marina"
   },
   "f9301ad47d7f51e6": {
    "id": "f9301ad47d7f51e6",
@@ -4189,18 +4177,6 @@
    "company": "RECRUIT EXPRESS PTE LTD",
    "role": "Locum Radiology Staff Nurse ($28/hr / 5.5 days office hours) #HGN",
    "location": "Islandwide"
-  },
-  "5d437d2a6ad582e6": {
-   "id": "5d437d2a6ad582e6",
-   "company": "NEXTBEAT SINGAPORE PTE. LTD.",
-   "role": "Registered Nurse (Orthopaedic clinic)",
-   "location": "Islandwide"
-  },
-  "97e5af326c693b57": {
-   "id": "97e5af326c693b57",
-   "company": "TMVC SINGAPORE PTE LTD",
-   "role": "Registered Nurse",
-   "location": "Singapore"
   },
   "85f70a951c9f1d2c2b3bba03d93d07cc": {
    "id": "85f70a951c9f1d2c2b3bba03d93d07cc",
@@ -5420,6 +5396,12 @@
    "role": "🦋 Events & Promotions Associate [Personal development]",
    "location": "Singapore"
   },
+  "b38e5d3caf3e82b3": {
+   "id": "b38e5d3caf3e82b3",
+   "company": "CALL LADE LOGISTICS PRIVATE LIMITED",
+   "role": "Safety Coordinator",
+   "location": "D05 Pasir Panjang"
+  },
   "2dd7549829e05d0c": {
    "id": "2dd7549829e05d0c",
    "company": "RECRUIT EXPRESS PTE LTD",
@@ -5635,12 +5617,6 @@
    "company": "ZEN CAREER PTE. LTD.",
    "role": "Logistic Assistant (Fast Hire) No experience needed",
    "location": "Islandwide +1"
-  },
-  "502713b3df5d4b62": {
-   "id": "502713b3df5d4b62",
-   "company": "JUST OIL & GRAIN PTE LTD",
-   "role": "Operations Assistant (Fluent in Spoken & Written Mandarin)",
-   "location": "Marina"
   }
  }
 }
