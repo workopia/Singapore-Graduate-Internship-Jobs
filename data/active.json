@@ -1,11 +1,137 @@
 {
- "asOf": "2026-12-01",
- "count": 935,
+ "asOf": "2026-12-02",
+ "count": 934,
  "jobs": {
+  "b19376ca87057727fa243819eb304bed": {
+   "id": "b19376ca87057727fa243819eb304bed",
+   "company": "ABB Ltd",
+   "role": "Training Centre Intern",
+   "location": "Central Singapore +1"
+  },
+  "549211a7e1702c2444fcb84279e4a861": {
+   "id": "549211a7e1702c2444fcb84279e4a861",
+   "company": "Zurich Insurance Company Ltd",
+   "role": "Underwriting Services Intern",
+   "location": "Singapore"
+  },
+  "079d38c874b56c314c32597a0218834d": {
+   "id": "079d38c874b56c314c32597a0218834d",
+   "company": "Siemens AG",
+   "role": "Marketing Intern",
+   "location": "Singapore - Central +1"
+  },
+  "0ba63ee71006bd1cc8c2620ed8e096ea": {
+   "id": "0ba63ee71006bd1cc8c2620ed8e096ea",
+   "company": "Grab",
+   "role": "Intern, Driver Operations",
+   "location": "Singapore"
+  },
+  "ce4ad7ab7c8bae0efdb0b0f63b1fb704": {
+   "id": "ce4ad7ab7c8bae0efdb0b0f63b1fb704",
+   "company": "Micron Technology",
+   "role": "Intern – Manufacturing Technician (wet Process)",
+   "location": "Singapore"
+  },
+  "6ab1d83cae44a4197887289d523c226f": {
+   "id": "6ab1d83cae44a4197887289d523c226f",
+   "company": "Micron Technology",
+   "role": "Intern - Advanced Packaging Technology Development Process Integration",
+   "location": "Singapore"
+  },
+  "401fc3ed78b81ec97d703dfda6809b61": {
+   "id": "401fc3ed78b81ec97d703dfda6809b61",
+   "company": "Micron Technology",
+   "role": "Intern - Change Management",
+   "location": "Singapore"
+  },
+  "9317ae27d6759a6d6d3998b2fcf1f5f6": {
+   "id": "9317ae27d6759a6d6d3998b2fcf1f5f6",
+   "company": "Micron Technology",
+   "role": "Intern - Hig Hbm Product & System Engineering, Media Health Manufacturing",
+   "location": "Singapore"
+  },
+  "9600a8bb380d9b278bd83d7b88c91872": {
+   "id": "9600a8bb380d9b278bd83d7b88c91872",
+   "company": "Micron Technology",
+   "role": "Intern - Hbm Manufacturing Data Analytics & Automation Technician",
+   "location": "Singapore"
+  },
+  "82473f45cc45230cdabbc5e49ffa692b": {
+   "id": "82473f45cc45230cdabbc5e49ffa692b",
+   "company": "Micron",
+   "role": "Intern - Advanced Packaging Technology Development Process Integration",
+   "location": "Fab 10a"
+  },
+  "352063bd0a663d157f5c5bc14efb09f3": {
+   "id": "352063bd0a663d157f5c5bc14efb09f3",
+   "company": "Micron",
+   "role": "Intern - Hbm Manufacturing Data Analytics & Automation Technician",
+   "location": "Singapore"
+  },
+  "f9f963486649075db4ef25c46c75bced": {
+   "id": "f9f963486649075db4ef25c46c75bced",
+   "company": "Micron Technology, Inc.",
+   "role": "Intern – Manufacturing Technician (wet Process)",
+   "location": "Fab 10N/X"
+  },
+  "f5262953ce7fda28cd852ecf4d63bc93": {
+   "id": "f5262953ce7fda28cd852ecf4d63bc93",
+   "company": "Micron",
+   "role": "Intern - Hig Hbm Product & System Engineering, Media Health Manufacturing",
+   "location": "Singapore"
+  },
+  "ed37ae1bd6f468ca05aa3b10554a403b": {
+   "id": "ed37ae1bd6f468ca05aa3b10554a403b",
+   "company": "Micron",
+   "role": "Intern - Change Management",
+   "location": "Singapore"
+  },
+  "78fcc93d40383c5c5dcd4b61901ca537": {
+   "id": "78fcc93d40383c5c5dcd4b61901ca537",
+   "company": "IKEA",
+   "role": "Intern, Ikea Singapore",
+   "location": "Singapore"
+  },
+  "f8a1e472cd221a2d562be9fc4d97e9a7": {
+   "id": "f8a1e472cd221a2d562be9fc4d97e9a7",
+   "company": "Valmont Industries, Inc",
+   "role": "Intern, Operational Design, Controls And Resilience",
+   "location": "Singapore"
+  },
+  "1c8577efa1f55d2469e3f519bb16b509": {
+   "id": "1c8577efa1f55d2469e3f519bb16b509",
+   "company": "Alianz Technology SE",
+   "role": "Intern, Marketing - Limited To 6 -8 Months",
+   "location": "Singapore"
+  },
   "db5905afa216d263aa9b41dae7d40d90": {
    "id": "db5905afa216d263aa9b41dae7d40d90",
    "company": "Publicis Sapient",
    "role": "Talent Transformation Intern",
+   "location": "Singapore"
+  },
+  "78ac1a997f26c6fc14dc09878bab2f3d": {
+   "id": "78ac1a997f26c6fc14dc09878bab2f3d",
+   "company": "IKEA Singapore (Ikano Retail)",
+   "role": "Intern, Ikea Singapore",
+   "location": "Singapore"
+  },
+  "401e792786dba2a830d7a0f3e3df7af4": {
+   "id": "401e792786dba2a830d7a0f3e3df7af4",
+   "company": "TikTok",
+   "role": "Marketplace Project Intern (gbs) - 2027 Start",
+   "location": "Singapore"
+  },
+  "a7866e5e23dbb3cd4f7e7da1cdf670e1": {
+   "id": "a7866e5e23dbb3cd4f7e7da1cdf670e1",
+   "company": "Allianz SE",
+   "role": "Intern, Distribution Allianz Ap - Limited To 6-12 Months",
+   "location": "Singapore"
+  },
+  "4b67dd6a152d77fed462292ff5f67501": {
+   "id": "4b67dd6a152d77fed462292ff5f67501",
+   "company": "Allianz Global Investors",
+   "role": "Intern, Institutional Business Sea - Limited To 6-12 Months",
    "location": "Singapore"
   },
   "d51877961faba4b5a851169c5bd66e1e": {
@@ -157,6 +283,36 @@
    "company": "United Overseas Bank",
    "role": "Customer Assisted Channel Intern (mar-sep 2027)",
    "location": "Central Region"
+  },
+  "c741cfe43adf464c": {
+   "id": "c741cfe43adf464c",
+   "company": "REDHILL COMMUNICATIONS PTE. LTD.",
+   "role": "Public Relations Intern",
+   "location": "D02 Anson"
+  },
+  "78a787abf813c6e9": {
+   "id": "78a787abf813c6e9",
+   "company": "IUIGA INTERIOR PTE. LTD.",
+   "role": "Social Media Content Intern – IUIGA Interior",
+   "location": "Singapore"
+  },
+  "9c289d8e83985c73de68ebda2efc43b2": {
+   "id": "9c289d8e83985c73de68ebda2efc43b2",
+   "company": "Allianz Technology SE",
+   "role": "Intern, Distribution Allianz Ap - Limited To 6-12 Months",
+   "location": "Singapore"
+  },
+  "7e54e5e20bf517c6e869def7b4790a43": {
+   "id": "7e54e5e20bf517c6e869def7b4790a43",
+   "company": "Allianz Technology SE",
+   "role": "Intern, Institutional Business Sea - Limited To 6-12 Months",
+   "location": "Singapore"
+  },
+  "604d76e0957b7b7c": {
+   "id": "604d76e0957b7b7c",
+   "company": "CURATE KITCHEN PTE. LTD.",
+   "role": "Marketing Intern (Social Media & Content Creation)",
+   "location": "1550 BEDOK NORTH AVENUE 4"
   },
   "4dc13836740a8607708c615be6246518": {
    "id": "4dc13836740a8607708c615be6246518",
@@ -326,161 +482,53 @@
    "role": "Marketing Trainee (internship - Degree / Master)",
    "location": "Singapore"
   },
-  "ad2fbbbd6bd599cafa70579c3473a1de": {
-   "id": "ad2fbbbd6bd599cafa70579c3473a1de",
-   "company": "Reolink",
-   "role": "E-marketing Internship (tech Company)",
+  "4e0cbb93651c75c9": {
+   "id": "4e0cbb93651c75c9",
+   "company": "STRIKE TALENTS PTE. LTD.",
+   "role": "🚀 Campaign Management Trainee / Professional Training & Mentorship",
+   "location": "Islandwide"
+  },
+  "cac92d5121ae2020": {
+   "id": "cac92d5121ae2020",
+   "company": "STARSEARCH",
+   "role": "🌈Marketing Trainee🌈",
+   "location": "Islandwide"
+  },
+  "6111ba8eb65402cf": {
+   "id": "6111ba8eb65402cf",
+   "company": "ROYAL T GROUP PTE. LTD.",
+   "role": "Management Trainee",
+   "location": "Islandwide"
+  },
+  "7edeb44d45d7f2c0": {
+   "id": "7edeb44d45d7f2c0",
+   "company": "ECOMMERCE ENABLERS PTE. LTD.",
+   "role": "Management Associate",
+   "location": "D05 Pasir Panjang"
+  },
+  "7665e203b6ae3167": {
+   "id": "7665e203b6ae3167",
+   "company": "JINMUTOU PTE. LTD.",
+   "role": "MANAGEMENT TRAINEE",
+   "location": "Islandwide"
+  },
+  "91104b65b012b7f8": {
+   "id": "91104b65b012b7f8",
+   "company": "GUAN JI F&B PTE. LTD.",
+   "role": "Management Trainee (F&B Operations)",
    "location": "Singapore"
   },
-  "0f4caeb7d66b91617bbdc468a09e71e6": {
-   "id": "0f4caeb7d66b91617bbdc468a09e71e6",
-   "company": "Reolink",
-   "role": "Global Ecommerce Intern",
-   "location": "Singapore"
+  "39a627eb0c6d3839": {
+   "id": "39a627eb0c6d3839",
+   "company": "SINGAPORE LIFE LTD.",
+   "role": "Management Associate",
+   "location": "Marina"
   },
-  "dd335070452961bf4d07a2b0c848bd24": {
-   "id": "dd335070452961bf4d07a2b0c848bd24",
-   "company": "International Flavors & Fragrances",
-   "role": "Scent Qaqc Intern",
-   "location": "Chin Bee"
-  },
-  "103358512edf98d3ffc48bc6bc22d40b": {
-   "id": "103358512edf98d3ffc48bc6bc22d40b",
-   "company": "Tencent Music Entertainment Group",
-   "role": "Tencent Cloud - Edge Platform Product Solutions Architecture Intern - Singapore",
-   "location": "Singapore"
-  },
-  "79637220403047533997a306f18de852": {
-   "id": "79637220403047533997a306f18de852",
-   "company": "CHARLES & KEITH GROUP",
-   "role": "Intern",
-   "location": "Singapore"
-  },
-  "96feaeee0a2d33867a76034537c6ba3a": {
-   "id": "96feaeee0a2d33867a76034537c6ba3a",
-   "company": "Pledgr",
-   "role": "Brand Management Intern - P&g Management Internship Program (summer 2027)",
-   "location": "Singapore General Office"
-  },
-  "0507700afec6c6563fc510fbf30490c6": {
-   "id": "0507700afec6c6563fc510fbf30490c6",
-   "company": "GE AEROSPACE",
-   "role": "Manufacturing Engineer Internship",
-   "location": "Singapore"
-  },
-  "940fc8e16151a039140b409d11f53719": {
-   "id": "940fc8e16151a039140b409d11f53719",
-   "company": "Micron",
-   "role": "Intern - Msh Pee",
-   "location": "Singapore"
-  },
-  "32b4c9fc6dd18f8b": {
-   "id": "32b4c9fc6dd18f8b",
-   "company": "SINGAPORE RED CROSS SOCIETY",
-   "role": "Intern, Outreach (Blood Donor Programme)",
-   "location": "D09 Cairnhill"
-  },
-  "3fc0487a26e89dfde2d210748f8a4e5b": {
-   "id": "3fc0487a26e89dfde2d210748f8a4e5b",
-   "company": "Stranger Soccer",
-   "role": "Customer Experience And Growth Intern",
-   "location": "Singapore"
-  },
-  "c68a8138672c07e6": {
-   "id": "c68a8138672c07e6",
-   "company": "ADSAN LAW LLC",
-   "role": "Digital Marketing Intern/ Part Time/ Freelancer",
-   "location": "Golden Mile"
-  },
-  "8016b1e682ab89b814f040780c4e8940": {
-   "id": "8016b1e682ab89b814f040780c4e8940",
-   "company": "Micron Technology",
-   "role": "Intern - Cvd/ Pvd Technician",
-   "location": "Singapore"
-  },
-  "901fb8ffde10c4e0c65c717b84492171": {
-   "id": "901fb8ffde10c4e0c65c717b84492171",
-   "company": "Micron Technology",
-   "role": "Intern – Yield Analysis & Ai",
-   "location": "Singapore"
-  },
-  "a9f7dae2b369bc15312a3e05b150b042": {
-   "id": "a9f7dae2b369bc15312a3e05b150b042",
-   "company": "Micron Technology",
-   "role": "Intern - Msh Pee",
-   "location": "Singapore"
-  },
-  "ecda4f4e22e74d1e528c69cf43ed74c7": {
-   "id": "ecda4f4e22e74d1e528c69cf43ed74c7",
-   "company": "Manulife Financial Inc",
-   "role": "Operations Intern",
-   "location": "Singapore"
-  },
-  "464b9c021224267f64cbe5225e1856ef": {
-   "id": "464b9c021224267f64cbe5225e1856ef",
-   "company": "Marsh",
-   "role": "Intern, Workforce Advisory, Marsh Workforce And Rewards, Singapore (jan 2027 Intake)",
-   "location": "Marina View"
-  },
-  "b37b6585f9ad03983144ebd599dd6413": {
-   "id": "b37b6585f9ad03983144ebd599dd6413",
-   "company": "Jabil",
-   "role": "Purchasing Assistant Intern",
-   "location": "Singapore"
-  },
-  "f206f6b13185a1462c6bb585629eebfa": {
-   "id": "f206f6b13185a1462c6bb585629eebfa",
-   "company": "Grab",
-   "role": "Intern, Driver Operations",
-   "location": "Singapore"
-  },
-  "3e4cdec70fcbe884854fc1ebc47daae5": {
-   "id": "3e4cdec70fcbe884854fc1ebc47daae5",
-   "company": "Micron Technology, Inc.",
-   "role": "Intern - Cvd/ Pvd Technician",
-   "location": "Singapore"
-  },
-  "fc6d15ef55e2a05a5f493b5e8b9e40ba": {
-   "id": "fc6d15ef55e2a05a5f493b5e8b9e40ba",
-   "company": "Micron",
-   "role": "Intern – Yield Analysis & Ai",
-   "location": "Singapore"
-  },
-  "311aa42ed21d5be999ffd29cf2db0b59": {
-   "id": "311aa42ed21d5be999ffd29cf2db0b59",
-   "company": "Flynn Lakes Koi",
-   "role": "Intern - Digital & Influencer Marketing Seat",
-   "location": "Rochester Park"
-  },
-  "562ee0f5cd3434630ba0f125c473dd9d": {
-   "id": "562ee0f5cd3434630ba0f125c473dd9d",
-   "company": "CFM International",
-   "role": "Manufacturing Engineer Internship",
-   "location": "Central Singapore"
-  },
-  "7129971c10b246eb": {
-   "id": "7129971c10b246eb",
-   "company": "D' PERCEPTION SINGAPORE PTE. LTD.",
-   "role": "Design Consultant Intern",
-   "location": "Singapore"
-  },
-  "1ab8003d8aba7d70": {
-   "id": "1ab8003d8aba7d70",
-   "company": "NINEMER COMMUNICATIONS PTE. LTD.",
-   "role": "Designer Internship",
-   "location": "Singapore"
-  },
-  "3b03b14eb016b58033bec003cd30a553": {
-   "id": "3b03b14eb016b58033bec003cd30a553",
-   "company": "Kering",
-   "role": "Gucci Supply Chain Intern",
-   "location": "Singapore"
-  },
-  "ad9aa33e7df2725871c2d18c9f03f7e3": {
-   "id": "ad9aa33e7df2725871c2d18c9f03f7e3",
-   "company": "Micron Technology",
-   "role": "Intern - Pd Sg Rege",
-   "location": "Singapore"
+  "56d4b2437a4e299f": {
+   "id": "56d4b2437a4e299f",
+   "company": "EQUE PTE. LTD.",
+   "role": "BUSINESS TRAINEE [INZ-003-11]",
+   "location": "Islandwide"
   },
   "7575533974629fbf": {
    "id": "7575533974629fbf",
@@ -914,53 +962,11 @@
    "role": "🎯 Campaign Management Trainee",
    "location": "Islandwide"
   },
-  "68600800bb282729": {
-   "id": "68600800bb282729",
-   "company": "ROYAL ORG PTE. LTD.",
-   "role": "Marketing and Sales Trainee: Work With Friends",
+  "652bd9f3f006faed57c3bca51bfc341a": {
+   "id": "652bd9f3f006faed57c3bca51bfc341a",
+   "company": "Thales Group",
+   "role": "It Security Intern – Process Automation & Analytics",
    "location": "Singapore"
-  },
-  "bd801d93f8d13e11": {
-   "id": "bd801d93f8d13e11",
-   "company": "ABD HOPE CAPITAL PTE. LTD.",
-   "role": "Café & Bar Service Management Trainee",
-   "location": "Singapore"
-  },
-  "a5c50ff07abc7e32": {
-   "id": "a5c50ff07abc7e32",
-   "company": "STRIKE TALENTS PTE. LTD.",
-   "role": "💎Brand Marketing Trainee💎",
-   "location": "Islandwide"
-  },
-  "32a46d279c6cfc27": {
-   "id": "32a46d279c6cfc27",
-   "company": "ROYAL ORG PTE. LTD.",
-   "role": "People-Person Sales & Marketing Trainee (People-Powered Role & Hands-On Mentorship)",
-   "location": "Marina"
-  },
-  "367df8b652880aab": {
-   "id": "367df8b652880aab",
-   "company": "Royal Organisation",
-   "role": "Good-Energy Sales & Outreach Trainee (Bring Your Personality, We’ll Teach the Sales)",
-   "location": "Marina"
-  },
-  "1b55217e9fb8b3bb": {
-   "id": "1b55217e9fb8b3bb",
-   "company": "ROYAL ORG PTE. LTD.",
-   "role": "Brand Solutions Sales Trainee (Onboarding Support & Long-Term Career Path)",
-   "location": "Marina"
-  },
-  "78cf4dff6f2eed14": {
-   "id": "78cf4dff6f2eed14",
-   "company": "ROYAL ORG PTE. LTD.",
-   "role": "People-Person Sales & Marketing Trainee (Supportive Squad, Daily Laughs & Sales Training)",
-   "location": "Marina"
-  },
-  "b01ea040a9eb3379": {
-   "id": "b01ea040a9eb3379",
-   "company": "ROYAL ORG PTE. LTD.",
-   "role": "Direct Outreach Sales Trainee (Structured Onboarding & Team Collaboration)",
-   "location": "Marina"
   },
   "a5716adb7cfe0e7039ce9e1e61991cf8": {
    "id": "a5716adb7cfe0e7039ce9e1e61991cf8",
@@ -1050,12 +1056,6 @@
    "id": "f95ceef8d32d7eea83db79acb234b268",
    "company": "Grab",
    "role": "Intern, Software Engineer - Backend",
-   "location": "Singapore"
-  },
-  "21d87b2d6333f4e026ecb3e47bbde0f0": {
-   "id": "21d87b2d6333f4e026ecb3e47bbde0f0",
-   "company": "WSA",
-   "role": "It Support Intern",
    "location": "Singapore"
   },
   "f6c03b2d49a779d5283215f21b71e865": {
@@ -1202,10 +1202,82 @@
    "role": "Call Centre/ Helpdesk Support(12 hrs rotational shift)",
    "location": "Singapore"
   },
-  "75d45e77e6190e8c0943c0bc9bae0903": {
-   "id": "75d45e77e6190e8c0943c0bc9bae0903",
-   "company": "NCS",
-   "role": "Ops Support Executive, Euc & Svc Desk (ignite Ite Graduate Programme) Apply Now »",
+  "bc444dd292d0e272ca9aa9bdade407c8": {
+   "id": "bc444dd292d0e272ca9aa9bdade407c8",
+   "company": "Randstad Singapore",
+   "role": "Information Security Specialist / Grc / Isms /iso27001",
+   "location": "Singapore"
+  },
+  "ec5dcce47d2ca25e68f78bb196acc226": {
+   "id": "ec5dcce47d2ca25e68f78bb196acc226",
+   "company": "AECOM UK",
+   "role": "Digital Solutions Programmer",
+   "location": "Singapore"
+  },
+  "562fcbec347806ea": {
+   "id": "562fcbec347806ea",
+   "company": "PERSOL SINGAPORE PTE. LTD.",
+   "role": "Audio Software Engineer",
+   "location": "Islandwide"
+  },
+  "4d6bc3a44d6fb7d5": {
+   "id": "4d6bc3a44d6fb7d5",
+   "company": "RANDSTAD PTE. LIMITED",
+   "role": "Full stack engineer",
+   "location": "Marina"
+  },
+  "cc4b80ff153e4b2c": {
+   "id": "cc4b80ff153e4b2c",
+   "company": "OPTIMUM SOLUTIONS (SINGAPORE) PTE LTD",
+   "role": "Associate Software Engineer",
+   "location": "Islandwide"
+  },
+  "157abec1dc450c0f": {
+   "id": "157abec1dc450c0f",
+   "company": "STAFFKING PTE. LTD.",
+   "role": "Software Engineer (Semicon/C++Multithreading) -Basic $6k + AWS + VB",
+   "location": "Singapore"
+  },
+  "45ee94b027c6266e": {
+   "id": "45ee94b027c6266e",
+   "company": "Staffking Pte Ltd",
+   "role": "Software Engineer [Semicon / C++/ Multithread] $6k+AWS+Bonus",
+   "location": "Singapore"
+  },
+  "3a6983f649a093c5": {
+   "id": "3a6983f649a093c5",
+   "company": "RECRUIT EXPRESS SERVICES PTE. LTD.",
+   "role": "System Software Engineer (C++ / Python / C#, Semicon Test) – Convertible",
+   "location": "Singapore"
+  },
+  "316c247903d5e072": {
+   "id": "316c247903d5e072",
+   "company": "ADECCO PERSONNEL PTE LTD",
+   "role": "Backend Developer (NODEJS)",
+   "location": "D09 Cairnhill"
+  },
+  "643a0e749f246461": {
+   "id": "643a0e749f246461",
+   "company": "ZENITH INFOTECH (S) PTE LTD.",
+   "role": "Fullstack Engineer - Contract",
+   "location": "Islandwide"
+  },
+  "ce57a6076c92bd3f": {
+   "id": "ce57a6076c92bd3f",
+   "company": "RANDSTAD PTE. LIMITED",
+   "role": "IT Support Specialist (POS)",
+   "location": "Marina"
+  },
+  "8ba76f728e02f7b0": {
+   "id": "8ba76f728e02f7b0",
+   "company": "AGAPE CP HOLDINGS PTE. LTD.",
+   "role": "IT Support Technician",
+   "location": "Singapore"
+  },
+  "e7cab194a32b4731": {
+   "id": "e7cab194a32b4731",
+   "company": "NCS PTE. LTD.",
+   "role": "Service Desk Engineer",
    "location": "Singapore"
   },
   "8ef95b966d7779d3f81144d2d4f8d735": {
@@ -1610,83 +1682,11 @@
    "role": "Junior IT Helpdesk / IT Support",
    "location": "Anson"
   },
-  "4641f6c323ad2568": {
-   "id": "4641f6c323ad2568",
-   "company": "ADECCO PERSONNEL PTE LTD",
-   "role": "ICT & AV Support Executive",
-   "location": "Cairnhill"
-  },
-  "799138de85fe86fc": {
-   "id": "799138de85fe86fc",
-   "company": "Penanshin Shipping Pte Ltd",
-   "role": "IT Assistant (Infrastructure & Systems Administration)",
-   "location": "Pasir Panjang"
-  },
-  "4bc3aab947b8a7bd": {
-   "id": "4bc3aab947b8a7bd",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "IT Support Engineer (M365, Intune, Entra ID) - $3,500",
-   "location": "Cairnhill"
-  },
-  "2cb2e4acb4829a19": {
-   "id": "2cb2e4acb4829a19",
-   "company": "MEDIAONLINE INTERNATIONAL PTE. LTD.",
-   "role": "IT & Digital Signage Support Technician / Engineer (5-Day Week / Hands-On)",
-   "location": "D25 Kranji"
-  },
-  "493ac3dbbebd2c39": {
-   "id": "493ac3dbbebd2c39",
-   "company": "DOCYBER PTE. LTD.",
-   "role": "L1 SOC Analyst (career changer welcomed)",
-   "location": "Islandwide"
-  },
-  "8eebfa0eb8de105d": {
-   "id": "8eebfa0eb8de105d",
-   "company": "SPADE CONSULTING AND SERVICES PTE. LTD.",
-   "role": "Threat Analyst",
-   "location": "Islandwide"
-  },
-  "339922a0be7e4300": {
-   "id": "339922a0be7e4300",
-   "company": "DYNAMIC SAFETY PTE. LTD.",
-   "role": "Technical Support Officer",
+  "e2fd408701bb8fa1": {
+   "id": "e2fd408701bb8fa1",
+   "company": "AKRO AI PTE. LTD.",
+   "role": "AI Engineer (Intern)",
    "location": "Singapore"
-  },
-  "183d5f5769518b82": {
-   "id": "183d5f5769518b82",
-   "company": "ALPHAEUS PTE. LTD.",
-   "role": "Desktop Support Engineer (Contract)",
-   "location": "Islandwide"
-  },
-  "ca43e9676a9ffb8a": {
-   "id": "ca43e9676a9ffb8a",
-   "company": "KELI CAREERS PRIVATE LIMITED",
-   "role": "IT Support Executive (Full time/Part time)",
-   "location": "Pasir Panjang"
-  },
-  "cadad3026690b636": {
-   "id": "cadad3026690b636",
-   "company": "SEARCH PERSONNEL PRIVATE LIMITED",
-   "role": "Junior IT Support Executive",
-   "location": "Singapore"
-  },
-  "9a1d595607b2b2d9": {
-   "id": "9a1d595607b2b2d9",
-   "company": "MAXWELL HEPING PTE. LTD.",
-   "role": "Technical Support Officer (Art & Music Department) – Bukit Timah",
-   "location": "Singapore"
-  },
-  "f15c5c3b2a7e955a5e0095051de95084": {
-   "id": "f15c5c3b2a7e955a5e0095051de95084",
-   "company": "PayPal Payments",
-   "role": "Software Engineer",
-   "location": "Central Singapore"
-  },
-  "3ab002380bbc6de0": {
-   "id": "3ab002380bbc6de0",
-   "company": "APAR TECHNOLOGIES PTE. LTD.",
-   "role": "L2 Application support",
-   "location": "Marina"
   },
   "a5cc48a2faa11d0d9a06bbc39b3dad9f": {
    "id": "a5cc48a2faa11d0d9a06bbc39b3dad9f",
@@ -2144,6 +2144,30 @@
    "role": "LLM & Agent Algorithm Graduate (Search) - 2027 Start (PhD)",
    "location": "Singapore"
   },
+  "cf027dc0b3ce66f8bffbd5f2caffa1f7": {
+   "id": "cf027dc0b3ce66f8bffbd5f2caffa1f7",
+   "company": "Standard Chartered Bank",
+   "role": "Applied Ai Analyst, Cib Ai Coe (singapore, China)",
+   "location": "Singapore"
+  },
+  "9ffb0a8b23a45545bb20bfb46d82e22b": {
+   "id": "9ffb0a8b23a45545bb20bfb46d82e22b",
+   "company": "Broadcom",
+   "role": "Equipment Associate Engineer",
+   "location": "Senoko"
+  },
+  "82b442ab69643b3ccbd0e0e93c4efa85": {
+   "id": "82b442ab69643b3ccbd0e0e93c4efa85",
+   "company": "Broadcom Inc.",
+   "role": "Equipment Associate Engineer",
+   "location": "Singapore"
+  },
+  "e26f98f179c7c95e": {
+   "id": "e26f98f179c7c95e",
+   "company": "PERSOL SINGAPORE PTE. LTD.",
+   "role": "Advertising AI Algorithm Engineer",
+   "location": "Islandwide"
+  },
   "270105c55c11c131dfe88e86a0bfb877": {
    "id": "270105c55c11c131dfe88e86a0bfb877",
    "company": "ST Engineering",
@@ -2167,6 +2191,36 @@
    "company": "SUMAYYAH HIJRATUL JANNAH ENTERPRISE",
    "role": "Agentic AI Associate",
    "location": "Marina"
+  },
+  "30b93f4ec065534d": {
+   "id": "30b93f4ec065534d",
+   "company": "TALENTSIS PTE. LTD.",
+   "role": "[T04] Software Engineer (AI) - Permanent Role",
+   "location": "Islandwide"
+  },
+  "b629cd52fcf23e1e": {
+   "id": "b629cd52fcf23e1e",
+   "company": "MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD",
+   "role": "Junior IT Engineer / Training Provided / No Exp Req",
+   "location": "Pasir Panjang"
+  },
+  "bc08c1f3312ac7ae": {
+   "id": "bc08c1f3312ac7ae",
+   "company": "ETH SINGAPORE SEC LTD.",
+   "role": "Postdoctoral Researcher (DaCe-AI4S)",
+   "location": "D05 Pasir Panjang"
+  },
+  "2ac21ca7b3f390d2": {
+   "id": "2ac21ca7b3f390d2",
+   "company": "ALPSOFT TECHNOLOGIES PTE. LTD.",
+   "role": "Associate Engineer - Toa Payoh (Mechanical / Mechatronic)",
+   "location": "Singapore"
+  },
+  "d022f105ff92fee5": {
+   "id": "d022f105ff92fee5",
+   "company": "AKRO AI PTE. LTD.",
+   "role": "AI Engineer",
+   "location": "Singapore"
   },
   "05b7ad5b3761bb9132342b6b38622059": {
    "id": "05b7ad5b3761bb9132342b6b38622059",
@@ -2569,60 +2623,6 @@
    "company": "BYTEDANCE PTE. LTD.",
    "role": "Data Center Infrastructure Server Operations Expert, DCS (AI Infrastructure)",
    "location": "Marina"
-  },
-  "a28d6832eafcc3e0": {
-   "id": "a28d6832eafcc3e0",
-   "company": "EPS CONSULTANTS PTE LTD",
-   "role": "Applied AI Engineer",
-   "location": "Islandwide"
-  },
-  "51a4a1c383f08816": {
-   "id": "51a4a1c383f08816",
-   "company": "Dada Consultants PTE. LTD.",
-   "role": "Machine Learning Engineer (Production Systems)/ Retail & Supply Chain AI",
-   "location": "Islandwide"
-  },
-  "0e19a73c7532aa0d64618cff62b4ab50": {
-   "id": "0e19a73c7532aa0d64618cff62b4ab50",
-   "company": "Infineon",
-   "role": "Contract Ai Engineer [full Stack Developer] (24 Months)",
-   "location": "Singapore"
-  },
-  "9b65e04fc2f2e8d8064a0fa9f6f9eea0": {
-   "id": "9b65e04fc2f2e8d8064a0fa9f6f9eea0",
-   "company": "Remowrk",
-   "role": "Ai Data Specialist - Malay (singapore)",
-   "location": "Singapore"
-  },
-  "842c3ac0ff6362cbdc815f27c7d09045": {
-   "id": "842c3ac0ff6362cbdc815f27c7d09045",
-   "company": "Remowrk",
-   "role": "Ai Data Specialist - Chinese Simplified (singapore)",
-   "location": "Singapore"
-  },
-  "6a51b07e49ee3e555cdbdd65e678ce1d": {
-   "id": "6a51b07e49ee3e555cdbdd65e678ce1d",
-   "company": "Remowrk",
-   "role": "Ai Data Specialist - Bengali (singapore)",
-   "location": "Singapore"
-  },
-  "c02431c97ed55075": {
-   "id": "c02431c97ed55075",
-   "company": "TECHCON ENGINEERING SERVICES PTE. LTD.",
-   "role": "Automation engineer",
-   "location": "Singapore"
-  },
-  "060d34d4d37bf8cc": {
-   "id": "060d34d4d37bf8cc",
-   "company": "T.D. WILLIAMSON ASIA PACIFIC PTE. LTD.",
-   "role": "AI Solutions Engineer",
-   "location": "Singapore"
-  },
-  "283c5f56cc0a8e7f57319aff2a1c311a": {
-   "id": "283c5f56cc0a8e7f57319aff2a1c311a",
-   "company": "Google",
-   "role": "Forward Deployed Engineer, Genai, Google Cloud (english, Korean)",
-   "location": "Singapore"
   },
   "0a2a90854187a3a7d0cf667ebaf9a4e6": {
    "id": "0a2a90854187a3a7d0cf667ebaf9a4e6",
@@ -3032,12 +3032,6 @@
    "role": "Accounting Intern",
    "location": "Singapore"
   },
-  "d4df9ec4296e81c98c18610b11022307": {
-   "id": "d4df9ec4296e81c98c18610b11022307",
-   "company": "Richemont",
-   "role": "Accounting Intern",
-   "location": "Singapore"
-  },
   "574713fecde32b7ab6a8901722a4f321": {
    "id": "574713fecde32b7ab6a8901722a4f321",
    "company": "SEA",
@@ -3212,6 +3206,36 @@
    "role": "Regional Strategy and Operations Analyst - Regional Logistics (2027 Graduate)",
    "location": "D05 Pasir Panjang"
   },
+  "cf803972b212934675b4ed3f93f7f468": {
+   "id": "cf803972b212934675b4ed3f93f7f468",
+   "company": "NTT DATA",
+   "role": "Business Analyst",
+   "location": "Singapore"
+  },
+  "fa74b5c0975cacfca8bb30443a021f04": {
+   "id": "fa74b5c0975cacfca8bb30443a021f04",
+   "company": "KLA",
+   "role": "Auditor (operational Audit)",
+   "location": "Singapore"
+  },
+  "1ee40e6d104b006e": {
+   "id": "1ee40e6d104b006e",
+   "company": "PERSOL SINGAPORE PTE. LTD.",
+   "role": "Business Analyst (Banking/Deposits)",
+   "location": "Singapore"
+  },
+  "d73184f8af931ad1": {
+   "id": "d73184f8af931ad1",
+   "company": "THONG & LIM CONSULTANTS PRIVATE LIMITED",
+   "role": "Accounts Assistant",
+   "location": "Singapore"
+  },
+  "f20c7a9ecfdbc6e3": {
+   "id": "f20c7a9ecfdbc6e3",
+   "company": "SEASCAPE TECHNOLOGY PTE. LTD.",
+   "role": "ACCOUNTS ASSISTANT",
+   "location": "Singapore"
+  },
   "8311473228ff5d47f76fad37ecd674ba": {
    "id": "8311473228ff5d47f76fad37ecd674ba",
    "company": "DBS Bank",
@@ -3235,6 +3259,78 @@
    "company": "GXS Bank Pte. Ltd",
    "role": "Operations Analyst (contract)",
    "location": "Singapore"
+  },
+  "5349b5fe95e13512": {
+   "id": "5349b5fe95e13512",
+   "company": "MAX AUTOPARTS PTE. LTD.",
+   "role": "accouting",
+   "location": "D17 Changi"
+  },
+  "b37e0c69f8d108f8": {
+   "id": "b37e0c69f8d108f8",
+   "company": "ASSENTSURE PAC",
+   "role": "Audit Associate",
+   "location": "D07 Middle Road"
+  },
+  "f5508e27bd7be118": {
+   "id": "f5508e27bd7be118",
+   "company": "ASSENTSURE ADVISORY PTE. LTD.",
+   "role": "Audit Associate",
+   "location": "D07 Middle Road"
+  },
+  "6c546dd283efdda7": {
+   "id": "6c546dd283efdda7",
+   "company": "AKKODIS SINGAPORE PTE. LTD.",
+   "role": "SAP IBP",
+   "location": "Islandwide"
+  },
+  "2b4e7b3a36403fb9": {
+   "id": "2b4e7b3a36403fb9",
+   "company": "AVENSYS CONSULTING PTE. LTD.",
+   "role": "Entry Level SAP Business Analyst - Open to Fresh Graduates",
+   "location": "Singapore"
+  },
+  "e7234614d07189eb": {
+   "id": "e7234614d07189eb",
+   "company": "NTT SINGAPORE PTE. LTD.",
+   "role": "Business Analyst",
+   "location": "Singapore"
+  },
+  "aaaa1ce051c5352b": {
+   "id": "aaaa1ce051c5352b",
+   "company": "MING INDUSTRIAL SUPPLY PTE. LTD.",
+   "role": "Sales and Accounts Assistant",
+   "location": "D15 Joo Chiat"
+  },
+  "88541a44f628e722": {
+   "id": "88541a44f628e722",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "*New* Accounts Assistant / Training Provided! - #HJZ",
+   "location": "Cairnhill"
+  },
+  "2a4863421d42775c": {
+   "id": "2a4863421d42775c",
+   "company": "HARVEST STRUCTURE PTE. LTD.",
+   "role": "Accounts Assistant",
+   "location": "Hillview"
+  },
+  "59124a90016583e6": {
+   "id": "59124a90016583e6",
+   "company": "SOON SAN TRADING SERVICES PTE LTD",
+   "role": "Admin / Accounts Assistant",
+   "location": "Singapore"
+  },
+  "d996c3c061da528f": {
+   "id": "d996c3c061da528f",
+   "company": "THREE E ENGINEERING PTE LTD",
+   "role": "ACCOUNTS ASSISTANT",
+   "location": "Singapore"
+  },
+  "ca77f2c90be5ba60": {
+   "id": "ca77f2c90be5ba60",
+   "company": "EQUE PTE. LTD.",
+   "role": "MANAGEMENT ASSOCIATE [INZ-003-11]",
+   "location": "Islandwide"
   },
   "5627e9adda403ab53030bf604058a9ae": {
    "id": "5627e9adda403ab53030bf604058a9ae",
@@ -3590,107 +3686,35 @@
    "role": "Source of Wealth Preparer, AML Ops",
    "location": "D01 Marina"
   },
-  "03529d2a9d980826": {
-   "id": "03529d2a9d980826",
-   "company": "SQUAREPOINT SERVICES SINGAPORE PTE. LTD.",
-   "role": "Desk Quant Analyst",
+  "c92fe3c7f73b7d52d36e0944caa356d5": {
+   "id": "c92fe3c7f73b7d52d36e0944caa356d5",
+   "company": "National Institute of Education",
+   "role": "Research Associate (law)",
    "location": "Singapore"
   },
-  "f0bb39a24178bd22": {
-   "id": "f0bb39a24178bd22",
-   "company": "SING INVESTMENTS & FINANCE LIMITED",
-   "role": "Internal Auditor",
+  "634cd37546d8b9f69f0934ee6aca1919": {
+   "id": "634cd37546d8b9f69f0934ee6aca1919",
+   "company": "National Institute of Education",
+   "role": "Research Assistant (neuromorphic Devices)",
+   "location": "Ntu Main Campus"
+  },
+  "0f47d52e1dcb2ebe": {
+   "id": "0f47d52e1dcb2ebe",
+   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
+   "role": "[0580] Specialist Clinic Nurse [Enrolled / ENT Trained] - Office Hour",
    "location": "Marina"
   },
-  "c340f667293e5385": {
-   "id": "c340f667293e5385",
-   "company": "PURPLE PLUTO PTE. LTD.",
-   "role": "Accounts Assistant",
-   "location": "Islandwide"
+  "a75c7f6273d90c81": {
+   "id": "a75c7f6273d90c81",
+   "company": "HRNET VENTURES PTE. LTD.",
+   "role": "Locum Nurse (RN/EN) / Every Sunday / $26–$28/hr / Orchard",
+   "location": "Ngee Ann City"
   },
-  "c2bc261fbd283187": {
-   "id": "c2bc261fbd283187",
-   "company": "LIGHTVERSE PTE. LTD.",
-   "role": "Temp Accounts Admin Assistant (AR) / 8 Dec 2026 - 28 Feb 2027 ✨",
-   "location": "People'S Park"
-  },
-  "1778070c93901088": {
-   "id": "1778070c93901088",
-   "company": "Talent Recruitment Pte Ltd",
-   "role": "5 days Accounts Assistant up to $3000",
-   "location": "Anson"
-  },
-  "557d276d49dee224": {
-   "id": "557d276d49dee224",
-   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
-   "role": "[0580] Accounts Assistant / Xero - Clementi / 5 days/ $3k",
-   "location": "Singapore"
-  },
-  "c5adbd842f518a0a": {
-   "id": "c5adbd842f518a0a",
-   "company": "SUNLOVE ABODE FOR INTELLECTUALLY-INFIRMED LTD",
-   "role": "Accounts Assistant",
-   "location": "Singapore"
-  },
-  "377927268f917d3848836b44a1e8b535": {
-   "id": "377927268f917d3848836b44a1e8b535",
-   "company": "Shell plc",
-   "role": "Optimisation Analyst",
-   "location": "Metropolis"
-  },
-  "a40ee05983627f20b9041c3874b8ac31": {
-   "id": "a40ee05983627f20b9041c3874b8ac31",
-   "company": "NETS",
-   "role": "Regulatory Compliance Specialist",
-   "location": "Braddell"
-  },
-  "e4db386b40195bd2": {
-   "id": "e4db386b40195bd2",
-   "company": "RB ENGINEERING & CONSTRUCTION PTE. LTD.",
-   "role": "ADMIN CUM ACCOUNTANT",
-   "location": "Singapore"
-  },
-  "38d1132ea31db3be": {
-   "id": "38d1132ea31db3be",
-   "company": "MAH CONSTRUCTION PTE. LTD.",
-   "role": "Accounts",
-   "location": "Singapore"
-  },
-  "c4979cc10a9deb2b": {
-   "id": "c4979cc10a9deb2b",
-   "company": "PINEBRIDGE LLP",
-   "role": "Audit Assistant",
-   "location": "Singapore"
-  },
-  "4c23334716d52af2": {
-   "id": "4c23334716d52af2",
-   "company": "BEATHCHAPMAN",
-   "role": "Gasoline Analyst",
-   "location": "Anson"
-  },
-  "66629a34d0493453": {
-   "id": "66629a34d0493453",
-   "company": "ADECCO PERSONNEL PTE LTD",
-   "role": "Periodic Review Analyst (Bank/Up to $6k)",
-   "location": "Cairnhill"
-  },
-  "335e48b625a7ffb2": {
-   "id": "335e48b625a7ffb2",
-   "company": "FOCUS MANPOWER PTE. LTD.",
-   "role": "Accounts Admin (Junior)",
-   "location": "Singapore"
-  },
-  "a861ca949bcd2c47": {
-   "id": "a861ca949bcd2c47",
-   "company": "MANDATE OF MANPOWER PTE. LTD.",
-   "role": "Accounts Admin (Junior)",
-   "location": "Singapore"
-  },
-  "9f642b6eb9904922": {
-   "id": "9f642b6eb9904922",
-   "company": "OCD HANDS PTE. LTD.",
-   "role": "Accounts Admin (Junior)",
-   "location": "Singapore"
+  "67a6ae8d246f5645": {
+   "id": "67a6ae8d246f5645",
+   "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+   "role": "Research Engineer (Advanced Instrumentation & Field Studies)",
+   "location": "D05 Pasir Panjang"
   },
   "742fc58f1d43336ec7a438af0aa687c2": {
    "id": "742fc58f1d43336ec7a438af0aa687c2",
@@ -3709,6 +3733,240 @@
    "company": "National Institute of Education",
    "role": "Research Assistant (autonomous Systems And Control)",
    "location": "Ntu Main Campus"
+  },
+  "be08b39c5e8412c7": {
+   "id": "be08b39c5e8412c7",
+   "company": "KWONG WAI SHIU HOSPITAL",
+   "role": "Staff Nurse",
+   "location": "Islandwide"
+  },
+  "11b8f49865a58945": {
+   "id": "11b8f49865a58945",
+   "company": "HRNET VENTURES PTE. LTD.",
+   "role": "Locum Registered Nurse / $22 - $28/hr / Central",
+   "location": "Islandwide"
+  },
+  "02de92ffc9de6e81": {
+   "id": "02de92ffc9de6e81",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "6 Months Temp Associate Executive - Nursing Service ( CENTRAL)",
+   "location": "Cairnhill"
+  },
+  "bf229ff422522ed1": {
+   "id": "bf229ff422522ed1",
+   "company": "Bishan Home for the Intellectually Disabled",
+   "role": "Registered Nurse",
+   "location": "Singapore"
+  },
+  "34a5cbdca846e90e": {
+   "id": "34a5cbdca846e90e",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "Locum Staff Nurses, Medical Centre (Up to $28/hr/ West) #HGNT",
+   "location": "Singapore"
+  },
+  "87ceaac91ba42fe7": {
+   "id": "87ceaac91ba42fe7",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "Locum Staff Nurse for Medical Centre (up to $28/hr/ West) #HGNT",
+   "location": "Singapore"
+  },
+  "5603aaeb52ae1f3d": {
+   "id": "5603aaeb52ae1f3d",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "[No Interview, No Exp Ok] 3 Months Basic Care Assistant (8am - 12pm Only) - $11/hr @ Novena #HLV",
+   "location": "Cairnhill"
+  },
+  "d5246d2c338fbf3f": {
+   "id": "d5246d2c338fbf3f",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "Locum Healthcare Assistant, HCA ($16-$18/H) #HJO",
+   "location": "Islandwide"
+  },
+  "ab21da910e57e94c": {
+   "id": "ab21da910e57e94c",
+   "company": "Bishan Home for the Intellectually Disabled",
+   "role": "Healthcare Attendant",
+   "location": "Singapore"
+  },
+  "7bc41844175b5f93": {
+   "id": "7bc41844175b5f93",
+   "company": "WMB HOLDINGS PTE. LTD.",
+   "role": "Healthcare Assistant (Part Time)",
+   "location": "Singapore"
+  },
+  "074bac732c7db0ff": {
+   "id": "074bac732c7db0ff",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "[No Interview, Morning Part-time 8am-12pm Only] 3 Months Basic Care Assistant (No Exp OK) - $11/hr #HLV",
+   "location": "Singapore"
+  },
+  "41d1de7420c9523c": {
+   "id": "41d1de7420c9523c",
+   "company": "ENVIRODYNAMICS SOLUTIONS PTE. LTD.",
+   "role": "Pharmacist (Locum / FT positions available)",
+   "location": "Singapore"
+  },
+  "2df4af88684e4ec0": {
+   "id": "2df4af88684e4ec0",
+   "company": "ENVIRODYNAMICS SOLUTIONS PTE. LTD.",
+   "role": "Locum Pharmacist",
+   "location": "Singapore"
+  },
+  "7a1a27597d0d1f79": {
+   "id": "7a1a27597d0d1f79",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "Locum Pharmacy Technician / Pharmacist (Islandwide) #HFT",
+   "location": "Cairnhill"
+  },
+  "af0939c41947d65f": {
+   "id": "af0939c41947d65f",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "6 Months Pharmacy Technician (Entry Level, East) -$20/hr #HLV",
+   "location": "Cairnhill"
+  },
+  "ffa7205ea2eb2094": {
+   "id": "ffa7205ea2eb2094",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "*Entry Level* Pharmacy Technician / Medication Picking and Packing - #HJZ",
+   "location": "Cairnhill"
+  },
+  "0011f13493386dc9": {
+   "id": "0011f13493386dc9",
+   "company": "Recruit Express Pte Ltd",
+   "role": "*New* Pharmacy Technician / Training provided! - #HJZ",
+   "location": "Cairnhill"
+  },
+  "f3c5a4b30c79bf2f": {
+   "id": "f3c5a4b30c79bf2f",
+   "company": "RAFFLES MEDICAL GROUP LTD",
+   "role": "Pharmacy Technician (Northeast)",
+   "location": "Golden Mile"
+  },
+  "f3259e82912e364b": {
+   "id": "f3259e82912e364b",
+   "company": "RAFFLES MEDICAL GROUP LTD",
+   "role": "Pharmacy Technician (Central/Bugis)",
+   "location": "Middle Road"
+  },
+  "b46067bb1548f63b": {
+   "id": "b46067bb1548f63b",
+   "company": "ENVIRODYNAMICS SOLUTIONS PTE. LTD.",
+   "role": "Locum Physiotherapist",
+   "location": "Singapore"
+  },
+  "6201dc82dc3a9fe7": {
+   "id": "6201dc82dc3a9fe7",
+   "company": "VLIFE (DV) PTE. LTD.",
+   "role": "Physiotherapist",
+   "location": "Singapore"
+  },
+  "248ea0e9ab589c94": {
+   "id": "248ea0e9ab589c94",
+   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
+   "role": "Clinic Assistant [5.5 DAYS / MULTIPLE LOCATIONS] (KCKC)",
+   "location": "Islandwide"
+  },
+  "0086c491e9dd5c67": {
+   "id": "0086c491e9dd5c67",
+   "company": "STANDARD CLINIC & SURGERY PTE. LTD.",
+   "role": "Clinic Assistant (Flexi-time)",
+   "location": "Singapore"
+  },
+  "5fe19b18f716f191": {
+   "id": "5fe19b18f716f191",
+   "company": "Bishan Home for the Intellectually Disabled",
+   "role": "Nursing Aide",
+   "location": "Singapore"
+  },
+  "5110648f3bd1ba6d": {
+   "id": "5110648f3bd1ba6d",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "Locum Phlebotomist (up to $25/hr / Flexible Working Hours) #HGNT",
+   "location": "Singapore"
+  },
+  "56d0831aa93c4d08": {
+   "id": "56d0831aa93c4d08",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "(Toa Payoh, Ang Mo Kio, Khatib) 3 Months Temp Dental Assistant (Min A lvls, No Exp Ok!) #HLV",
+   "location": "Toa Payoh +2"
+  },
+  "ea75ff26e12406e7": {
+   "id": "ea75ff26e12406e7",
+   "company": "Temasek Life Sciences Laboratory Limited",
+   "role": "Dr Yue Gen Hua Group: Assistant Research Officer",
+   "location": "Pasir Panjang"
+  },
+  "d65b79852fe76262": {
+   "id": "d65b79852fe76262",
+   "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+   "role": "Research Associate (NIE-TEUP)",
+   "location": "Singapore"
+  },
+  "66a4cf4de2699673": {
+   "id": "66a4cf4de2699673",
+   "company": "TEMASEK LIFE SCIENCES LABORATORY LIMITED",
+   "role": "Dr Yue Gen Hua Group: Assistant Research Officer / Research Officer",
+   "location": "D05 Pasir Panjang"
+  },
+  "2970b3c627100040": {
+   "id": "2970b3c627100040",
+   "company": "Singapore-ETH Centre",
+   "role": "Part-time Research Assistant (MIND - #2)",
+   "location": "Singapore"
+  },
+  "ec98a816298c38ad": {
+   "id": "ec98a816298c38ad",
+   "company": "ETH SINGAPORE SEC LTD.",
+   "role": "Part-time Research Assistant (MIND - #1)",
+   "location": "1 Create Way"
+  },
+  "6b645431b2bde2a6": {
+   "id": "6b645431b2bde2a6",
+   "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+   "role": "Research Assistant (Kardar-Parisi-Zhang (KPZ) Physics in Quantum Systems)",
+   "location": "D05 Pasir Panjang"
+  },
+  "55aa7950f8bf497b": {
+   "id": "55aa7950f8bf497b",
+   "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+   "role": "Research Assistant (Building a Local AI Personalized assistant for Hand Drawn Animation Artist with ComfyUI)",
+   "location": "Singapore"
+  },
+  "88a2626206337c39": {
+   "id": "88a2626206337c39",
+   "company": "AFFINITY CREATION PRIVATE LIMITED",
+   "role": "Event Operations & Project Assistant",
+   "location": "Singapore"
+  },
+  "9d40114c7a221851": {
+   "id": "9d40114c7a221851",
+   "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+   "role": "Research Assistant (Autonomous Systems and Control)",
+   "location": "Singapore"
+  },
+  "6e343b85c1a3bc20": {
+   "id": "6e343b85c1a3bc20",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "Pharmaceutical Operations Associate / Labelling Operations Assistant / Cold Room & Product Labelling / Life Sciences MNC #HYT",
+   "location": "Cairnhill"
+  },
+  "99cb8dd82400f95a": {
+   "id": "99cb8dd82400f95a",
+   "company": "RECRUITPEDIA PTE. LTD.",
+   "role": "Testing Technician - VTAL",
+   "location": "Serangoon North"
+  },
+  "f33c210141a892b6": {
+   "id": "f33c210141a892b6",
+   "company": "AMK Medical Device MNC",
+   "role": "NO EXPERIENCE REQUIRED / Chemistry Lab Analyst / Chemical Laboratory Technician / Diploma in Chemistry / Applied Chemistry / AMK Medical Device MNC / $2.5K + Allowances #HYT",
+   "location": "Singapore"
+  },
+  "7387653ba2ad5619": {
+   "id": "7387653ba2ad5619",
+   "company": "RECRUIT LYNC PTE. LTD.",
+   "role": "Laboratory Technician.",
+   "location": "Singapore"
   },
   "efc42c3c25e5f7e6": {
    "id": "efc42c3c25e5f7e6",
@@ -3751,12 +4009,6 @@
    "company": "RECRUIT EXPRESS PTE LTD",
    "role": "Laboratory Analyst (Chemical Analysis, Product Release Testing, Rotating Shifts) #HDC1",
    "location": "Cairnhill"
-  },
-  "3e38891648151f58": {
-   "id": "3e38891648151f58",
-   "company": "RECRUIT LYNC PTE. LTD.",
-   "role": "Laboratory Technician",
-   "location": "Singapore"
   },
   "7b95c4ec0dd550bd": {
    "id": "7b95c4ec0dd550bd",
@@ -3914,269 +4166,77 @@
    "role": "TCM Physician (Islandwide)",
    "location": "Islandwide"
   },
-  "ef4e8fc816799868": {
-   "id": "ef4e8fc816799868",
-   "company": "RECRUITPEDIA PTE. LTD.",
-   "role": "Family Physician",
-   "location": "D01 Marina"
-  },
-  "8c96262b88f3f587": {
-   "id": "8c96262b88f3f587",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "Locum Physiotherapist (PT) / $70-$80/hr / Central/ Flexible",
-   "location": "Central"
-  },
-  "e609b8797f0ac571": {
-   "id": "e609b8797f0ac571",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Locum Physiotherapist (6 months/ Up to $60/hr) #HGNT",
-   "location": "Islandwide"
-  },
-  "a4bd1fe833b8af88": {
-   "id": "a4bd1fe833b8af88",
-   "company": "ASIA HEALTHCARE BP PTE. LTD.",
-   "role": "Clinic Assistant (Primary Care / GP Clinic)",
-   "location": "Sentosa Island"
-  },
-  "67a820d3c19a67f2": {
-   "id": "67a820d3c19a67f2",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Temp Dental Assistant (4 mths/GOVT) - Office hrs/Training Provided #HAO",
-   "location": "TPY +2"
-  },
-  "032e06fc9aebc78e": {
-   "id": "032e06fc9aebc78e",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "(Toa Payoh, Ang Mo Kio, Khatib, No Exp Ok) 3 Months Temp Dental Assistant (Min A lvls, Resume Booster) #HLV",
-   "location": "Singapore"
-  },
-  "e3b9a9aa3bdbdc3b": {
-   "id": "e3b9a9aa3bdbdc3b",
-   "company": "ENVIRODYNAMICS SOLUTIONS PTE. LTD.",
-   "role": "Dental Assistant (GOVT / 5 days)",
-   "location": "Singapore"
-  },
-  "9ea687d7cc778118": {
-   "id": "9ea687d7cc778118",
-   "company": "SEACARE MANPOWER SERVICES PTE LTD",
-   "role": "📢 Research and Data Collection Executive (Newton)",
-   "location": "Singapore"
-  },
-  "d75ed9edb67f1a2d": {
-   "id": "d75ed9edb67f1a2d",
-   "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-   "role": "Research Associate (Multi-modal GeoAI for Tropical Forest Biomass Modeling)",
-   "location": "Singapore"
-  },
-  "f1331115853d7f8a": {
-   "id": "f1331115853d7f8a",
-   "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-   "role": "Research Assistant (Yeo Boon Khim Mind Science Centre)",
-   "location": "D05 Pasir Panjang"
-  },
-  "1f8d0c45dff1b9e2": {
-   "id": "1f8d0c45dff1b9e2",
-   "company": "Nanyang Technological University",
-   "role": "Research Assistant (Computer Science/Robotics/Mechatronics/Electrical/Mechanical Engineering/Bioengineering)",
-   "location": "Singapore"
-  },
-  "d97041ec263ebef9": {
-   "id": "d97041ec263ebef9",
-   "company": "ST FRANCIS METHODIST SCHOOL (INTERNATIONAL) LTD.",
-   "role": "Laboratory Technician",
-   "location": "Barker Road"
-  },
-  "65213a693fbcbe88": {
-   "id": "65213a693fbcbe88",
-   "company": "NUSANTARA PRIME CONSULTING PTE. LTD.",
-   "role": "MSAT Lab Technician",
-   "location": "Singapore"
-  },
-  "3d246f144ed38340fd576a688ff7aeda": {
-   "id": "3d246f144ed38340fd576a688ff7aeda",
-   "company": "National Institute of Education",
-   "role": "Research Assistant (quantum Photonics)",
-   "location": "Ntu Main Campus"
-  },
-  "78d2022f86ecf27165cee98855c3b08c": {
-   "id": "78d2022f86ecf27165cee98855c3b08c",
-   "company": "National Institute of Education",
-   "role": "Research Assistant (ai For Earth System Modeling)",
-   "location": "NTU Main Campus"
-  },
-  "9ba4326eb459fb464394858b8a162601": {
-   "id": "9ba4326eb459fb464394858b8a162601",
-   "company": "National Institute of Education",
-   "role": "Research Assistant (systems For Ai - Llm Serving)",
-   "location": "NTU Main Campus"
-  },
-  "5007cec78a6f681ecb05d51e3b8f5e20": {
-   "id": "5007cec78a6f681ecb05d51e3b8f5e20",
-   "company": "National Institute of Education",
-   "role": "Research Associate (industrial Ai)",
-   "location": "NTU Main Campus"
-  },
-  "5bd44daa46fff8e874feb8adae98493a": {
-   "id": "5bd44daa46fff8e874feb8adae98493a",
-   "company": "National Healthcare Group PTE Ltd",
-   "role": "Ttsh_staff Nurse [ncid National Tb Screening Centre (phn)]_1-year Contract",
-   "location": "Singapore"
-  },
-  "fdcb0b324e21b6a5": {
-   "id": "fdcb0b324e21b6a5",
-   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
-   "role": "[0580] Enrolled Nurse [ENT Trained] - Specialist Clinic / Office Hour",
-   "location": "Marina"
-  },
-  "b4a6d44175047844": {
-   "id": "b4a6d44175047844",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "🩺 30 Healthcare Assistants (HCA) / Home Care / East & West / Up to $2.3K / $15hr / Locum & Contract",
-   "location": "Cairnhill +6"
-  },
-  "2b77af3e5c6c9c45": {
-   "id": "2b77af3e5c6c9c45",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "Locum Healthcare Assistant (Homecare) / $15/hr",
-   "location": "Islandwide"
-  },
-  "02d79e5758072d03": {
-   "id": "02d79e5758072d03",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Min A Level / Diploma / Temp Patient Care Assistant / Hospital Care Assistant / No Experience Required / Gain Clinical Healthcare Exposure #HYTT",
-   "location": "Cairnhill"
-  },
-  "eed9db4b29679e0e": {
-   "id": "eed9db4b29679e0e",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Min A Level / Diploma / Basic Care Assistant / Healthcare Assistant / No Experience Required / Hands-On Hospital Experience #HYT",
-   "location": "Cairnhill"
-  },
-  "07eac517b71333fb": {
-   "id": "07eac517b71333fb",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Min A Level / Diploma / Part Time Patient Care Assistant / Hospital Care Assistant / 4 Hours Daily / Gain Hands-On Healthcare Experience / No Experience Required / Novena / $11/hr #HYTT",
-   "location": "Cairnhill"
-  },
-  "4464ad9dc1dff8e9": {
-   "id": "4464ad9dc1dff8e9",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Min A Level / Diploma / PART TIME MORNING ONLY / Basic Care Assistant / Healthcare Assistant / No Experience Required / 8AM–12PM / $11/hr #HYT",
-   "location": "Cairnhill"
-  },
-  "b89f8288ace0afe8": {
-   "id": "b89f8288ace0afe8",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "ocum Healthcare Assistant / Operating Theatre Support Assistant / 4–5 Days Weekly / Gain OT Healthcare Experience / Renewable Contract / $18/hr #HYTT",
-   "location": "Cairnhill"
-  },
-  "82a649d1f6d51d37": {
-   "id": "82a649d1f6d51d37",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "Locum Healthcare Assistant / Homecare / $15/hr / East & West",
-   "location": "Cairnhill"
-  },
-  "51515ebc409beb38": {
-   "id": "51515ebc409beb38",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "Locum Healthcare Assistant (Homecare Team) / $15/hr",
-   "location": "Islandwide"
-  },
-  "fe1dce84c06dc2bd": {
-   "id": "fe1dce84c06dc2bd",
-   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
-   "role": "[0580] Perm Night Shift Youth Support Officer / Residential Care / Social Service - North East / 4 days - Shift Work",
-   "location": "Marina"
-  },
-  "d44c0d4e4e28bc91": {
-   "id": "d44c0d4e4e28bc91",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "🏥 HIRING: HEALTHCARE ASSISTANT (HOMECARE) /$2300 / East /Bukit Panjang",
-   "location": "East +4"
-  },
-  "90be46d717e9e174": {
-   "id": "90be46d717e9e174",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "*Entry Level* Pharmacy Technician / Dispensing; East - #HJZ",
-   "location": "Cairnhill"
-  },
-  "6c55b3d2decd4272": {
-   "id": "6c55b3d2decd4272",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "*Fast Hire* Pharmacy Technician / East Region - #HJZ",
-   "location": "Cairnhill"
-  },
-  "71de56445f262aa6": {
-   "id": "71de56445f262aa6",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "*Urgent Hiring* Temp Pharmacy Assistant / Central, Training Provided! - #HJZ",
-   "location": "Cairnhill"
-  },
-  "95ee22f59217eaaa": {
-   "id": "95ee22f59217eaaa",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Part Time Physiotherapist / Rehabilitation Physiotherapist / 3–5 Days Weekly / Up to $75/hr #HYTT",
-   "location": "Cairnhill"
-  },
-  "99cb4623696679e2": {
-   "id": "99cb4623696679e2",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "$65–$75/hr / Locum Physiotherapist / Physical Therapist / Day Rehab Centre / Office Hours / AHPC Registered #HYT",
-   "location": "Cairnhill"
-  },
-  "e8291b9de13e7889": {
-   "id": "e8291b9de13e7889",
-   "company": "PACIFIC MEDICAL RECRUITMENT & CONSULTANCY PTE. LTD.",
-   "role": "Physiotherapist (Locum, North / Northwest)",
-   "location": "Cairnhill"
-  },
-  "734e85ab0d157a89": {
-   "id": "734e85ab0d157a89",
-   "company": "PACIFIC MEDICAL RECRUITMENT & CONSULTANCY PTE. LTD.",
-   "role": "Physiotherapist (Locum, Northeast)",
-   "location": "Cairnhill"
-  },
-  "96d194e99cdf0ff0": {
-   "id": "96d194e99cdf0ff0",
-   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
-   "role": "[0580] Clinic Assistant / Patient Service - Orchard / 5.25 days - Alt Sat",
-   "location": "Orchard"
-  },
-  "db7b40d858841365": {
-   "id": "db7b40d858841365",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Min A Level / Diploma / Clinic Assistant / Clinic Receptionist / No Experience Required / Healthcare Admin Opportunity #HYT",
-   "location": "Cairnhill"
-  },
-  "abdf2fdc84c87b83": {
-   "id": "abdf2fdc84c87b83",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Min A Level / Diploma / Temp Dental Clinic Assistant / Dental Surgery Assistant / No Experience Required / Explore a Career in Dentistry #HYTT",
-   "location": "Cairnhill"
-  },
-  "3e2bf7595ef5efe1": {
-   "id": "3e2bf7595ef5efe1",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Min A Level / Diploma / Dental Assistant / Chairside Dental Assistant / No Experience Required / Gain Hands-On Dentistry Experience #HYT",
-   "location": "Cairnhill"
-  },
-  "d4eed4eda977414f": {
-   "id": "d4eed4eda977414f",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Dental Assistant (3-6 Months, Chairside Support, Training Provided) #HCG",
-   "location": "Cairnhill"
-  },
-  "b89fd455ddf9ce3e": {
-   "id": "b89fd455ddf9ce3e",
-   "company": "AP CONSULTANCY SOLUTIONS PTE. LTD.",
-   "role": "DENTAL ASSISTANT",
-   "location": "Islandwide"
-  },
-  "8440f4d05ae2cf3fc9840968ccd141d5": {
-   "id": "8440f4d05ae2cf3fc9840968ccd141d5",
+  "70faa443cd05713a206d265545cff356": {
+   "id": "70faa443cd05713a206d265545cff356",
    "company": "Lam Research",
    "role": "Field Service Engineer 1",
    "location": "Singapore"
+  },
+  "9f57303d9be0a28a6c1e21d8900230b8": {
+   "id": "9f57303d9be0a28a6c1e21d8900230b8",
+   "company": "Broadcom Inc.",
+   "role": "Equipment Technician – Wafer Fabrication",
+   "location": "Senoko"
+  },
+  "b3904c236f8092839e8fb151584415d9": {
+   "id": "b3904c236f8092839e8fb151584415d9",
+   "company": "Micron Technology",
+   "role": "Intern - Manufacturing Technician",
+   "location": "Singapore"
+  },
+  "659adeece840a5f31157d0f62f8cf30b": {
+   "id": "659adeece840a5f31157d0f62f8cf30b",
+   "company": "MSD",
+   "role": "Assoc. Spclst , Manufacturing Automation",
+   "location": "Singapore"
+  },
+  "057a43aca902af356491cbac24bbc6f9": {
+   "id": "057a43aca902af356491cbac24bbc6f9",
+   "company": "Neste Oyj",
+   "role": "Technician",
+   "location": "Singapore"
+  },
+  "75439c8e5ccac87161359cfa49f49f6b": {
+   "id": "75439c8e5ccac87161359cfa49f49f6b",
+   "company": "Micron Technology, Inc.",
+   "role": "Intern - Manufacturing Technician",
+   "location": "Fab 10N/X"
+  },
+  "1d38d514f387ea32ebba99089447276a": {
+   "id": "1d38d514f387ea32ebba99089447276a",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Maintenance Technician",
+   "location": "Singapore"
+  },
+  "9b4bc8e4745d5367": {
+   "id": "9b4bc8e4745d5367",
+   "company": "PERSOL SINGAPORE PTE. LTD.",
+   "role": "Manufacturing Technician (No experience required + Allowances)",
+   "location": "Singapore"
+  },
+  "fbd7c5822a957201": {
+   "id": "fbd7c5822a957201",
+   "company": "PERSOL SINGAPORE PTE. LTD.",
+   "role": "Technician Coach (Semicon)",
+   "location": "Marina"
+  },
+  "f286b827476099bb": {
+   "id": "f286b827476099bb",
+   "company": "ADECCO PERSONNEL PTE LTD",
+   "role": "Manufacturing Technician x30 (West) Office Hour!",
+   "location": "Cairnhill"
+  },
+  "dc680f4f495fc438": {
+   "id": "dc680f4f495fc438",
+   "company": "PERSOL SINGAPORE PTE. LTD.",
+   "role": "Cleanroom Technician (Semicon)",
+   "location": "Singapore"
+  },
+  "49e8747098c2bd9e": {
+   "id": "49e8747098c2bd9e",
+   "company": "PERSOL SINGAPORE PTE. LTD.",
+   "role": "Process Technician (Materials / Semi Con)",
+   "location": "Marina"
   },
   "9f2143576d36fbba873e701d1cfbaf53": {
    "id": "9f2143576d36fbba873e701d1cfbaf53",
@@ -4196,11 +4256,53 @@
    "role": "Assistant Service Engineer",
    "location": "Singapore"
   },
+  "64a7c6f5858ff1b6": {
+   "id": "64a7c6f5858ff1b6",
+   "company": "BEWGI-H2O PTE. LTD.",
+   "role": "Operations & Maintenance Technician",
+   "location": "D17 Changi"
+  },
+  "70e9193383fc0045": {
+   "id": "70e9193383fc0045",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "Utilities Technician / Plant Maintenance Technician / HVAC, Purified Water & Utility Systems / Tuas Pharmaceutical MNC / Up to $5K + Allowances #HYT",
+   "location": "Ang Mo Kio +1"
+  },
+  "fa7815ef0d45c4cc": {
+   "id": "fa7815ef0d45c4cc",
+   "company": "GREENSAFE INTERNATIONAL PTE. LTD.",
+   "role": "Site Supervisor cum Technician",
+   "location": "Golden Mile"
+  },
   "aae4804c0a41168d": {
    "id": "aae4804c0a41168d",
    "company": "RECRUIT NOW SINGAPORE PTE. LTD.",
    "role": "Technician cum Driver (Field) / Up till $2,600",
    "location": "D22 Jurong +2"
+  },
+  "3757a0549fef8eb3": {
+   "id": "3757a0549fef8eb3",
+   "company": "OAKTREE CONSULTING",
+   "role": "Field Service Engineer (Semiconductor Equipment, Entry Level) / $2.9K – $3.2K + $1.2K Allowance / VB (up to 3 months)",
+   "location": "Islandwide"
+  },
+  "07416b393cc750cb": {
+   "id": "07416b393cc750cb",
+   "company": "METTLER-TOLEDO (S) PTE LTD",
+   "role": "Service Technician",
+   "location": "Islandwide"
+  },
+  "f4d5c97436a65e5b": {
+   "id": "f4d5c97436a65e5b",
+   "company": "TEAMWORK ENGINEERING PTE. LTD.",
+   "role": "Technician",
+   "location": "D15 Joo Chiat"
+  },
+  "e9a6d08a2ded7dd9": {
+   "id": "e9a6d08a2ded7dd9",
+   "company": "DIRECT SEARCH ASIA PTE. LTD.",
+   "role": "Service Technician",
+   "location": "Islandwide"
   },
   "f7e97c4ca53f90ee": {
    "id": "f7e97c4ca53f90ee",
@@ -4213,6 +4315,54 @@
    "company": "RECRUIT NOW SINGAPORE PTE. LTD.",
    "role": "Service Technician (Electrician) / Up till $3,500",
    "location": "Singapore"
+  },
+  "6c0cb507b918cd72": {
+   "id": "6c0cb507b918cd72",
+   "company": "SMC MANUFACTURING (SINGAPORE) PTE LTD",
+   "role": "Technician (Automation)",
+   "location": "Singapore"
+  },
+  "22e2ecfdffbc45ad": {
+   "id": "22e2ecfdffbc45ad",
+   "company": "AMK Medical Device",
+   "role": "Diploma in Mechanical / Electrical / Mechatronics / NO EXPERIENCE REQUIRED / Production Engineering Assistant / Equipment Technician / AMK Medical Device MNC / $2.7K + Allowances #HYT",
+   "location": "Singapore"
+  },
+  "a19e1f2fa5fac4aa": {
+   "id": "a19e1f2fa5fac4aa",
+   "company": "ENLITHO PRIVATE LIMITED",
+   "role": "Technician (Wafer Fabricatiom)",
+   "location": "Singapore"
+  },
+  "a410fe76d31372d1": {
+   "id": "a410fe76d31372d1",
+   "company": "SUPERIOR AIR-CONDITIONER SERVICES",
+   "role": "aircon servicing worker",
+   "location": "Singapore"
+  },
+  "6743a5ce0769c9c7": {
+   "id": "6743a5ce0769c9c7",
+   "company": "AEROPURE ENGINEERING PTE. LTD.",
+   "role": "AIR-CONDITIONING AND REFRIGERATION ENGINEER",
+   "location": "Singapore"
+  },
+  "dc9e62e94369ab5f": {
+   "id": "dc9e62e94369ab5f",
+   "company": "AEROPURE ENGINEERING PTE. LTD.",
+   "role": "AIR-CONDITIONING AND REFRIGERATING EQUIPMENT INSTALLER",
+   "location": "Singapore"
+  },
+  "6ccd6c406aedea09": {
+   "id": "6ccd6c406aedea09",
+   "company": "RENDER PRIVATE LIMITED",
+   "role": "HVAC Engineer",
+   "location": "Singapore"
+  },
+  "168c14808b89cb0e": {
+   "id": "168c14808b89cb0e",
+   "company": "RECRUITPEDIA PTE. LTD.",
+   "role": "Electronics Test Technician (Entry Level) - VTAL",
+   "location": "Serangoon North"
   },
   "a1e8be1339dc7122": {
    "id": "a1e8be1339dc7122",
@@ -4394,6 +4544,12 @@
    "role": "Maintenance Engineer - KV",
    "location": "Islandwide"
   },
+  "861283ea8f4bd939": {
+   "id": "861283ea8f4bd939",
+   "company": "ADECCO PERSONNEL PTE LTD",
+   "role": "Maintenance Technician / URGENT / Up to $3,600 (No experience needed)",
+   "location": "D09 Cairnhill"
+  },
   "2ac63ad47150acdf": {
    "id": "2ac63ad47150acdf",
    "company": "MI EQUIPMENT PTE. LTD.",
@@ -4490,179 +4646,53 @@
    "role": "Field Service Technician",
    "location": "Singapore"
   },
-  "298b75cae78d0ea2": {
-   "id": "298b75cae78d0ea2",
-   "company": "HYUCO EMPLOYMENT AGENCY PTE. LTD.",
-   "role": "SERVICE ENGINEER",
-   "location": "Woodlands +2"
-  },
-  "a6b63b9b0172c116": {
-   "id": "a6b63b9b0172c116",
-   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
-   "role": "[2868] Service Technician (5 Days/East/Class 3 Driving License)",
-   "location": "Islandwide"
-  },
-  "2bc4a017ecd65d92": {
-   "id": "2bc4a017ecd65d92",
-   "company": "QMT INDUSTRIAL & SAFETY PTE LTD",
-   "role": "Technician",
-   "location": "Singapore"
-  },
-  "0668195d52450f99": {
-   "id": "0668195d52450f99",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Tank Farm Technician (Solvent Storage, Material Transfer, Plant Operations) #HDC1",
-   "location": "D09 Cairnhill"
-  },
-  "4202e9b95ad73831": {
-   "id": "4202e9b95ad73831",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Manufacturing Technician (Cleanroom Assembly, Bioprocessing Containers, GMP) #HDC1",
-   "location": "Cairnhill"
-  },
-  "81ef8ff496239507": {
-   "id": "81ef8ff496239507",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Manufacturing Technician – Pharma MNC (Office Hrs) #HTJ",
-   "location": "Cairnhill"
-  },
-  "5916148481678942": {
-   "id": "5916148481678942",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Water Systems Technician (Purified Water, Effluent Treatment, Utilities Operations) #HDC1",
-   "location": "Orchard"
-  },
-  "7484b16a400b1a9f": {
-   "id": "7484b16a400b1a9f",
-   "company": "ADECCO PERSONNEL PTE LTD",
-   "role": "Technician (MNC / Semicon / EAST / x50)",
-   "location": "Singapore"
-  },
-  "7d4e2d51dd64640d": {
-   "id": "7d4e2d51dd64640d",
-   "company": "YTL CEMENT TERMINAL SERVICES PTE. LTD.",
-   "role": "Electrical Engineering Technician",
-   "location": "Singapore"
-  },
-  "4be0fb51c972818d": {
-   "id": "4be0fb51c972818d",
-   "company": "LCS PTE. LTD.",
-   "role": "Electrical Engineering Technician",
-   "location": "Singapore"
-  },
-  "95e8a58386cdacb9": {
-   "id": "95e8a58386cdacb9",
-   "company": "WExpats PTE. LTD.",
-   "role": "Handyman / Maintenance Technician (Class 3 Licence)",
-   "location": "Cairnhill"
-  },
-  "de377a34adb76c427df13801a22eb5ea": {
-   "id": "de377a34adb76c427df13801a22eb5ea",
-   "company": "STMicroelectronics",
-   "role": "Assistant Maintenance Engineer - (cvd) (12hrs Rotating Shift)",
-   "location": "Singapore"
-  },
-  "55990eff3e92bd16807e6f5adea4dc54": {
-   "id": "55990eff3e92bd16807e6f5adea4dc54",
-   "company": "Astreya",
-   "role": "Field Services Technician I",
-   "location": "Singapore"
-  },
-  "d2f36ab362035199": {
-   "id": "d2f36ab362035199",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Electrical & Instrumentation Technician / E&I Maintenance Technician / Calibration, Troubleshooting & Electrical Systems / Tuas Pharma MNC / Up to $5K + Shift Allowances #HYT",
-   "location": "Tuas"
-  },
-  "70cd25cdf15c66d6": {
-   "id": "70cd25cdf15c66d6",
-   "company": "MICRON SEMICONDUCTOR ASIA OPERATIONS PTE. LTD.",
-   "role": "Automated Materials Handling System (AMHS) Technician",
-   "location": "Singapore"
-  },
-  "b1fd28f840a15b6d": {
-   "id": "b1fd28f840a15b6d",
-   "company": "CELECTI PTE. LTD.",
-   "role": "Field Service Engineer (Medical Equipment)",
-   "location": "Islandwide"
-  },
-  "bbfede247263e06e": {
-   "id": "bbfede247263e06e",
-   "company": "COMPITEK CORP. PTE. LTD.",
-   "role": "Assistant Service Engineer",
-   "location": "Islandwide"
-  },
-  "b5ce6c993523720a": {
-   "id": "b5ce6c993523720a",
-   "company": "RECRUITPEDIA PTE. LTD.",
-   "role": "Field Service Engineer (Semiconductor/ Metrology) JM",
-   "location": "Islandwide"
-  },
-  "ddef4e38abcf3625": {
-   "id": "ddef4e38abcf3625",
-   "company": "PEIR-YUAN TECHNOLOGY (SINGAPORE) PTE. LTD.",
-   "role": "Field Service Engineer",
-   "location": "Islandwide"
-  },
-  "1483079abb62b9d0": {
-   "id": "1483079abb62b9d0",
-   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
-   "role": "[0580] M&E Service Technician [Automatic Access Solutions] - Class 3 License / Training Provided / 5 days!! / $2.8k",
-   "location": "Marina"
-  },
-  "206a3634d8b6fc32": {
-   "id": "206a3634d8b6fc32",
-   "company": "ITW PTE. LTD.",
-   "role": "Field Service Engineer",
-   "location": "Islandwide"
-  },
-  "2893d2dbf5c6f617": {
-   "id": "2893d2dbf5c6f617",
-   "company": "HEXA PACIFIC PTE. LTD.",
-   "role": "Field Service Technician",
-   "location": "Singapore"
-  },
-  "700fe791302bb0b7": {
-   "id": "700fe791302bb0b7",
-   "company": "MIEUX PTE. LTD.",
-   "role": "Field Service Technician",
-   "location": "Singapore"
-  },
-  "f402e9350bac8d9e": {
-   "id": "f402e9350bac8d9e",
-   "company": "STAR SHIPCARE PTE. LTD.",
-   "role": "Marine Service Technician (FFA, LSA)",
-   "location": "Singapore"
-  },
-  "c94b3919612a24f3": {
-   "id": "c94b3919612a24f3",
-   "company": "CONTROL TECH ASIA PTE. LTD.",
-   "role": "SERVICE ENGINEER",
-   "location": "Islandwide"
-  },
-  "07a6fb4e59e47f8c": {
-   "id": "07a6fb4e59e47f8c",
-   "company": "COMPITEK CORP. PTE. LTD.",
-   "role": "Service Technician (Woodlands)",
-   "location": "Singapore"
-  },
-  "d04286b1ab230d67": {
-   "id": "d04286b1ab230d67",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Wastewater Treatment Technician / Water Treatment Plant Technician / Diploma in Relevant Discipline / Tuas Pharma MNC / Up to $3.8K + Allowances #HYT",
-   "location": "Tuas"
-  },
-  "1b13121c2c98779fb5f286e71b544fc5": {
-   "id": "1b13121c2c98779fb5f286e71b544fc5",
-   "company": "Mango",
-   "role": "Sales Assistant",
-   "location": "Singapore"
+  "cb7ee3619301b044dac5426908d123ed": {
+   "id": "cb7ee3619301b044dac5426908d123ed",
+   "company": "Nike Digital",
+   "role": "Retail Associate Ii (foh)",
+   "location": "Central Singapore"
   },
   "0ab3efe619b67162": {
    "id": "0ab3efe619b67162",
    "company": "AURATALENTSG",
    "role": "🫟 SALES ASSOCIATE [Entry Level - Training Provided] 🫟",
    "location": "D11 Watten Estate"
+  },
+  "d3a4976ccb6b707c": {
+   "id": "d3a4976ccb6b707c",
+   "company": "STRIKE TALENTS PTE. LTD.",
+   "role": "🔥 Sales & Marketing Associate / No Experience Needed",
+   "location": "Islandwide"
+  },
+  "b57b555ba05d8172": {
+   "id": "b57b555ba05d8172",
+   "company": "ALTIUS ORG",
+   "role": "🌎 (Travel opportunities) Sales & Events Associate",
+   "location": "Islandwide"
+  },
+  "1be6460810e23705": {
+   "id": "1be6460810e23705",
+   "company": "AURATALENTSG",
+   "role": "🫟 EVENTS CUSTOMER SERVICE (SALES) (ENTRY LEVEL - TRAINING PROVIDED) 🫟",
+   "location": "Singapore"
+  },
+  "312f777d6c7d032c": {
+   "id": "312f777d6c7d032c",
+   "company": "JK PLANET ENTERPRISE",
+   "role": "Retail Assistant",
+   "location": "Islandwide"
+  },
+  "b360ed602736af9d": {
+   "id": "b360ed602736af9d",
+   "company": "MILLENNIUM INTEGRATED SERVICES SINGAPORE PTE. LTD.",
+   "role": "Cleaning Service Associate",
+   "location": "Singapore"
+  },
+  "1b13121c2c98779fb5f286e71b544fc5": {
+   "id": "1b13121c2c98779fb5f286e71b544fc5",
+   "company": "Mango",
+   "role": "Sales Assistant",
+   "location": "Singapore"
   },
   "f4f575c6b296c56b": {
    "id": "f4f575c6b296c56b",
@@ -4676,11 +4706,53 @@
    "role": "🌎 (Travel perks) Sales & Events Associate",
    "location": "Islandwide"
   },
-  "1be6460810e23705": {
-   "id": "1be6460810e23705",
-   "company": "AURATALENTSG",
-   "role": "🫟 EVENTS CUSTOMER SERVICE (SALES) (ENTRY LEVEL - TRAINING PROVIDED) 🫟",
+  "303da058800282e5": {
+   "id": "303da058800282e5",
+   "company": "WAVEWORKS",
+   "role": "Marketing & Sales Associate (Office Hours/High Payout)",
+   "location": "Marina"
+  },
+  "447f668eeebc7e81": {
+   "id": "447f668eeebc7e81",
+   "company": "OYF TRADING PTE. LTD.",
+   "role": "Sales Associates-Part-time",
+   "location": "Islandwide"
+  },
+  "d4ebdd7136b0dced": {
+   "id": "d4ebdd7136b0dced",
+   "company": "TEKKA GOLDSMITH & JEWELLERY PTE. LTD.",
+   "role": "Retail Sales Executive (Jewellery & E-Commerce)",
+   "location": "Little India"
+  },
+  "a16f74f0930f8683": {
+   "id": "a16f74f0930f8683",
+   "company": "Guardian Health & Beauty",
+   "role": "Retail Sales Associate (Guardian Health & Beauty)",
    "location": "Singapore"
+  },
+  "a029ede421dd6881": {
+   "id": "a029ede421dd6881",
+   "company": "POH HENG JEWELLERY (PRIVATE) LIMITED",
+   "role": "Jewellery Retail Sales (Basic + High Commission, Islandwide)",
+   "location": "Singapore"
+  },
+  "9ba47dcad0bbd504": {
+   "id": "9ba47dcad0bbd504",
+   "company": "BAKE ANTHEM",
+   "role": "Bakery Retail Assistant",
+   "location": "D21 Upper Bukit Timah"
+  },
+  "fc27951def3d5e7f": {
+   "id": "fc27951def3d5e7f",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "*URGENT* Part-Time Retail Staff / Luxury Brand, 3-4 days a week, Up to $15/hr, Island wide #HJY",
+   "location": "Ngee Ann City"
+  },
+  "37d02da8de267d3d": {
+   "id": "37d02da8de267d3d",
+   "company": "TEAMLINK MARKETING PTE LTD",
+   "role": "Havaianas Retail Associate (Full Time) / Takashimaya Orchard",
+   "location": "Cairnhill"
   },
   "a857a16019050b97": {
    "id": "a857a16019050b97",
@@ -4688,11 +4760,71 @@
    "role": "Class 3 Driver cum Store Assistant / Up till $2,500",
    "location": "Singapore"
   },
+  "08f4a74c0a1fd8f9": {
+   "id": "08f4a74c0a1fd8f9",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "Patient Service Associate (Healthcare, year, East, $2500) #HJY",
+   "location": "Cairnhill"
+  },
+  "74e243eb3e76f64b": {
+   "id": "74e243eb3e76f64b",
+   "company": "C P WORLD PTE. LTD.",
+   "role": "Customer Service",
+   "location": "Singapore"
+  },
+  "ee7f7459d05e28f5": {
+   "id": "ee7f7459d05e28f5",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "**Immediate** (Min 3 Months) Temp Patient Service Associate @ Sengkang - Up to $13/hr #HLV",
+   "location": "Singapore"
+  },
   "6d8456f597acf03a": {
    "id": "6d8456f597acf03a",
    "company": "CJ LOGISTICS ASIA PTE. LTD.",
    "role": "Warehouse Assistant",
    "location": "Islandwide"
+  },
+  "bbb465ddeed46923": {
+   "id": "bbb465ddeed46923",
+   "company": "XPERT EMPLOYMENT PTE. LTD.",
+   "role": "Warehouse Assistant",
+   "location": "Little India"
+  },
+  "ceee648124345ab3": {
+   "id": "ceee648124345ab3",
+   "company": "LF LOGISTICS SERVICES PTE. LTD.",
+   "role": "Warehouse Assistant (With/without Forklift/ Reach Truck Experience)",
+   "location": "Islandwide"
+  },
+  "9041ff1acb2bd16d": {
+   "id": "9041ff1acb2bd16d",
+   "company": "PRIME SUPERMARKET LIMITED",
+   "role": "Warehouse Assistant",
+   "location": "Singapore"
+  },
+  "92aa74038bd2fbaa": {
+   "id": "92aa74038bd2fbaa",
+   "company": "SYSTEMS ON SILICON MANUFACTURING COMPANY PTE LTD",
+   "role": "Warehouse Assistant",
+   "location": "Singapore"
+  },
+  "7f973ab00d0027da": {
+   "id": "7f973ab00d0027da",
+   "company": "BANLI TRADING PTE. LTD.",
+   "role": "Warehouse Assistant",
+   "location": "Singapore"
+  },
+  "bb0f1ef5dc38087b": {
+   "id": "bb0f1ef5dc38087b",
+   "company": "Kenson Enterprise (PTE) LTD",
+   "role": "DELIVERY DRIVER CUM WAREHOUSE ASSISTANT",
+   "location": "Singapore"
+  },
+  "9f10037ca6edaac2": {
+   "id": "9f10037ca6edaac2",
+   "company": "OIL FIELD SUPPLIES & EQUIPMENT PTE. LTD.",
+   "role": "Sales Coordinator",
+   "location": "Singapore"
   },
   "a61ef4ce22060590": {
    "id": "a61ef4ce22060590",
@@ -4994,154 +5126,16 @@
    "role": "Sales & Marketing Coordinator (Full-Time)",
    "location": "Islandwide"
   },
-  "487ecd10fe3137e5": {
-   "id": "487ecd10fe3137e5",
-   "company": "PEOPLE PROFILERS PTE. LTD.",
-   "role": "Sales Coordinator / Customer Services, Tampines",
-   "location": "Tampines North"
-  },
-  "ab78b5aa529a0a2e": {
-   "id": "ab78b5aa529a0a2e",
-   "company": "Bestlabs Singapore Pte. Ltd.",
-   "role": "SALES CO-ORDINATOR",
+  "508f4a754d3006bdd51ab0e946497481": {
+   "id": "508f4a754d3006bdd51ab0e946497481",
+   "company": "NTT Communications",
+   "role": "Hr Intern",
    "location": "Singapore"
   },
-  "ff0b468785ec1a51": {
-   "id": "ff0b468785ec1a51",
-   "company": "STONRICH PTE. LTD.",
-   "role": "Sales Coordinator",
-   "location": "Singapore"
-  },
-  "0f934decf6e7f1f4aa56d1c6f267fa16": {
-   "id": "0f934decf6e7f1f4aa56d1c6f267fa16",
-   "company": "DBS Bank",
-   "role": "Analyst/ Associate, Customer Service Officer, Customer Centre, Group Csh, Group Coo",
-   "location": "East"
-  },
-  "89ad9eb34d660191eb19e5000a96ee23": {
-   "id": "89ad9eb34d660191eb19e5000a96ee23",
-   "company": "Doctor Anywhere Pte Ltd",
-   "role": "Patient Service Associate",
-   "location": "Singapore"
-  },
-  "2b8329ecb6c36eda": {
-   "id": "2b8329ecb6c36eda",
-   "company": "ALTIUS ORG",
-   "role": "🥳 Sales & Events Associate",
-   "location": "Islandwide"
-  },
-  "d9379610d631be6c": {
-   "id": "d9379610d631be6c",
-   "company": "ALTIUS ORG",
-   "role": "(Entry level) Events & Sales Associate",
-   "location": "Islandwide"
-  },
-  "feb5838628264090": {
-   "id": "feb5838628264090",
-   "company": "WAVEWORKS",
-   "role": "🚀 Immediate / Sales & Marketing Associate (Training Provided / Office hours)",
-   "location": "Islandwide"
-  },
-  "3c3481622589e8b4": {
-   "id": "3c3481622589e8b4",
-   "company": "ELEVATEH ORG",
-   "role": "Events & Sales Junior",
-   "location": "D01 Marina"
-  },
-  "84008c2920dce6b3": {
-   "id": "84008c2920dce6b3",
-   "company": "DASH Organisation",
-   "role": "Project Sales Associate / Entry Level",
-   "location": "Hillview"
-  },
-  "6604efca69067b76": {
-   "id": "6604efca69067b76",
-   "company": "MAXIMUS ORGANISATION SG PTE. LTD.",
-   "role": "SALES ASSOCIATE NEEDED (MON–FRI) / NO EXPERIENCE NEEDED, STEP-BY-STEP TRAINING",
-   "location": "Marina"
-  },
-  "c547a4326e2e6e68": {
-   "id": "c547a4326e2e6e68",
-   "company": "WAVEWORKS",
-   "role": "🚀 Junior Sales Associate (Learn & Get Paid/Mentorship)",
-   "location": "Marina"
-  },
-  "8c82fcd6bce5442f": {
-   "id": "8c82fcd6bce5442f",
-   "company": "SUNDAY BEDDING PTE. LTD.",
-   "role": "Retail Sales Associate",
-   "location": "Islandwide"
-  },
-  "006af78d8217db5d": {
-   "id": "006af78d8217db5d",
-   "company": "MAXIMUS ORGANISATION SG PTE. LTD.",
-   "role": "FACE-TO-FACE MARKETING AND SALES ASSOCIATE (MON–FRI) / TRAINING PROVIDED",
-   "location": "Marina"
-  },
-  "1eca4abcea50b5e4": {
-   "id": "1eca4abcea50b5e4",
-   "company": "TALENT FIRST PTE. LTD.",
-   "role": "Retail Sales Associate / Up to $3,000 Basic + Commission / Islandwide",
-   "location": "Islandwide"
-  },
-  "53d42763629dd7af": {
-   "id": "53d42763629dd7af",
-   "company": "SNACKFIRST PTE. LTD.",
-   "role": "Snack Ambassador Retail Part Time (1 to 2 Days )",
-   "location": "Singapore"
-  },
-  "6cd2e5a7879bf1ef": {
-   "id": "6cd2e5a7879bf1ef",
-   "company": "WINE TRADE ASIA PTE. LTD.",
-   "role": "Retail Assistant",
-   "location": "Islandwide"
-  },
-  "d15c839783a4bdfd": {
-   "id": "d15c839783a4bdfd",
-   "company": "JDA WMS PTE. LTD.",
-   "role": "Retail Assistant (F&B / 5.5-day work week / East Region)",
-   "location": "Middle Road"
-  },
-  "2a5dc76693f6daee": {
-   "id": "2a5dc76693f6daee",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "Retail Assistant (Beauty Industry) / $2500 - $3000 + Comms",
-   "location": "Islandwide"
-  },
-  "0f3bc4f20f06466d": {
-   "id": "0f3bc4f20f06466d",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "TEMPORARY RETAIL ASSISTANT @ ORCHARD / CHRISTMAS EVENT / $12.50/HR / TILL END DEC",
-   "location": "Orchard"
-  },
-  "a12e9bf421136b34": {
-   "id": "a12e9bf421136b34",
-   "company": "POLLYANNA ENTERPRISE",
-   "role": "Retail Assistants (Part-time)",
-   "location": "Singapore"
-  },
-  "34eca6a1e3959189": {
-   "id": "34eca6a1e3959189",
-   "company": "ONE01",
-   "role": "Sales Assistant / Training Provided",
-   "location": "Islandwide"
-  },
-  "346f86e09e47f553": {
-   "id": "346f86e09e47f553",
-   "company": "RIFAAN SG PTE. LTD.",
-   "role": "STORE ASSISTANT",
-   "location": "Singapore"
-  },
-  "79d6d2aa2d3236c1be8a41fd76756759": {
-   "id": "79d6d2aa2d3236c1be8a41fd76756759",
-   "company": "PSA International Pte Ltd",
-   "role": "Temporary Billing & Operations Administrative Assistant (6-month Contract)",
-   "location": "Singapore Au"
-  },
-  "1b72ae8781ae510b": {
-   "id": "1b72ae8781ae510b",
-   "company": "DIRECT SEARCH ASIA PTE. LTD.",
-   "role": "Logistic Coordinator",
+  "37dae24fd33f0009": {
+   "id": "37dae24fd33f0009",
+   "company": "NXTLVL.UP",
+   "role": "Junior Events & Marketing Rep (Training Provided)",
    "location": "Islandwide"
   },
   "f5d9dcfc56d373f5": {
@@ -5150,17 +5144,23 @@
    "role": "🫟 Brand Events Executive 🫟 (Training Provided - Entry Level)",
    "location": "D11 Watten Estate"
   },
-  "cdf68b71e9bcce97": {
-   "id": "cdf68b71e9bcce97",
-   "company": "ALTIUS ORG",
-   "role": "Event",
-   "location": "Marina"
-  },
   "a1bc9b5400982dd6": {
    "id": "a1bc9b5400982dd6",
    "company": "AURATALENTSG",
    "role": "🫟 (Entry-Level) Customer Service Events Coordinator 🫟",
    "location": "D11 Watten Estate"
+  },
+  "2d6eb4b91bc15d86": {
+   "id": "2d6eb4b91bc15d86",
+   "company": "AURATALENTSG",
+   "role": "🌟Events Coordinator Associate [Training Provided] 🌟",
+   "location": "Marina"
+  },
+  "8fdb6d9ab8e0d22a": {
+   "id": "8fdb6d9ab8e0d22a",
+   "company": "ALTIUS ORG",
+   "role": "🎉 Events & Marketing Executive",
+   "location": "Islandwide"
   },
   "6b56d4b3ae10f1a3": {
    "id": "6b56d4b3ae10f1a3",
@@ -5173,6 +5173,348 @@
    "company": "AURATALENTSG",
    "role": "👾 BRAND MARKETING ASSISTANT (MENTORSHIP PROVIDED) 👾",
    "location": "D23 Hillview"
+  },
+  "b6bc9a67f2f3dcf3": {
+   "id": "b6bc9a67f2f3dcf3",
+   "company": "AURATALENTSG",
+   "role": "📈 [NO EXPERIENCE] Brand Marketing Assistant 📈",
+   "location": "D01 Marina"
+  },
+  "5a0a862709cb4c84": {
+   "id": "5a0a862709cb4c84",
+   "company": "MONOLITH MARKETING",
+   "role": "Junior Sales & Marketing Crew (Office hours, Progression, No-exp needed)",
+   "location": "Kranji +3"
+  },
+  "0374142bedf7df25": {
+   "id": "0374142bedf7df25",
+   "company": "ELEVATEH ORG",
+   "role": "Brand Marketing Assistant (Travel Opportunities)",
+   "location": "Marina"
+  },
+  "fde1bfffeea0f6b0": {
+   "id": "fde1bfffeea0f6b0",
+   "company": "AXISREACH RECRUITMENT",
+   "role": "🌟 MARKETING ASSOCIATES / NO EXP NEEDED ‼️💥",
+   "location": "Singapore"
+  },
+  "79d6d2aa2d3236c1be8a41fd76756759": {
+   "id": "79d6d2aa2d3236c1be8a41fd76756759",
+   "company": "PSA International Pte Ltd",
+   "role": "Temporary Billing & Operations Administrative Assistant (6-month Contract)",
+   "location": "Singapore Au"
+  },
+  "23b94c954b742756": {
+   "id": "23b94c954b742756",
+   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
+   "role": "Claims Admin Assistant / Automotive / Up to $3k / Toh Guan - JL99",
+   "location": "Toh Guan"
+  },
+  "a5cec25dd143c236": {
+   "id": "a5cec25dd143c236",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "*URGENT* Admin Assistant / 4 Months, Up to $22/hr, Raffles Place #HJY",
+   "location": "Raffles Place"
+  },
+  "f549ec4dae7bf40c": {
+   "id": "f549ec4dae7bf40c",
+   "company": "REVUP PROSERVICES PTE. LTD.",
+   "role": "Temp Admin Assistant / 3 Months",
+   "location": "Golden Mile"
+  },
+  "077ca31ee4034565": {
+   "id": "077ca31ee4034565",
+   "company": "KIDNEY DIALYSIS FOUNDATION LIMITED",
+   "role": "Temp Admin Asst (Mid Dec 26- End June 27)",
+   "location": "Anson"
+  },
+  "fa444000bc5c165e": {
+   "id": "fa444000bc5c165e",
+   "company": "GOODMAN EMPLOYMENT AGENCY",
+   "role": "Admin Assist (Location: Jalan Pemimpin)",
+   "location": "Jalan Pemimpin"
+  },
+  "2935d3861fa9eaf3": {
+   "id": "2935d3861fa9eaf3",
+   "company": "KITA SOLUTIONS PTE. LTD.",
+   "role": "Customer Service Assistant/Executive",
+   "location": "High Street"
+  },
+  "2119abc771ea8a6a": {
+   "id": "2119abc771ea8a6a",
+   "company": "AMBITION GROUP SINGAPORE PTE. LTD.",
+   "role": "*Holiday Job* Administrative Assistant (3 - 12 months)",
+   "location": "Islandwide"
+  },
+  "ddc8fcb8d9137385": {
+   "id": "ddc8fcb8d9137385",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "1 Year Contract Education Admin Executive (up to $4500) - West #NJE",
+   "location": "Cairnhill"
+  },
+  "d6db6244101c9cce": {
+   "id": "d6db6244101c9cce",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "1 Year Contract Admin Executive (Education) (up to $3500) - West #NJE",
+   "location": "Orchard"
+  },
+  "1ae846ac2e5a6212": {
+   "id": "1ae846ac2e5a6212",
+   "company": "EQUE PTE. LTD.",
+   "role": "ADMINISTRATIVE ASSISTANT [INZ-003-11]",
+   "location": "Islandwide"
+  },
+  "b660c128130b6614": {
+   "id": "b660c128130b6614",
+   "company": "OIL FIELD SUPPLIES & EQUIPMENT PTE. LTD.",
+   "role": "Admin Assistant",
+   "location": "Singapore"
+  },
+  "05d9226f24c9a919": {
+   "id": "05d9226f24c9a919",
+   "company": "EDUCARE HUMAN CAPITAL PRIVATE LIMITED",
+   "role": "Receptionist Cum Admin Assistant (School) #2209",
+   "location": "Singapore"
+  },
+  "17ac213c8013a829": {
+   "id": "17ac213c8013a829",
+   "company": "HUATIONG CONTRACTOR PTE LTD",
+   "role": "Admin Assistant (Purchasing Support)",
+   "location": "Singapore"
+  },
+  "c8f8974f8cdfad9b": {
+   "id": "c8f8974f8cdfad9b",
+   "company": "NEWSTATE STENHOUSE (S) PTE LTD",
+   "role": "ADMINISTRATIVE ASSISTANT",
+   "location": "Singapore"
+  },
+  "56659a1d42567d89": {
+   "id": "56659a1d42567d89",
+   "company": "OPUS IT SERVICES PTE LTD",
+   "role": "Part-Time Printing Assistant (School / Bukit Batok / 4 Hours Daily)",
+   "location": "Singapore"
+  },
+  "11e4798ccaec0c2b": {
+   "id": "11e4798ccaec0c2b",
+   "company": "BAN TIONG SOON CONTRACTOR PTE. LTD.",
+   "role": "administrative assisstant",
+   "location": "Singapore"
+  },
+  "474dac5df679aafa": {
+   "id": "474dac5df679aafa",
+   "company": "B2K PET PRODUCTS PTE. LTD.",
+   "role": "Admin Assistant",
+   "location": "Singapore"
+  },
+  "247aab4adab02861": {
+   "id": "247aab4adab02861",
+   "company": "NEXT ESSENTIAL PTE. LTD.",
+   "role": "ADMINISTRATIVE ASSISTANT",
+   "location": "Singapore"
+  },
+  "0ebfc049fc0e963e": {
+   "id": "0ebfc049fc0e963e",
+   "company": "NEXZ ESSENTIAL PTE. LTD.",
+   "role": "ADMINISTRATIVE ASSISTANT",
+   "location": "Singapore"
+  },
+  "1d2676e749531820": {
+   "id": "1d2676e749531820",
+   "company": "STAFFLINK SERVICES PRIVATE LIMITED",
+   "role": "Executive Assistant - (No exp. OK!)",
+   "location": "Suntec"
+  },
+  "02e493c82c767d53": {
+   "id": "02e493c82c767d53",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "1 Year Contract Executive Assistant - Central (up to $3000) #NJE",
+   "location": "Cairnhill"
+  },
+  "8cb13fc13a0b8da2": {
+   "id": "8cb13fc13a0b8da2",
+   "company": "BUSINESSIT Pte Ltd",
+   "role": "Assistant Project Coordinator",
+   "location": "Islandwide"
+  },
+  "2b324e799dbe3ca0": {
+   "id": "2b324e799dbe3ca0",
+   "company": "MAINE CONSULTING MANAGEMENT NETWORK PTE. LTD.",
+   "role": "Project Coordinator",
+   "location": "Scotts Road"
+  },
+  "3c63876ac6a6527d": {
+   "id": "3c63876ac6a6527d",
+   "company": "ENERGY RENEWAL PTE. LTD.",
+   "role": "Project & Solution Coordinator",
+   "location": "Singapore"
+  },
+  "96986c8e28a302d6": {
+   "id": "96986c8e28a302d6",
+   "company": "VALOR ORGANISATION PTE. LTD.",
+   "role": "Product Marketing Executive (Entry Level)",
+   "location": "D01 Marina"
+  },
+  "55c95b9b37771986": {
+   "id": "55c95b9b37771986",
+   "company": "V1N ASCEND MARKETING",
+   "role": "💡 Marketing & Client Engagement Associate",
+   "location": "Islandwide"
+  },
+  "4e18149e4ce666ea": {
+   "id": "4e18149e4ce666ea",
+   "company": "ONE01",
+   "role": "Marketing Coordinator",
+   "location": "Singapore"
+  },
+  "1b72ae8781ae510b": {
+   "id": "1b72ae8781ae510b",
+   "company": "DIRECT SEARCH ASIA PTE. LTD.",
+   "role": "Logistic Coordinator",
+   "location": "Islandwide"
+  },
+  "56ef793f13a07805": {
+   "id": "56ef793f13a07805",
+   "company": "HRNET VENTURES PTE. LTD.",
+   "role": "20x Logistics Assistant / 12Hr Day or Night Shift / Sunview or Woodlands / Up to $2.5k w/ Forklift",
+   "location": "Sunview"
+  },
+  "a0a1510e9b0ac8cf": {
+   "id": "a0a1510e9b0ac8cf",
+   "company": "TALENT FIRST PTE. LTD.",
+   "role": "Logistic Coordinator",
+   "location": "Islandwide"
+  },
+  "15bef01f945a26f9": {
+   "id": "15bef01f945a26f9",
+   "company": "HAID BIOTECHNOLOGY INDUSTRY (SINGAPORE) PTE. LTD.",
+   "role": "Operations/ Logistics Executive",
+   "location": "Singapore"
+  },
+  "66ff9f052316bd20": {
+   "id": "66ff9f052316bd20",
+   "company": "EA RECRUITMENT PTE. LTD.",
+   "role": "Production Admin Coordinator (Material & Inventory Control / Manufacturing / West / 5 Days)",
+   "location": "Singapore"
+  },
+  "b5cdd8a6372e28c2": {
+   "id": "b5cdd8a6372e28c2",
+   "company": "ALIGN RECRUITMENT PTE. LTD.",
+   "role": "Coordinator (lighting industry exp)",
+   "location": "Singapore"
+  },
+  "4a36d1951e2b5727": {
+   "id": "4a36d1951e2b5727",
+   "company": "R W MARINE SERVICES PTE. LTD.",
+   "role": "Operation cum Technical Executive",
+   "location": "D05 Pasir Panjang"
+  },
+  "f891ae03f1ca9f57": {
+   "id": "f891ae03f1ca9f57",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "1 Year Contract Operation Assistant - East (up to $2800) #NJE",
+   "location": "Cairnhill"
+  },
+  "74ab678a275a578b": {
+   "id": "74ab678a275a578b",
+   "company": "SRI BALAJI IT CORPORATION PTE. LTD.",
+   "role": "COORDINATOR",
+   "location": "23 Hillview"
+  },
+  "c13a6162db8fde22": {
+   "id": "c13a6162db8fde22",
+   "company": "JET ASIA MANAGEMENT PTE. LTD.",
+   "role": "Flight Coordinator",
+   "location": "Seletar"
+  },
+  "6313776446d97b6b": {
+   "id": "6313776446d97b6b",
+   "company": "MAXHUNT RESOURCE PTE. LTD.",
+   "role": "0712 Operation support officer ( Grear-up room)/Boon Lay MRT",
+   "location": "Boon Lay MRT"
+  },
+  "0a92bce310ac416c": {
+   "id": "0a92bce310ac416c",
+   "company": "JURONG PORT PTE LTD",
+   "role": "Port Operations Specialist (Class 4 license!)",
+   "location": "D22 Jurong +3"
+  },
+  "cdf68b71e9bcce97": {
+   "id": "cdf68b71e9bcce97",
+   "company": "ALTIUS ORG",
+   "role": "Event",
+   "location": "Marina"
+  },
+  "ccb55cc759851586": {
+   "id": "ccb55cc759851586",
+   "company": "EQUE PTE. LTD.",
+   "role": "EVENTS EXECUTIVE [INZ-003-11]",
+   "location": "Islandwide"
+  },
+  "e29a52a6e82f9d66": {
+   "id": "e29a52a6e82f9d66",
+   "company": "NOVEX ORGANIZATION",
+   "role": "🍀Events & Roadshows Executive [Personal Development]",
+   "location": "Singapore"
+  },
+  "00e7bf269db9ab53": {
+   "id": "00e7bf269db9ab53",
+   "company": "NOVEX ORGANIZATION",
+   "role": "🦋 Events & Promotions Associate [Personal development]",
+   "location": "Singapore"
+  },
+  "628335c86c0db2f0": {
+   "id": "628335c86c0db2f0",
+   "company": "PNH RESOURCES PTE LTD",
+   "role": "Safety Coordinator (Freelancer)",
+   "location": "Islandwide"
+  },
+  "57fdc9b913679634": {
+   "id": "57fdc9b913679634",
+   "company": "GOODMAN ENVIRONMENTAL PTE LTD",
+   "role": "Safety Coordinator (Freelancer)",
+   "location": "Islandwide"
+  },
+  "4fc85a0db67c852e": {
+   "id": "4fc85a0db67c852e",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "*PERM* Clinical Trial Assistant (Office Hours) #HRY",
+   "location": "Islandwide"
+  },
+  "dd58f9012aaff746": {
+   "id": "dd58f9012aaff746",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "6 Months Temp Pharmacy Assistant @Tai Seng (No Exp Ok, Resume Booster) - Up to $15/hr #HLV",
+   "location": "Cairnhill"
+  },
+  "aabb78e0e14f0a7d": {
+   "id": "aabb78e0e14f0a7d",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "12 Months HR Admin (Bank) - Entry Level #NJN",
+   "location": "Yio Chu Kang +1"
+  },
+  "7007cbb2414ea168": {
+   "id": "7007cbb2414ea168",
+   "company": "RECRUIT EXPRESS PTE LTD",
+   "role": "3 Months HR Intern / Assistant (Entry Level) #NJN",
+   "location": "Orchard"
+  },
+  "9077603ee3c48cb4": {
+   "id": "9077603ee3c48cb4",
+   "company": "NOVEX ORGANIZATION",
+   "role": "🎉 Entry-Level Events & Marketing Assistant / No Experience Needed!",
+   "location": "Islandwide"
+  },
+  "74401f5f008bccf6": {
+   "id": "74401f5f008bccf6",
+   "company": "MYLIFESTYLE INTERIOR PTE. LTD.",
+   "role": "Marketing Assistant",
+   "location": "Singapore"
+  },
+  "aea9cac19d2d5e9f": {
+   "id": "aea9cac19d2d5e9f",
+   "company": "BUSINESS EDGE PERSONNEL SERVICES PTE LTD",
+   "role": "Legal Assistant",
+   "location": "Singapore"
   },
   "82b8083ec7506ce9": {
    "id": "82b8083ec7506ce9",
@@ -5263,354 +5605,6 @@
    "company": "RECRUIT EXPRESS PTE LTD",
    "role": "*New* Secretarial Administrative Associate - #HJZ",
    "location": "Cairnhill"
-  },
-  "977ee3344cc8b638": {
-   "id": "977ee3344cc8b638",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Administrative Associate / Central Region - #HJZ",
-   "location": "Cairnhill"
-  },
-  "8716dfdae2a18f38": {
-   "id": "8716dfdae2a18f38",
-   "company": "RECRUITPEDIA PTE. LTD.",
-   "role": "Admin Assistant (1 Year Contract) - Central Area",
-   "location": "Central Area"
-  },
-  "3686aec6f4866240": {
-   "id": "3686aec6f4866240",
-   "company": "KIAN HUAT METAL PTE LTD",
-   "role": "Administrative Assistant",
-   "location": "Singapore"
-  },
-  "eceaf0e7e3823456": {
-   "id": "eceaf0e7e3823456",
-   "company": "OCEANDRIVE NETWORKS PTE. LTD.",
-   "role": "Executive Assistant",
-   "location": "Marina"
-  },
-  "fa8e2a69b4009e31": {
-   "id": "fa8e2a69b4009e31",
-   "company": "BUSINESS EDGE PERSONNEL SERVICES PTE LTD",
-   "role": "Admin Executive (Workshops & Meetings) / City Hall",
-   "location": "Singapore"
-  },
-  "a3dcf28026573b1f": {
-   "id": "a3dcf28026573b1f",
-   "company": "GROWTH SYNDICATE",
-   "role": "Junior Client Development & Marketing Executive",
-   "location": "Islandwide"
-  },
-  "629f63140b71b090": {
-   "id": "629f63140b71b090",
-   "company": "ALTIUS ORG",
-   "role": "(Fresh grads / Training provided) Events Associate",
-   "location": "Islandwide"
-  },
-  "148898f4a047a25e": {
-   "id": "148898f4a047a25e",
-   "company": "AURATALENTSG",
-   "role": "🪩 [Entry Level] Events Management & Sales (Training Provided) 🪩",
-   "location": "D05 Pasir Panjang"
-  },
-  "b7e72a94f9701d34": {
-   "id": "b7e72a94f9701d34",
-   "company": "WAVEWORKS",
-   "role": "🚀 Beyond the Office / Your Next Adventure Awaits",
-   "location": "Islandwide"
-  },
-  "7b8dce673d05a79d": {
-   "id": "7b8dce673d05a79d",
-   "company": "WAVEWORKS",
-   "role": "📸 Meet People, Explore Places, Create Experiences",
-   "location": "Islandwide"
-  },
-  "edab184e73fc1808": {
-   "id": "edab184e73fc1808",
-   "company": "AHAVAH STUDENT CARE",
-   "role": "Pamphlet Distribution",
-   "location": "Singapore"
-  },
-  "b6bc9a67f2f3dcf3": {
-   "id": "b6bc9a67f2f3dcf3",
-   "company": "AURATALENTSG",
-   "role": "📈 [NO EXPERIENCE] Brand Marketing Assistant 📈",
-   "location": "Marina"
-  },
-  "b413db3296bdaa3b7aaa0e97530315fa": {
-   "id": "b413db3296bdaa3b7aaa0e97530315fa",
-   "company": "Monetary Authority of Singapore (MAS)",
-   "role": "Executive Assistant",
-   "location": "Singapore"
-  },
-  "234542c92e73c5a2411a5711eb3353c0": {
-   "id": "234542c92e73c5a2411a5711eb3353c0",
-   "company": "Ericsson",
-   "role": "Executive Assistant",
-   "location": "Singapore"
-  },
-  "4c3d6378c6a612a9": {
-   "id": "4c3d6378c6a612a9",
-   "company": "RECRUITPEDIA PTE. LTD.",
-   "role": "Administrative Assistant (1 Year Contract) /Central",
-   "location": "Central"
-  },
-  "7ee37257db5294e1": {
-   "id": "7ee37257db5294e1",
-   "company": "JOB EXPRESS SERVICES PTE. LTD.",
-   "role": "Operations Admin Assistant (Up to $4000)",
-   "location": "71 Bukit Batok Crescent Prestige Centre"
-  },
-  "df1288ff6ccb9ce6": {
-   "id": "df1288ff6ccb9ce6",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "3-6 months Admin Assistant ($2700) #HJO",
-   "location": "Islandwide"
-  },
-  "0fc3b8834964b9ac": {
-   "id": "0fc3b8834964b9ac",
-   "company": "LIKO CONSTRUCTION PTE. LTD.",
-   "role": "Admin Operation Assistant",
-   "location": "51 Bukit Batok Crescent Unity Centre"
-  },
-  "d467d38c02fc73b3": {
-   "id": "d467d38c02fc73b3",
-   "company": "ADECCO PERSONNEL PTE LTD",
-   "role": "Administrative Assistant (School/ Contract/ Govt)",
-   "location": "Cairnhill"
-  },
-  "398ca9e24c292ca6": {
-   "id": "398ca9e24c292ca6",
-   "company": "BGC GROUP PTE. LTD.",
-   "role": "Admin Assistant (Salary up to $2.8K / East Region)",
-   "location": "Anson"
-  },
-  "64a7ba493f75e23c": {
-   "id": "64a7ba493f75e23c",
-   "company": "SUNNYHILL ACE PTE. LTD.",
-   "role": "Administrative Assistant (School General Office / West Region)",
-   "location": "Islandwide"
-  },
-  "c434f3f9a4440d70": {
-   "id": "c434f3f9a4440d70",
-   "company": "CSP MAINTENANCE PTE LTD",
-   "role": "Administrative Assistant",
-   "location": "Singapore"
-  },
-  "bb98db319ec7594c": {
-   "id": "bb98db319ec7594c",
-   "company": "GREENSAFE INTERNATIONAL PTE. LTD.",
-   "role": "GEAR-Up Room Assistant #Jurong West",
-   "location": "Singapore"
-  },
-  "a0b9b42352516640": {
-   "id": "a0b9b42352516640",
-   "company": "ANALYTICAL TECHNOLOGIES PTE LTD",
-   "role": "Admin Assistant",
-   "location": "Singapore"
-  },
-  "57a11bb25daa6484": {
-   "id": "57a11bb25daa6484",
-   "company": "TALENTNET HR SERVICES PTE. LTD.",
-   "role": "ADMINISTRATIVE ASSISTANT",
-   "location": "Singapore"
-  },
-  "7926c026a89b605d": {
-   "id": "7926c026a89b605d",
-   "company": "ONEPIP PTE. LTD.",
-   "role": "Business Service Executive (Finance)",
-   "location": "D01 Marina"
-  },
-  "3e3512639f2aa8c7": {
-   "id": "3e3512639f2aa8c7",
-   "company": "HVNS PRODUCTIONS PTE. LTD.",
-   "role": "Executive Assistant to CEO",
-   "location": "Queenstown"
-  },
-  "a5d9e696c1afee07": {
-   "id": "a5d9e696c1afee07",
-   "company": "S. F. EXPRESS (SINGAPORE) PRIVATE LIMITED",
-   "role": "Executive Chauffeur / Personal Driver (Flexible Work Schedule)",
-   "location": "Singapore"
-  },
-  "cc403ad42b78052f": {
-   "id": "cc403ad42b78052f",
-   "company": "SEACARE MANPOWER SERVICES PTE LTD",
-   "role": "📢Project Support Executive (City Hall)",
-   "location": "Queenstown"
-  },
-  "e6e15c5a96116f8e": {
-   "id": "e6e15c5a96116f8e",
-   "company": "TRUST RECRUIT PTE. LTD.",
-   "role": "Project Coordinator (Class 3 driving license/ East) JL18",
-   "location": "Anson"
-  },
-  "8dc61969c9299d6d": {
-   "id": "8dc61969c9299d6d",
-   "company": "TRELLEBORG SINGAPORE PTE. LTD.",
-   "role": "Project Coordinator",
-   "location": "Pasir Panjang"
-  },
-  "de3b38a43a825a72": {
-   "id": "de3b38a43a825a72",
-   "company": "HOMEWAY LIVING",
-   "role": "Construction Project Coordinator",
-   "location": "Joo Chiat"
-  },
-  "f0a36c80dd186400": {
-   "id": "f0a36c80dd186400",
-   "company": "ALBEDO DESIGN PTE. LTD.",
-   "role": "0312 Part time SP-CCA Programme Support Personnel / Various sports venues--",
-   "location": "Islandwide"
-  },
-  "affc6506d169164a": {
-   "id": "affc6506d169164a",
-   "company": "BECTON DICKINSON MEDICAL (S) PTE LTD",
-   "role": "Engineering Program Coordinator",
-   "location": "Islandwide"
-  },
-  "5f7a8b0f18fdcc93": {
-   "id": "5f7a8b0f18fdcc93",
-   "company": "SCIENTEC CONSULTING PTE. LTD.",
-   "role": "Sports Coordinator",
-   "location": "Islandwide"
-  },
-  "232ff18ee8bb9f0a": {
-   "id": "232ff18ee8bb9f0a",
-   "company": "ANRADUS PTE. LTD.",
-   "role": "Spare Parts Coordinator #10200",
-   "location": "Islandwide"
-  },
-  "96986c8e28a302d6": {
-   "id": "96986c8e28a302d6",
-   "company": "VALOR ORGANISATION PTE. LTD.",
-   "role": "Product Marketing Executive (Entry Level)",
-   "location": "D01 Marina"
-  },
-  "5190f0ad0aae0274": {
-   "id": "5190f0ad0aae0274",
-   "company": "SCIENTEC CONSULTING PTE. LTD.",
-   "role": "Marketing & Events Coordinator - Gov",
-   "location": "D04 Harbourfront"
-  },
-  "25acfd9c9d3dd055": {
-   "id": "25acfd9c9d3dd055",
-   "company": "WECRUIT PTE. LTD.",
-   "role": "Export Shipment Coordinator (1 Year Contract) [SL]",
-   "location": "Islandwide"
-  },
-  "78cd485ad526b34a": {
-   "id": "78cd485ad526b34a",
-   "company": "ZEN CAREER PTE. LTD.",
-   "role": "Logistics Assistant",
-   "location": "Islandwide"
-  },
-  "d504721538256c7d": {
-   "id": "d504721538256c7d",
-   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
-   "role": "[0580] Warehouse Logistics Assistant - East / $2.6k / 5 days!!!",
-   "location": "Changi"
-  },
-  "920ccdfa507a8d9c": {
-   "id": "920ccdfa507a8d9c",
-   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
-   "role": "Logistic Customer Service / Training Provided / Jurong East / 5.25 Days / Up to $3.2K - 4461",
-   "location": "Singapore"
-  },
-  "e376265aa6e9b83e": {
-   "id": "e376265aa6e9b83e",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Order Fulfillment Coordinator (Up to $3,5k) #Loyang #NKC",
-   "location": "Singapore"
-  },
-  "d4d837430a157715": {
-   "id": "d4d837430a157715",
-   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
-   "role": "[0580] Export Shipping Officer- West/ 5 days/ $3.1k",
-   "location": "Singapore"
-  },
-  "825865440bfaf373": {
-   "id": "825865440bfaf373",
-   "company": "WongPartnership LLP",
-   "role": "Operations Assistant (Despatch)",
-   "location": "Marina Bay"
-  },
-  "5f46a78b9d96496f": {
-   "id": "5f46a78b9d96496f",
-   "company": "BECTON DICKINSON MEDICAL (S) PTE LTD",
-   "role": "Operations Documentation & Coordination Specialist",
-   "location": "Islandwide"
-  },
-  "04b281e92bce292c": {
-   "id": "04b281e92bce292c",
-   "company": "AuraTalent",
-   "role": "🪩 (Entry-Level) Customer Service Events Coordinator 🪩",
-   "location": "Pasir Panjang"
-  },
-  "00e7bf269db9ab53": {
-   "id": "00e7bf269db9ab53",
-   "company": "NOVEX ORGANIZATION",
-   "role": "🦋 Events & Promotions Associate [Personal development]",
-   "location": "Singapore"
-  },
-  "b38e5d3caf3e82b3": {
-   "id": "b38e5d3caf3e82b3",
-   "company": "CALL LADE LOGISTICS PRIVATE LIMITED",
-   "role": "Safety Coordinator",
-   "location": "D05 Pasir Panjang"
-  },
-  "2dd7549829e05d0c": {
-   "id": "2dd7549829e05d0c",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "6 Months Temp Human Resource Assistant - 5 Days Office Hours - HSN",
-   "location": "Cairnhill"
-  },
-  "b742acc45c3ad26f": {
-   "id": "b742acc45c3ad26f",
-   "company": "BGC GROUP PTE. LTD.",
-   "role": "HR Admin Assistant (GOVT/ $2800/Month / 6-Months Contract)",
-   "location": "Islandwide"
-  },
-  "21c67ef196c3ad1c": {
-   "id": "21c67ef196c3ad1c",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "(No Exp Ok!) 6 Months Temp Pharmacy Assistant @Tai Seng (Resume Booster) - Up to $15/hr #HLV",
-   "location": "Cairnhill"
-  },
-  "681a0ceaa270ac45": {
-   "id": "681a0ceaa270ac45",
-   "company": "MUN SIONG ENGINEERING LIMITED",
-   "role": "HR Assistant",
-   "location": "Singapore"
-  },
-  "a4b688b2c2b7cc2b": {
-   "id": "a4b688b2c2b7cc2b",
-   "company": "ELEVATEH ORG",
-   "role": "Marketing & Event Assistant (Travel Opportunities)",
-   "location": "D01 Marina"
-  },
-  "1d9945f1818667d3": {
-   "id": "1d9945f1818667d3",
-   "company": "AMBITION GROUP SINGAPORE PTE. LTD.",
-   "role": "*NEW* 1 Year Contract Sales Support Admin Assistant",
-   "location": "Islandwide"
-  },
-  "af44155bcd309b43": {
-   "id": "af44155bcd309b43",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "3 Month Temp Admin Assistant – Finance Department (Training provided/ $2,000/month) #HGNT",
-   "location": "Islandwide"
-  },
-  "944fdbeb95f0fba4": {
-   "id": "944fdbeb95f0fba4",
-   "company": "EU HOLIDAYS PTE. LTD.",
-   "role": "Administrative Assistant",
-   "location": "Marina"
-  },
-  "3b64c20b79cd9eeb": {
-   "id": "3b64c20b79cd9eeb",
-   "company": "DA RECYCLE PTE. LTD.",
-   "role": "Customer Service Coordinator",
-   "location": "D25 Kranji"
   }
  }
 }
