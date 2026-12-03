@@ -28417,4 +28417,47 @@
 <tr><td>RECRUIT EXPRESS PTE LTD</td><td>3 Month Temp Admin Assistant – Finance Department (Training provided/ $2,000/month) #HGNT</td><td>Islandwide</td><td>2026-12-02</td></tr>
 <tr><td>EU HOLIDAYS PTE. LTD.</td><td>Administrative Assistant</td><td>Marina</td><td>2026-12-02</td></tr>
 <tr><td>DA RECYCLE PTE. LTD.</td><td>Customer Service Coordinator</td><td>D25 Kranji</td><td>2026-12-02</td></tr>
+<tr><td>Micron</td><td>Intern - Qem Chemlab</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Micron</td><td>Intern – Process Engineering Technician (cvd)</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Tencent</td><td>Tencent Cloud - Edge Platform Product Solutions Architecture Intern - Singapore 108436</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>BEE CHENG HIANG HUP CHONG FOODSTUFF PTE LTD</td><td>B2B Sales Intern</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Manufacturing Cvd Technician</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Fab Support Tool Technician</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Probe Automation</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Qem Chemlab</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Probe Equipment Technician</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Ssd Equipment</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Fac Mechanical</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Micron Technology</td><td>Intern - F10 Manufacturing Dry Etch</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Micron Technology</td><td>Intern – Process Engineering Technician (cvd)</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Partners Group AG</td><td>Intern (6-months, Private Infrastructure Investment Team)</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>Schneider Electric</td><td>Finance Intern</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>International Flavors & Fragrances</td><td>Scent Qc Intern</td><td>Chin Bee</td><td>2026-12-03</td></tr>
+<tr><td>Reolink</td><td>Marketing Trainee (internship - Degree / Master)</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>ROYAL ORG PTE. LTD.</td><td>🎓 Start From Scratch / Marketing Trainee / We Provide the Training / Grow With Us</td><td>Marina</td><td>2026-12-03</td></tr>
+<tr><td>SUNNYSTEP PTE. LTD.</td><td>Management Trainee</td><td>D06 Beach Road</td><td>2026-12-03</td></tr>
+<tr><td>STRIKE TALENTS PTE. LTD.</td><td>📈 Business Development & Marketing Trainee</td><td>Islandwide</td><td>2026-12-03</td></tr>
+<tr><td>STRIKE TALENTS PTE. LTD.</td><td>🎯 Campaign Management Trainee</td><td>Islandwide</td><td>2026-12-03</td></tr>
+<tr><td>PERSOL SINGAPORE PTE. LTD.</td><td>IT Inventory & Support Executive</td><td>Islandwide</td><td>2026-12-03</td></tr>
+<tr><td>TEKISHUB CONSULTING SERVICES PTE. LTD.</td><td>IT Support Engineer L3</td><td>Marina</td><td>2026-12-03</td></tr>
+<tr><td>TALENT HARBOR PTE. LTD.</td><td>Junior IT Helpdesk / IT Support</td><td>Anson</td><td>2026-12-03</td></tr>
+<tr><td>Broadcom Inc.</td><td>Equipment Associate Engineer</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>ZULER TECHNOLOGY PTE. LTD.</td><td>AI Algorithm Engineer</td><td>Pasir Panjang</td><td>2026-12-03</td></tr>
+<tr><td>BYTEDANCE PTE. LTD.</td><td>Data Center Infrastructure Server Operations Expert, DCS (AI Infrastructure)</td><td>Marina</td><td>2026-12-03</td></tr>
+<tr><td>Corning</td><td>Accounting Intern</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>ECICS LIMITED</td><td>Business Analyst (Digital AI Automation)</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>UNITED OVERSEAS BANK LIMITED</td><td>Source of Wealth Preparer, AML Ops</td><td>D01 Marina</td><td>2026-12-03</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Healthcare Assistant (Home Care) / Up to $2,300 / $15/hr / Islandwide / Perm & Locum</td><td>Islandwide</td><td>2026-12-03</td></tr>
+<tr><td>THE SUPREME HR ADVISORY PTE. LTD.</td><td>[0580] Specialist Clinic Assistant / Patient Service - Orchard / 5.25 days - Alt Sat</td><td>Orchard</td><td>2026-12-03</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Locum Homecare Assistant (Healthcare) $15/hr</td><td>Islandwide</td><td>2026-12-03</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>[No Interview, Morning Part-time] 3 Months Basic Care Assistant (No Exp Needed!)- $11/hr #HLV</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>GOOD JOB CREATIONS (SINGAPORE) PTE. LTD.</td><td>TCM Physician (Islandwide)</td><td>Islandwide</td><td>2026-12-03</td></tr>
+<tr><td>Google</td><td>Data Center Facilities Electrical Technician</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>GRIFFIN HR CONSULTANCY PTE. LTD.</td><td>Lift Maintenance Technician/ Gross up to $3500/ 5 Days / Jurong East - ZH</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>AGIS MEDICAL SUPPLIES PTE. LTD.</td><td>Field Service Technician</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>AVARON PTE. LTD.</td><td>Sales & Marketing Coordinator (Full-Time)</td><td>Islandwide</td><td>2026-12-03</td></tr>
+<tr><td>PERMANENT PERSONNEL SERVICES PTE LTD</td><td>Safety Coordinator</td><td>East Region</td><td>2026-12-03</td></tr>
+<tr><td>NOVEX ORGANIZATION</td><td>🍹Roadshow Marketing Assistant [1-1 coaching]</td><td>Singapore</td><td>2026-12-03</td></tr>
+<tr><td>GS2 Management Services</td><td>ADMINISTRATIVE ASSISTANT</td><td>Islandwide</td><td>2026-12-03</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>*New* Secretarial Administrative Associate - #HJZ</td><td>Cairnhill</td><td>2026-12-03</td></tr>
 </table>
