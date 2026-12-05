@@ -28743,4 +28743,55 @@
 <tr><td>EYWA CONCEPTS PTE. LTD.</td><td>Client Experience & Operations Associate</td><td>Golden Mile</td><td>2026-12-04</td></tr>
 <tr><td>AXISREACH RECRUITMENT</td><td>EVENT AND SALES TALENT</td><td>Marina</td><td>2026-12-04</td></tr>
 <tr><td>AURATALENTSG</td><td>👟Customer Service Events Coordinator</td><td>Singapore</td><td>2026-12-04</td></tr>
+<tr><td>Grab</td><td>Intern, Driver Operations</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Plant Operations (may - Aug/dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Technical Services (may - Aug/dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Risk & Compliance (may - Aug 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Re Investment - Keaf (june - Dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Re Investment (june - Dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Pv & Bess (may - Aug/dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Portfolio Management And Asset Management (may - Aug/dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Oneinfra Investment (may - Aug/dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, P&r (may - Aug/dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Keppel Credit (may - Aug 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Hr (may - Aug 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, It Governance (june - Dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Hr (june - Dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Funds Finance (june - Dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Finance A&f (may - Aug/dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Facility Management (june - Dec 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>K9Assistance (LIMITED)</td><td>Assistance Dog Trainer Trainee and Programme Executive</td><td>Cairnhill</td><td>2026-12-05</td></tr>
+<tr><td>THE SUPREME HR ADVISORY PTE. LTD.</td><td>Management Trainee / Up to $3.3K / Service / Training Provided - 0310</td><td>Harbourfront</td><td>2026-12-05</td></tr>
+<tr><td>ROYAL ORG PTE. LTD.</td><td>🚀 Marketing Trainee / 🎓 No Experience? We'll Train You! / 📈 Fast Career Growth / Grow With Us</td><td>Marina</td><td>2026-12-05</td></tr>
+<tr><td>ROYAL ORG PTE. LTD.</td><td>✈️ Marketing Trainee / Explore New Places / Develop Your Career / Training Provided</td><td>Marina</td><td>2026-12-05</td></tr>
+<tr><td>ROYAL ORG PTE. LTD.</td><td>🌟 Marketing & Campaign Trainee / Mentorship / Growth Opportunities / Training Provided</td><td>Marina</td><td>2026-12-05</td></tr>
+<tr><td>ROYAL ORG PTE. LTD.</td><td>🎓 Start From Scratch / Marketing Trainee / We Provide the Training / Training Provided</td><td>Marina</td><td>2026-12-05</td></tr>
+<tr><td>NTUC HEALTH CO-OPERATIVE LTD</td><td>Intern, Data Analyst</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Temasek</td><td>Data Analytics/science Intern, People Technology (jan - Jun 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Temasek</td><td>Data Analytics Intern, Performance Analytics (jan - Jun 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Broadcom Inc.</td><td>Equipment Associate Engineer</td><td>Depot Road</td><td>2026-12-05</td></tr>
+<tr><td>944game Inc</td><td>Aix Engineer</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>6 Months Contract AI Product Analyst (GenAI / Automation) - MNC #BLM</td><td>Cairnhill</td><td>2026-12-05</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>6 Months Contract Product Analyst, AI (up to $4500) #NJE</td><td>D09 Cairnhill</td><td>2026-12-05</td></tr>
+<tr><td>COMMERZBANK AKTIENGESELLSCHAFT</td><td>Finance Graduate Intern (1 year)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Temasek</td><td>Finance Intern, Financial Close & Consolidation (jan - Jun 2027)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>HI5 CONSULTING SOLUTIONS PTE. LTD.</td><td>Business Analyst(Market Risk)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>*Entry Level* Pharmacy Technician / Medication Picking and Packing - #HJZ</td><td>Cairnhill</td><td>2026-12-05</td></tr>
+<tr><td>Recruit Express Pte Ltd</td><td>*New* Pharmacy Technician / Training provided! - #HJZ</td><td>Cairnhill</td><td>2026-12-05</td></tr>
+<tr><td>RAFFLES MEDICAL GROUP LTD</td><td>Pharmacy Technician (Northeast)</td><td>Golden Mile</td><td>2026-12-05</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Maintenance Technician</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Lam Research</td><td>Field Service Engineer 1</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Manufacturing Technician</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>Micron Technology, Inc.</td><td>Intern - Manufacturing Technician</td><td>Fab 10N/X</td><td>2026-12-05</td></tr>
+<tr><td>JST STACKER ENGINEERING PTE. LTD.</td><td>TECHNICIAN</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>MIEUX PTE. LTD.</td><td>Field Service Engineer</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>EMERGO MANPOWER PTE. LTD.</td><td>Service Technician - Laundry</td><td>Islandwide</td><td>2026-12-05</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>*OFFICE HOURS* Production Technician (Flavour & Fragrance MNC) #HRY</td><td>West Area</td><td>2026-12-05</td></tr>
+<tr><td>Mango</td><td>Sales Assistant</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>**Immediate** (Min 3 Months) Temp Patient Service Associate @ Sengkang - Up to $13/hr #HLV</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>CJ LOGISTICS ASIA PTE. LTD.</td><td>Warehouse Assistant</td><td>Islandwide</td><td>2026-12-05</td></tr>
+<tr><td>XPERT EMPLOYMENT PTE. LTD.</td><td>Warehouse Assistant</td><td>Little India</td><td>2026-12-05</td></tr>
+<tr><td>LF LOGISTICS SERVICES PTE. LTD.</td><td>Warehouse Assistant (With/without Forklift/ Reach Truck Experience)</td><td>Islandwide</td><td>2026-12-05</td></tr>
+<tr><td>BUSINESS EDGE PERSONNEL SERVICES PTE LTD</td><td>Junior Officer (Programme & Administrative Support)</td><td>Singapore</td><td>2026-12-05</td></tr>
+<tr><td>HUATIONG CONTRACTOR PTE LTD</td><td>Site Administrative Assistant</td><td>Singapore</td><td>2026-12-05</td></tr>
 </table>

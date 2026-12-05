@@ -1,12 +1,102 @@
 {
- "asOf": "2026-12-04",
- "count": 935,
+ "asOf": "2026-12-05",
+ "count": 931,
  "jobs": {
+  "c7648ac9c5cb4963924071310f6fc0ea": {
+   "id": "c7648ac9c5cb4963924071310f6fc0ea",
+   "company": "John Hancock (Manulife)",
+   "role": "Bancassurance Intern",
+   "location": "Singapore"
+  },
+  "71387cb251ae414eacd7a22dee96010a": {
+   "id": "71387cb251ae414eacd7a22dee96010a",
+   "company": "Amdocs",
+   "role": "Software Engineer- Intern",
+   "location": "Singapore"
+  },
+  "68047b66e49217f34f9c17a3e3b6dd9b": {
+   "id": "68047b66e49217f34f9c17a3e3b6dd9b",
+   "company": "Micron Technology",
+   "role": "Intern - Upw & Wastewater Engineering Sustainability & Water Recycling",
+   "location": "Singapore"
+  },
+  "b27541007cab3b8f1e6b64e1ad7eeb50": {
+   "id": "b27541007cab3b8f1e6b64e1ad7eeb50",
+   "company": "Micron Technology",
+   "role": "Intern - F10 Mfg Cmp Technician",
+   "location": "Singapore"
+  },
+  "d149f6255397676bc3ea642746bac254": {
+   "id": "d149f6255397676bc3ea642746bac254",
+   "company": "Micron Technology",
+   "role": "Intern - Process Integration Engineering (yield)",
+   "location": "Singapore"
+  },
+  "b8d02829bc94a6cc66595bf58143d651": {
+   "id": "b8d02829bc94a6cc66595bf58143d651",
+   "company": "International Flavors & Fragrances",
+   "role": "Dairy & Beverage Lab Intern",
+   "location": "Nucleos"
+  },
+  "df5907ce3fbfb4e40b2c9eda02669c9c": {
+   "id": "df5907ce3fbfb4e40b2c9eda02669c9c",
+   "company": "International Flavors & Fragrances",
+   "role": "Sweet Creation Intern",
+   "location": "Singapore"
+  },
+  "80e15d9748e10a5dc3602ec2e4eab212": {
+   "id": "80e15d9748e10a5dc3602ec2e4eab212",
+   "company": "Nestle Ltd",
+   "role": "Intern",
+   "location": "Singapore"
+  },
+  "e03d8ea94e2585714b17778cc7712860": {
+   "id": "e03d8ea94e2585714b17778cc7712860",
+   "company": "JL",
+   "role": "Tax Intern",
+   "location": "Singapore"
+  },
+  "cbc1f90f2365a08d74269a418731a8c6": {
+   "id": "cbc1f90f2365a08d74269a418731a8c6",
+   "company": "Grab",
+   "role": "Intern, Driver Operations",
+   "location": "Singapore"
+  },
+  "8679f6bac211e5a19c5ebfaa5a1c2842": {
+   "id": "8679f6bac211e5a19c5ebfaa5a1c2842",
+   "company": "Partners Group AG",
+   "role": "Intern, Private Credit (6 Months)",
+   "location": "Singapore"
+  },
+  "db174527ada6867d4c8af3c13950b7b6": {
+   "id": "db174527ada6867d4c8af3c13950b7b6",
+   "company": "Micron",
+   "role": "Intern - Process Integration Engineering (yield)",
+   "location": "Singapore"
+  },
+  "9c3d5c8e678b4d3a7bce99cf12f41948": {
+   "id": "9c3d5c8e678b4d3a7bce99cf12f41948",
+   "company": "Keppel Ltd.",
+   "role": "[keppel Internship Programme 2027] Intern, Regional Business Development (keppel Urban Solutions) (may - Aug/dec 2027)",
+   "location": "Singapore"
+  },
+  "c839ff2136004a9f491f98479bbd407e": {
+   "id": "c839ff2136004a9f491f98479bbd407e",
+   "company": "Keppel Ltd.",
+   "role": "[keppel Internship Programme 2027] Intern, Regional Business Development (keppel Urban Solutions) (jan - May 2027)",
+   "location": "Singapore"
+  },
   "326e9ad0a4e73cc10738f1f7f1bc5b2a": {
    "id": "326e9ad0a4e73cc10738f1f7f1bc5b2a",
    "company": "CSC",
    "role": "Servicenow Developer Intern",
    "location": "Singapore"
+  },
+  "3c8cbffa3920d5449278e4827863cfc5": {
+   "id": "3c8cbffa3920d5449278e4827863cfc5",
+   "company": "Schonfeld",
+   "role": "2027 Core Operations Intern",
+   "location": "Central"
   },
   "5f4ae40313f0bc37a471234b0b0464c4": {
    "id": "5f4ae40313f0bc37a471234b0b0464c4",
@@ -32,6 +122,12 @@
    "role": "Intern, Product Management",
    "location": "Singapore"
   },
+  "ff1681e8cbd551c7a540d4c1c294aa5f": {
+   "id": "ff1681e8cbd551c7a540d4c1c294aa5f",
+   "company": "SAS",
+   "role": "Customer Success Intern / Careerstart Internship Program",
+   "location": "Singapore"
+  },
   "87e7e8f4f5b777d44dc3a015d5fb1374": {
    "id": "87e7e8f4f5b777d44dc3a015d5fb1374",
    "company": "Micron",
@@ -48,6 +144,12 @@
    "id": "d533400ed315db5af29bdc551ceb0ca3",
    "company": "224",
    "role": "Intern, Corporates Sales",
+   "location": "Singapore"
+  },
+  "42a896fa951bd0b9fd1e0936ffbb5349": {
+   "id": "42a896fa951bd0b9fd1e0936ffbb5349",
+   "company": "Moomoo SG",
+   "role": "Assistant Relationship Manager Intern",
    "location": "Singapore"
   },
   "55cfbca70b984fcae43304cb3ff204b0": {
@@ -198,12 +300,6 @@
    "id": "3b5d5acea9b8f2e4539b52f68dc6b418",
    "company": "WS Audiology",
    "role": "Manufacturing Intern",
-   "location": "Singapore"
-  },
-  "0ba63ee71006bd1cc8c2620ed8e096ea": {
-   "id": "0ba63ee71006bd1cc8c2620ed8e096ea",
-   "company": "Grab",
-   "role": "Intern, Driver Operations",
    "location": "Singapore"
   },
   "ce4ad7ab7c8bae0efdb0b0f63b1fb704": {
@@ -386,100 +482,34 @@
    "role": "[keppel Internship Programme 2027] Intern, Portfolio Management (june - Dec 2027)",
    "location": "Singapore"
   },
-  "97064c09c90e79996385619aa5681695": {
-   "id": "97064c09c90e79996385619aa5681695",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Plant Operations (may - Aug/dec 2027)",
+  "2dda4325fef6e74f3c7ca2a6bd8194e0": {
+   "id": "2dda4325fef6e74f3c7ca2a6bd8194e0",
+   "company": "Seatrium",
+   "role": "Structural Design Engineer (management Trainee)",
    "location": "Singapore"
   },
-  "4f0751bcf33cdc17a35971e694bf4da0": {
-   "id": "4f0751bcf33cdc17a35971e694bf4da0",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Technical Services (may - Aug/dec 2027)",
+  "60b4ec0bcbbe9130e6c18215e61010c6": {
+   "id": "60b4ec0bcbbe9130e6c18215e61010c6",
+   "company": "Seatrium",
+   "role": "Electrical Engineer (management Trainee)",
    "location": "Singapore"
   },
-  "76a22ea13ea5b8d6ab97ad8f2dbac8f1": {
-   "id": "76a22ea13ea5b8d6ab97ad8f2dbac8f1",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Risk & Compliance (may - Aug 2027)",
+  "5b5d3bdc0145d68f7daac277fef9e513": {
+   "id": "5b5d3bdc0145d68f7daac277fef9e513",
+   "company": "Seatrium",
+   "role": "Engineer, Engineering Digital Solutions (management Trainee)",
    "location": "Singapore"
   },
-  "2706a90de03ed058205ffc44331ec599": {
-   "id": "2706a90de03ed058205ffc44331ec599",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Re Investment - Keaf (june - Dec 2027)",
+  "a8bcf0b8f77e4167a4824c79a287a9d7": {
+   "id": "a8bcf0b8f77e4167a4824c79a287a9d7",
+   "company": "Seatrium",
+   "role": "Structural Engineer (management Trainee)",
    "location": "Singapore"
   },
-  "653029b9253feac52d35912bf9b4b098": {
-   "id": "653029b9253feac52d35912bf9b4b098",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Re Investment (june - Dec 2027)",
-   "location": "Singapore"
-  },
-  "d3e209aa299074b882500c355624f392": {
-   "id": "d3e209aa299074b882500c355624f392",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Pv & Bess (may - Aug/dec 2027)",
-   "location": "Singapore"
-  },
-  "71d82e8ff2f229e45dfb8603f32512ae": {
-   "id": "71d82e8ff2f229e45dfb8603f32512ae",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Portfolio Management And Asset Management (may - Aug/dec 2027)",
-   "location": "Singapore"
-  },
-  "656ec740969daad05b74c3f06cf90e56": {
-   "id": "656ec740969daad05b74c3f06cf90e56",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Oneinfra Investment (may - Aug/dec 2027)",
-   "location": "Singapore"
-  },
-  "03293989d1707834204877db397ae1bf": {
-   "id": "03293989d1707834204877db397ae1bf",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, P&r (may - Aug/dec 2027)",
-   "location": "Singapore"
-  },
-  "eb8abf869635c7b28c4555f39e3740c5": {
-   "id": "eb8abf869635c7b28c4555f39e3740c5",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Keppel Credit (may - Aug 2027)",
-   "location": "Singapore"
-  },
-  "dfc143a162a5c4f06788f8a9c40b5a1e": {
-   "id": "dfc143a162a5c4f06788f8a9c40b5a1e",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Hr (may - Aug 2027)",
-   "location": "Singapore"
-  },
-  "075ffafc8a15b79fcbab1d4b4655e0bd": {
-   "id": "075ffafc8a15b79fcbab1d4b4655e0bd",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, It Governance (june - Dec 2027)",
-   "location": "Singapore"
-  },
-  "505831d1da93a447a9d28ae52610cdd1": {
-   "id": "505831d1da93a447a9d28ae52610cdd1",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Hr (june - Dec 2027)",
-   "location": "Singapore"
-  },
-  "9be67c3f2ed7d90e5a0ad9365ce090e7": {
-   "id": "9be67c3f2ed7d90e5a0ad9365ce090e7",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Funds Finance (june - Dec 2027)",
-   "location": "Singapore"
-  },
-  "6334abbd5aac267e845a8bf0ddb1b30e": {
-   "id": "6334abbd5aac267e845a8bf0ddb1b30e",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Finance A&f (may - Aug/dec 2027)",
-   "location": "Singapore"
-  },
-  "bbf47177983457065cc2d2ddf2e9a15b": {
-   "id": "bbf47177983457065cc2d2ddf2e9a15b",
-   "company": "Keppel Ltd.",
-   "role": "[keppel Internship Programme 2027] Intern, Facility Management (june - Dec 2027)",
+  "d992812ceb2768a83c990b262966c5db": {
+   "id": "d992812ceb2768a83c990b262966c5db",
+   "company": "Seatrium",
+   "role": "Engineer, Engineering Transformation (management Trainee)",
    "location": "Singapore"
   },
   "7925358eccfe6c8a": {
@@ -553,6 +583,12 @@
    "company": "STRIKE TALENTS PTE. LTD.",
    "role": "🚀 Business Development Trainee / Training & Mentorship Provided",
    "location": "Islandwide"
+  },
+  "b3a17cc6f3e8a2b3": {
+   "id": "b3a17cc6f3e8a2b3",
+   "company": "JPS MANPOWER PTE. LTD.",
+   "role": "Management Trainee",
+   "location": "Singapore"
   },
   "bdf88a85551ced63": {
    "id": "bdf88a85551ced63",
@@ -926,42 +962,6 @@
    "role": "Management trainee",
    "location": "Cairnhill"
   },
-  "4d7e664200b7ba91": {
-   "id": "4d7e664200b7ba91",
-   "company": "K9Assistance (LIMITED)",
-   "role": "Assistance Dog Trainer Trainee and Programme Executive",
-   "location": "Cairnhill"
-  },
-  "77ee970499564b02": {
-   "id": "77ee970499564b02",
-   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
-   "role": "Management Trainee / Up to $3.3K / Service / Training Provided - 0310",
-   "location": "Harbourfront"
-  },
-  "0baf6ffb8444d21c": {
-   "id": "0baf6ffb8444d21c",
-   "company": "ROYAL ORG PTE. LTD.",
-   "role": "🚀 Marketing Trainee / 🎓 No Experience? We'll Train You! / 📈 Fast Career Growth / Grow With Us",
-   "location": "Marina"
-  },
-  "6b0b237d86c33cd0": {
-   "id": "6b0b237d86c33cd0",
-   "company": "ROYAL ORG PTE. LTD.",
-   "role": "✈️ Marketing Trainee / Explore New Places / Develop Your Career / Training Provided",
-   "location": "Marina"
-  },
-  "2e19e64804673a5b": {
-   "id": "2e19e64804673a5b",
-   "company": "ROYAL ORG PTE. LTD.",
-   "role": "🌟 Marketing & Campaign Trainee / Mentorship / Growth Opportunities / Training Provided",
-   "location": "Marina"
-  },
-  "36109aa6ea26c230": {
-   "id": "36109aa6ea26c230",
-   "company": "ROYAL ORG PTE. LTD.",
-   "role": "🎓 Start From Scratch / Marketing Trainee / We Provide the Training / Training Provided",
-   "location": "Marina"
-  },
   "652bd9f3f006faed57c3bca51bfc341a": {
    "id": "652bd9f3f006faed57c3bca51bfc341a",
    "company": "Thales Group",
@@ -1286,12 +1286,6 @@
    "role": "Digital Solutions Programmer",
    "location": "Singapore"
   },
-  "73153f787356d689": {
-   "id": "73153f787356d689",
-   "company": "ALPHAWAVE PTE LTD",
-   "role": "Technical Support Programmer",
-   "location": "D08 Little India"
-  },
   "562fcbec347806ea": {
    "id": "562fcbec347806ea",
    "company": "PERSOL SINGAPORE PTE. LTD.",
@@ -1315,6 +1309,12 @@
    "company": "Activate Interactive",
    "role": "Software Engineer - A26473",
    "location": "Singapore"
+  },
+  "73153f787356d689": {
+   "id": "73153f787356d689",
+   "company": "ALPHAWAVE PTE LTD",
+   "role": "Technical Support Programmer",
+   "location": "D08 Little India"
   },
   "f567ceb7dcc8b362": {
    "id": "f567ceb7dcc8b362",
@@ -1682,6 +1682,12 @@
    "role": "231-002 Software Engineer (System)",
    "location": "Islandwide"
   },
+  "e7fbe26ead3771899263597e1a3ae668": {
+   "id": "e7fbe26ead3771899263597e1a3ae668",
+   "company": "TikTok",
+   "role": "Ai Data Labeling Operations - Project Intern (tiktok Ai Data Service And Operations) - 2027 Start",
+   "location": "Singapore"
+  },
   "b818ea585b977334a087c8319562b8db": {
    "id": "b818ea585b977334a087c8319562b8db",
    "company": "TikTok",
@@ -1922,24 +1928,6 @@
    "role": "Intern, Data Analyst",
    "location": "Singapore"
   },
-  "983dc610c96cb80c": {
-   "id": "983dc610c96cb80c",
-   "company": "NTUC HEALTH CO-OPERATIVE LTD",
-   "role": "Intern, Data Analyst",
-   "location": "Singapore"
-  },
-  "6b9b88bbfe343d7f22370491cd05f6e0": {
-   "id": "6b9b88bbfe343d7f22370491cd05f6e0",
-   "company": "Temasek",
-   "role": "Data Analytics/science Intern, People Technology (jan - Jun 2027)",
-   "location": "Singapore"
-  },
-  "0bf3a0acf6738ec7241ac2af6938a36e": {
-   "id": "0bf3a0acf6738ec7241ac2af6938a36e",
-   "company": "Temasek",
-   "role": "Data Analytics Intern, Performance Analytics (jan - Jun 2027)",
-   "location": "Singapore"
-  },
   "2d9d289a6c604eae2a120a102803b238": {
    "id": "2d9d289a6c604eae2a120a102803b238",
    "company": "SEA",
@@ -2156,6 +2144,30 @@
    "role": "LLM & Agent Algorithm Graduate (Search) - 2027 Start (PhD)",
    "location": "Singapore"
   },
+  "b34478d01feb4bf3f2fd7df9220377c1": {
+   "id": "b34478d01feb4bf3f2fd7df9220377c1",
+   "company": "Singapore Health Services Pte Ltd",
+   "role": "Data Scientist (ai)",
+   "location": "Singapore"
+  },
+  "30d93da4226218617e557d09df2f46e5": {
+   "id": "30d93da4226218617e557d09df2f46e5",
+   "company": "Standard Chartered Bank",
+   "role": "Ai Harness Engineer (china, Singapore)",
+   "location": "Tianjin"
+  },
+  "c1ca483b2cf4218d7517b043c1407548": {
+   "id": "c1ca483b2cf4218d7517b043c1407548",
+   "company": "Broadcom Inc.",
+   "role": "Equipment Associate Engineer",
+   "location": "Senoko"
+  },
+  "1b1c7e8d6f4058a088d774fc40946507": {
+   "id": "1b1c7e8d6f4058a088d774fc40946507",
+   "company": "944game Inc",
+   "role": "Aix Engineer",
+   "location": "Singapore"
+  },
   "b72db3f1da0d70f8ca7e330e6af8bcee": {
    "id": "b72db3f1da0d70f8ca7e330e6af8bcee",
    "company": "Reolink",
@@ -2173,12 +2185,6 @@
    "company": "Reolink",
    "role": "Applied Ai Specialist (agentic Ai & Ml)",
    "location": "Tai Seng MRT"
-  },
-  "a82217e8eb4935b98314946b533a65d6": {
-   "id": "a82217e8eb4935b98314946b533a65d6",
-   "company": "Broadcom Inc.",
-   "role": "Equipment Associate Engineer",
-   "location": "Depot Road"
   },
   "4b16662d6763b8ba7406d2d0844c7df8": {
    "id": "4b16662d6763b8ba7406d2d0844c7df8",
@@ -2250,12 +2256,6 @@
    "id": "270105c55c11c131dfe88e86a0bfb877",
    "company": "ST Engineering",
    "role": "Job Title: Engineer",
-   "location": "Singapore"
-  },
-  "32b12811784c4ace343280e449b7000f": {
-   "id": "32b12811784c4ace343280e449b7000f",
-   "company": "944game Inc",
-   "role": "Aix Engineer",
    "location": "Singapore"
   },
   "05c677d7ab1262fc1733aecffdd52273": {
@@ -2623,18 +2623,6 @@
    "company": "HUMAN UNION DATA SINGAPORE PTE. LTD.",
    "role": "AI Engineer (Synthetic Data)",
    "location": "Marina"
-  },
-  "2054da47dcc9fbc7": {
-   "id": "2054da47dcc9fbc7",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "6 Months Contract AI Product Analyst (GenAI / Automation) - MNC #BLM",
-   "location": "Cairnhill"
-  },
-  "f08e2148cfe92a54": {
-   "id": "f08e2148cfe92a54",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "6 Months Contract Product Analyst, AI (up to $4500) #NJE",
-   "location": "D09 Cairnhill"
   },
   "7a5704922b5b36ce": {
    "id": "7a5704922b5b36ce",
@@ -3026,18 +3014,6 @@
    "role": "Intern, Audit (general Audit) (jan 27 - Jun 27)",
    "location": "Central Singapore"
   },
-  "c53122cb750c83af": {
-   "id": "c53122cb750c83af",
-   "company": "COMMERZBANK AKTIENGESELLSCHAFT",
-   "role": "Finance Graduate Intern (1 year)",
-   "location": "Singapore"
-  },
-  "ab187c52e15dfd08bb55318a40fd9417": {
-   "id": "ab187c52e15dfd08bb55318a40fd9417",
-   "company": "Temasek",
-   "role": "Finance Intern, Financial Close & Consolidation (jan - Jun 2027)",
-   "location": "Singapore"
-  },
   "574713fecde32b7ab6a8901722a4f321": {
    "id": "574713fecde32b7ab6a8901722a4f321",
    "company": "SEA",
@@ -3211,6 +3187,12 @@
    "company": "SHOPEE SINGAPORE PRIVATE LIMITED",
    "role": "Regional Strategy and Operations Analyst - Regional Logistics (2027 Graduate)",
    "location": "D05 Pasir Panjang"
+  },
+  "2b32a5e5033f7a43cab65720fa4dafd5": {
+   "id": "2b32a5e5033f7a43cab65720fa4dafd5",
+   "company": "Google",
+   "role": "Payments Compliance Officer",
+   "location": "Singapore"
   },
   "f2c92a51003af5c3436f9a26627e42d7": {
    "id": "f2c92a51003af5c3436f9a26627e42d7",
@@ -3686,11 +3668,17 @@
    "role": "Financial Planning & Analysis (Bank) #ESY",
    "location": "Cairnhill"
   },
-  "daa1dacfe02b9194": {
-   "id": "daa1dacfe02b9194",
-   "company": "HI5 CONSULTING SOLUTIONS PTE. LTD.",
-   "role": "Business Analyst(Market Risk)",
-   "location": "Singapore"
+  "5de494a712506f48bb569498be326cb1": {
+   "id": "5de494a712506f48bb569498be326cb1",
+   "company": "Ntuitive Pte Ltd",
+   "role": "Research Assistant (computational Electromagnetism And Nanophotonics)",
+   "location": "NTU Main Campus"
+  },
+  "ab7cbf8aa2a93512487d40084773a624": {
+   "id": "ab7cbf8aa2a93512487d40084773a624",
+   "company": "Alphasense",
+   "role": "Associate, Directed Content - Bilingual",
+   "location": "Central"
   },
   "365a961a4399a8f735ff3193a0a6fea8": {
    "id": "365a961a4399a8f735ff3193a0a6fea8",
@@ -4004,6 +3992,12 @@
    "role": "Clinic Receptionist / Training Provided / Lakeside / 5.5 Days / Up To $2.5K - 4461",
    "location": "Lakeside"
   },
+  "d53ba9a6e2fdbfe0": {
+   "id": "d53ba9a6e2fdbfe0",
+   "company": "SUCCESS HUMAN RESOURCE CENTRE PTE. LTD.",
+   "role": "Permanent Dental Assistant at Novena, $2,000-$3,500 + AWS",
+   "location": "Islandwide"
+  },
   "0f818380b9094155": {
    "id": "0f818380b9094155",
    "company": "OXLEY DENTAL QUEENSTOWN PTE. LTD.",
@@ -4154,23 +4148,53 @@
    "role": "6 Months Pharmacy Technician (Entry Level, East) -$20/hr #HLV",
    "location": "Cairnhill"
   },
-  "ffa7205ea2eb2094": {
-   "id": "ffa7205ea2eb2094",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "*Entry Level* Pharmacy Technician / Medication Picking and Packing - #HJZ",
-   "location": "Cairnhill"
+  "85de791a2ca2cc3b821587e51b2a84da": {
+   "id": "85de791a2ca2cc3b821587e51b2a84da",
+   "company": "Lam Research",
+   "role": "Field Service Engineer 1",
+   "location": "Singapore"
   },
-  "0011f13493386dc9": {
-   "id": "0011f13493386dc9",
-   "company": "Recruit Express Pte Ltd",
-   "role": "*New* Pharmacy Technician / Training provided! - #HJZ",
-   "location": "Cairnhill"
+  "0616bf953b844523a5d3ace9a6b91971": {
+   "id": "0616bf953b844523a5d3ace9a6b91971",
+   "company": "Micron Technology",
+   "role": "Intern - Manufacturing Technician",
+   "location": "Singapore"
   },
-  "f3c5a4b30c79bf2f": {
-   "id": "f3c5a4b30c79bf2f",
-   "company": "RAFFLES MEDICAL GROUP LTD",
-   "role": "Pharmacy Technician (Northeast)",
-   "location": "Golden Mile"
+  "fead3810cfe3dcef2d1599ad334f0f3b": {
+   "id": "fead3810cfe3dcef2d1599ad334f0f3b",
+   "company": "ST Engineering",
+   "role": "Job Title: Technician, Mechanical, Naval Services-sub",
+   "location": "Singapore"
+  },
+  "6273239985bc0f33d8f42cb869ca1462": {
+   "id": "6273239985bc0f33d8f42cb869ca1462",
+   "company": "ST Engineering",
+   "role": "Job Title: Technician, Hull, Naval Services-sub",
+   "location": "Changi"
+  },
+  "96371782bff84141794d6b76c60b7553": {
+   "id": "96371782bff84141794d6b76c60b7553",
+   "company": "Broadcom Inc.",
+   "role": "Equipment Technician",
+   "location": "Senoko"
+  },
+  "f0ce60e94eadcc0bcde52279aa1bac28": {
+   "id": "f0ce60e94eadcc0bcde52279aa1bac28",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Maintenance Technician",
+   "location": "Singapore"
+  },
+  "3f413fcaa0a9f57a0d31470bf48e0e54": {
+   "id": "3f413fcaa0a9f57a0d31470bf48e0e54",
+   "company": "JL",
+   "role": "Facilities Technician",
+   "location": "Singapore"
+  },
+  "98c7b41e9e97b01d2559546cf30ea1d5": {
+   "id": "98c7b41e9e97b01d2559546cf30ea1d5",
+   "company": "Micron Technology, Inc.",
+   "role": "Intern - Manufacturing Technician",
+   "location": "Fab 10N"
   },
   "b90f90dd908526f4f9da65a8f0a40d8c": {
    "id": "b90f90dd908526f4f9da65a8f0a40d8c",
@@ -4194,12 +4218,6 @@
    "id": "dcd927bd2d4d6eb65cec9643d25ee131",
    "company": "KLA Corporation",
    "role": "Tech, Prod Test 2 (laser Manufacturing)",
-   "location": "Singapore"
-  },
-  "adb49ee5d9a4b6636f20130dd760d2d9": {
-   "id": "adb49ee5d9a4b6636f20130dd760d2d9",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Maintenance Technician",
    "location": "Singapore"
   },
   "2969c81cc393651f": {
@@ -4298,23 +4316,11 @@
    "role": "Electrical Technician / Up to $2.5k / Woodlands - JL99",
    "location": "Singapore"
   },
-  "70faa443cd05713a206d265545cff356": {
-   "id": "70faa443cd05713a206d265545cff356",
-   "company": "Lam Research",
-   "role": "Field Service Engineer 1",
-   "location": "Singapore"
-  },
   "9f57303d9be0a28a6c1e21d8900230b8": {
    "id": "9f57303d9be0a28a6c1e21d8900230b8",
    "company": "Broadcom Inc.",
    "role": "Equipment Technician – Wafer Fabrication",
    "location": "Senoko"
-  },
-  "b3904c236f8092839e8fb151584415d9": {
-   "id": "b3904c236f8092839e8fb151584415d9",
-   "company": "Micron Technology",
-   "role": "Intern - Manufacturing Technician",
-   "location": "Singapore"
   },
   "659adeece840a5f31157d0f62f8cf30b": {
    "id": "659adeece840a5f31157d0f62f8cf30b",
@@ -4327,12 +4333,6 @@
    "company": "Neste Oyj",
    "role": "Technician",
    "location": "Singapore"
-  },
-  "75439c8e5ccac87161359cfa49f49f6b": {
-   "id": "75439c8e5ccac87161359cfa49f49f6b",
-   "company": "Micron Technology, Inc.",
-   "role": "Intern - Manufacturing Technician",
-   "location": "Fab 10N/X"
   },
   "bc21faa7ac8f3db6": {
    "id": "bc21faa7ac8f3db6",
@@ -4628,29 +4628,17 @@
    "role": "Multi-Skilled Facilities Technician",
    "location": "Singapore"
   },
-  "e5b7950021bb410d": {
-   "id": "e5b7950021bb410d",
-   "company": "JST STACKER ENGINEERING PTE. LTD.",
-   "role": "TECHNICIAN",
+  "0967ef53206e0a40e61769fbe9044bb1": {
+   "id": "0967ef53206e0a40e61769fbe9044bb1",
+   "company": "Mango",
+   "role": "Sales Assistant",
    "location": "Singapore"
   },
-  "c1aa9697e33c97e3": {
-   "id": "c1aa9697e33c97e3",
-   "company": "MIEUX PTE. LTD.",
-   "role": "Field Service Engineer",
-   "location": "Singapore"
-  },
-  "a71e18b94bb08755": {
-   "id": "a71e18b94bb08755",
-   "company": "EMERGO MANPOWER PTE. LTD.",
-   "role": "Service Technician - Laundry",
-   "location": "Islandwide"
-  },
-  "c2bbb994b9ec819e": {
-   "id": "c2bbb994b9ec819e",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "*OFFICE HOURS* Production Technician (Flavour & Fragrance MNC) #HRY",
-   "location": "West Area"
+  "58b89e57ce311b350bebfeae89463886": {
+   "id": "58b89e57ce311b350bebfeae89463886",
+   "company": "Marina Bay Sands",
+   "role": "Guest Service Agent - Retail Sales Assistant",
+   "location": "Marina Bay Sands"
   },
   "1be6460810e23705": {
    "id": "1be6460810e23705",
@@ -4796,6 +4784,12 @@
    "role": "Customer Service Admin",
    "location": "Singapore"
   },
+  "22ed8a963ffc7328": {
+   "id": "22ed8a963ffc7328",
+   "company": "NETWORK EXPRESS COURIER SERVICES PTE LTD",
+   "role": "Customer Service",
+   "location": "Singapore"
+  },
   "fb8b66b6f34477ee": {
    "id": "fb8b66b6f34477ee",
    "company": "Aries Fresh Pte. Ltd.",
@@ -4808,10 +4802,22 @@
    "role": "Warehouse assistant",
    "location": "D25 Kranji"
   },
+  "e0148516d2167bb2": {
+   "id": "e0148516d2167bb2",
+   "company": "JORDON FOOD INDUSTRIES PTE. LTD.",
+   "role": "Inventory Assistant",
+   "location": "D25 Kranji"
+  },
   "42167946d15b25cb": {
    "id": "42167946d15b25cb",
    "company": "COMRADE RESOURCE MANAGEMENT",
    "role": "Warehouse Assistant",
+   "location": "Singapore"
+  },
+  "615580f6dabdccefd291cca7fc5697e5": {
+   "id": "615580f6dabdccefd291cca7fc5697e5",
+   "company": "Wesco",
+   "role": "Warehouse Associate",
    "location": "Singapore"
   },
   "b9075bd10d0549ce": {
@@ -5012,12 +5018,6 @@
    "role": "[0580] Sales Coordinator - Yishun/ 5 days",
    "location": "Singapore"
   },
-  "1b13121c2c98779fb5f286e71b544fc5": {
-   "id": "1b13121c2c98779fb5f286e71b544fc5",
-   "company": "Mango",
-   "role": "Sales Assistant",
-   "location": "Singapore"
-  },
   "f4f575c6b296c56b": {
    "id": "f4f575c6b296c56b",
    "company": "ALTIUS ORG",
@@ -5108,29 +5108,17 @@
    "role": "Customer Service",
    "location": "Singapore"
   },
-  "ee7f7459d05e28f5": {
-   "id": "ee7f7459d05e28f5",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "**Immediate** (Min 3 Months) Temp Patient Service Associate @ Sengkang - Up to $13/hr #HLV",
+  "db69116dddc210217c4331d401547b38": {
+   "id": "db69116dddc210217c4331d401547b38",
+   "company": "Dev in Asia",
+   "role": "Engineer / Executive Engineer, Operation Coordination And Synergy Dept",
+   "location": "Integrated Waste Mangement"
+  },
+  "18f9c9c11363e967f22abbc8274a767e": {
+   "id": "18f9c9c11363e967f22abbc8274a767e",
+   "company": "Sime Darby Berhad",
+   "role": "Vehicle Admin Assistant",
    "location": "Singapore"
-  },
-  "6d8456f597acf03a": {
-   "id": "6d8456f597acf03a",
-   "company": "CJ LOGISTICS ASIA PTE. LTD.",
-   "role": "Warehouse Assistant",
-   "location": "Islandwide"
-  },
-  "bbb465ddeed46923": {
-   "id": "bbb465ddeed46923",
-   "company": "XPERT EMPLOYMENT PTE. LTD.",
-   "role": "Warehouse Assistant",
-   "location": "Little India"
-  },
-  "ceee648124345ab3": {
-   "id": "ceee648124345ab3",
-   "company": "LF LOGISTICS SERVICES PTE. LTD.",
-   "role": "Warehouse Assistant (With/without Forklift/ Reach Truck Experience)",
-   "location": "Islandwide"
   },
   "c01f81ae74d48014f2308520cd16d087": {
    "id": "c01f81ae74d48014f2308520cd16d087",
@@ -5598,18 +5586,6 @@
    "id": "64283db0e35b7d0d",
    "company": "JOB EXPRESS SERVICES PTE. LTD.",
    "role": "Admin Assistant (Up to $2500 / 5 days / Loyang)",
-   "location": "Singapore"
-  },
-  "6b1af46d1dc0e7ee": {
-   "id": "6b1af46d1dc0e7ee",
-   "company": "BUSINESS EDGE PERSONNEL SERVICES PTE LTD",
-   "role": "Junior Officer (Programme & Administrative Support)",
-   "location": "Singapore"
-  },
-  "959fc06d1ac9decc": {
-   "id": "959fc06d1ac9decc",
-   "company": "HUATIONG CONTRACTOR PTE LTD",
-   "role": "Site Administrative Assistant",
    "location": "Singapore"
   }
  }
