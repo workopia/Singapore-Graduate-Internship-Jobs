@@ -29067,4 +29067,8 @@
 <tr><td>WECRUIT PTE. LTD.</td><td>Administrative Assistant ( 3 Month Contract / Bedok ) [EL]</td><td>Singapore</td><td>2026-12-06</td></tr>
 <tr><td>I & S BUILDING AND ENGINEERING PTE. LTD.</td><td>Admin Assistant</td><td>Singapore</td><td>2026-12-06</td></tr>
 <tr><td>JOB EXPRESS SERVICES PTE. LTD.</td><td>Admin Assistant (Up to $2500 / 5 days / Loyang)</td><td>Singapore</td><td>2026-12-06</td></tr>
+<tr><td>Bosch Rexroth Pty. Ltd.</td><td>Intern, Data Analyst</td><td>Singapore</td><td>2026-12-07</td></tr>
+<tr><td>CapitaLand</td><td>Intern, Audit (general Audit) (jan 27 - Jun 27)</td><td>Central Singapore</td><td>2026-12-07</td></tr>
+<tr><td>SHOPEE SINGAPORE PRIVATE LIMITED</td><td>Regional Strategy and Operations Analyst - Regional Logistics (2027 Graduate)</td><td>D05 Pasir Panjang</td><td>2026-12-07</td></tr>
+<tr><td>National Institute of Education</td><td>Research Assistant (neuromorphic Devices)</td><td>Ntu Main Campus</td><td>2026-12-07</td></tr>
 </table>
