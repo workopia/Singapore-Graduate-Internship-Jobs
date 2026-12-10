@@ -29396,4 +29396,52 @@
 <tr><td>Brinks</td><td>Business Development Specialist</td><td>Sgp</td><td>2026-12-09</td></tr>
 <tr><td>ACCTAXPRO CONSULTANT PTE. LTD.</td><td>accounts and admin assistant</td><td>Islandwide</td><td>2026-12-09</td></tr>
 <tr><td>RAMO INDUSTRIES PTE. LTD.</td><td>Admin Assistant</td><td>51 Bukit Batok Crescent Unity Centre</td><td>2026-12-09</td></tr>
+<tr><td>Thales Group</td><td>Radar Coe Intern</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Micron Technology</td><td>Intern – Manufacturing Technician (production Analysis)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Micron Technology Inc</td><td>Intern – Manufacturing Technician (production Analysis)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Glyph Community Limited</td><td>Community Outreach and Teaching Intern</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>John Hancock (Manulife)</td><td>Bancassurance Intern</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Amdocs</td><td>Software Engineer- Intern</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Upw & Wastewater Engineering Sustainability & Water Recycling</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Micron Technology</td><td>Intern - F10 Mfg Cmp Technician</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Process Integration Engineering (yield)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>International Flavors & Fragrances</td><td>Dairy & Beverage Lab Intern</td><td>Nucleos</td><td>2026-12-10</td></tr>
+<tr><td>International Flavors & Fragrances</td><td>Sweet Creation Intern</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Nestle Ltd</td><td>Intern</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>JL</td><td>Tax Intern</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Partners Group AG</td><td>Intern, Private Credit (6 Months)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Micron</td><td>Intern - Process Integration Engineering (yield)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Regional Business Development (keppel Urban Solutions) (may - Aug/dec 2027)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Keppel Ltd.</td><td>[keppel Internship Programme 2027] Intern, Regional Business Development (keppel Urban Solutions) (jan - May 2027)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Landon Veterinary Specialists</td><td>VETERINARY ROTATING INTERN</td><td>Upper Bukit Timah</td><td>2026-12-10</td></tr>
+<tr><td>Stranger Soccer</td><td>Customer Experience And Growth Intern</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>RHQ RABBITHEADQUARTERS LIMITED LIABILITY PARTNERSHIP</td><td>Social Media Content Creator (Part Time / Internship)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>ELEVATEH ORG</td><td>Brand Marketing Trainee (Travel Opportunities)</td><td>Marina</td><td>2026-12-10</td></tr>
+<tr><td>DTC WORLD CORPORATION PTE. LTD.</td><td>Design Marketing Intern 2027 Intake</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>CSC</td><td>Servicenow Developer Intern</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Schonfeld</td><td>2027 Core Operations Intern</td><td>Central</td><td>2026-12-10</td></tr>
+<tr><td>Bank of Singapore</td><td>Internship: Global Transactional Banking Division, Global Transaction Banking Divisional Office, Client Solutions, Planning & Controls Services [jan To Jun 2027]</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>LGA TELECOM PTE LTD</td><td>Technical Support / Service Desk Executive</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>DUOTECH PTE. LTD.</td><td>AI Solution Analyst</td><td>D07 Middle Road</td><td>2026-12-10</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Data Scientist</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>Dada Consultants</td><td>AI Agent Engineer (LLM Applications / RAG / Agentic AI, Multiple Opportunities!)</td><td>Marina</td><td>2026-12-10</td></tr>
+<tr><td>AVATAR MODERN TECHNO SERVICES PTE. LTD.</td><td>AI Voice Language Rater</td><td>Marina</td><td>2026-12-10</td></tr>
+<tr><td>SECOND TALENT SG PTE. LTD.</td><td>Forward Deployed AI Engineer (Junior)</td><td>Islandwide</td><td>2026-12-10</td></tr>
+<tr><td>KPMG Services Pte Ltd</td><td>Advisory - Consulting, Financial Services Technology / Off-cycle Internship (jan 2027 To June 2027)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>KPMG Services Pte Ltd</td><td>Advisory - Consulting, Digital Village (consulting) / Off-cycle Internship (jan 2027 To Jun 2027)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>KPMG Services Pte Ltd</td><td>Consulting, Customer Transformation (business Analyst) / Graduate Associate 2027</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>NTT DATA</td><td>Business Analyst</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>AKKODIS SINGAPORE PTE. LTD.</td><td>SAP IBP</td><td>Islandwide</td><td>2026-12-10</td></tr>
+<tr><td>Trilight Community Services</td><td>Freelance/Casuals (Care Elderly)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>(Min A Lvls, Tai Seng) 6 Months Pharmacy Assistant (Resume Booster) - Up to $15/hr #HLV</td><td>Cairnhill</td><td>2026-12-10</td></tr>
+<tr><td>Lam Research</td><td>Field Service Engineer 1</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>TALENTWISE PTE. LTD.</td><td>Fuel Technician - Class 4 Driver</td><td>Islandwide</td><td>2026-12-10</td></tr>
+<tr><td>PERSOL SINGAPORE PTE. LTD.</td><td>Manufacturing Technician (No experience required + Allowances)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>PERSOL SINGAPORE PTE. LTD.</td><td>Technician Coach (Semicon)</td><td>Marina</td><td>2026-12-10</td></tr>
+<tr><td>ADECCO PERSONNEL PTE LTD</td><td>Manufacturing Technician x30 (West) Office Hour!</td><td>Cairnhill</td><td>2026-12-10</td></tr>
+<tr><td>PERSOL SINGAPORE PTE. LTD.</td><td>Cleanroom Technician (Semicon)</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>TRUST RECRUIT PTE. LTD.</td><td>Warehouse Assistant (West / East/ 5days) JL18</td><td>Anson</td><td>2026-12-10</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>*Fast Hire* Administrative Associate / Resume Booster, Training Provided! - #HJZ</td><td>Cairnhill</td><td>2026-12-10</td></tr>
+<tr><td>PRECISION INFOCOMM PRIVATE LIMITED</td><td>Admin Asst & Data Entry</td><td>Singapore</td><td>2026-12-10</td></tr>
+<tr><td>GC FABRICATION PTE. LTD.</td><td>ADMINISTRATIVE ASSISTANT</td><td>Singapore</td><td>2026-12-10</td></tr>
 </table>
