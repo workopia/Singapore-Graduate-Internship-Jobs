@@ -29717,4 +29717,48 @@
 <tr><td>RECRUIT EXPRESS PTE LTD</td><td>(No Exp Ok, Resume Booster) 6 Months Temp Pharmacy Assistant @Tai Seng - Up to $15/hr #HLV</td><td>Cairnhill</td><td>2026-12-11</td></tr>
 <tr><td>RECRUIT EXPRESS PTE LTD</td><td>(Min Degree, Entry Level) 3 Months Temp/Perm Healthcare HR Assistant @ Bishan #HLV</td><td>Singapore</td><td>2026-12-11</td></tr>
 <tr><td>NOVEX ORGANIZATION</td><td>🍹Roadshow Marketing Assistant [1-1 coaching]</td><td>Singapore</td><td>2026-12-11</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Yield Enhancement Lab Technician</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Msb Equipment Technician</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Nti Nand Pi</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Advanced Nand Technology (ant) Process Integration</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Msh Manufacturing</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Manufacturing Dry Etch</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Digital Automation And Solutions Team</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Manufacturing Technician (dry Etch)</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Manufacturing Chemical Vapor Deposition (cvd)technician</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology Inc</td><td>Intern - Advanced Nand Technology (ant) Process Integration</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology Inc</td><td>Intern - Nti Nand Pi</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology Inc</td><td>Intern - Manufacturing Chemical Vapor Deposition (cvd)technician</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology Inc</td><td>Intern - Msh Manufacturing</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>WS Audiology</td><td>Operations &amp; Customer Service Excellence Intern</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Expeditors International of Washington</td><td>Internship Program (for Polytechnic Students In Singapore)</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>The LEGO Group</td><td>Content Creator Intern</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology Inc</td><td>Intern - Manufacturing Dry Etch</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Micron Technology Inc</td><td>Intern - Yield Enhancement Lab Technician</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>AGAPE CP HOLDINGS PTE. LTD.</td><td>IT Support Technician</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>NCS PTE. LTD.</td><td>Service Desk Engineer</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Google</td><td>Software Engineer Lll, Android Velocity And Quality Ai Agents</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>EXCELTECH COMPUTERS PTE. LTD.</td><td>Desktop Support Engineer – Patching & Deployment</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>Merck & Co., Inc.</td><td>Intern- Distribution, Logistics & Warehousing Quality Data Analyst</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>American Express</td><td>Analyst - Data Science</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>National Healthcare Group PTE Ltd</td><td>Research Asst</td><td>Sg</td><td>2026-12-12</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Staff Nurse (Inpatient Ward, Cardiology and Operating Theatre Exposure) #HDC1</td><td>Cairnhill</td><td>2026-12-12</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Enrolled Nurse (Specialist Outpatient Clinic, Patient Care, Office Hours) #HDC1</td><td>Cairnhill</td><td>2026-12-12</td></tr>
+<tr><td>58 RECRUITMENT PTE. LTD.</td><td>Excavator Repair</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>TRUST RECRUIT PTE. LTD.</td><td>Field Service Engineer (Cleanroom / Semiconductor/Training Provided)</td><td>Islandwide</td><td>2026-12-12</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>NO EXPERIENCE REQUIRED / Service Engineer / Field Service Engineer / Degree in Mechanical / Engineering / $3.8K–$4K + AWS + Transport & HP Allowances / West Engineering MNC #HYT</td><td>Cairnhill</td><td>2026-12-12</td></tr>
+<tr><td>TALENT RISE SG</td><td>Sales & Marketing Associate [Entry Level]</td><td>D01 Marina</td><td>2026-12-12</td></tr>
+<tr><td>TALENT RISE SG</td><td>Customer Service & Sales Associate [Entry Level]</td><td>D01 Marina</td><td>2026-12-12</td></tr>
+<tr><td>STRIVE MARKETING GROUP</td><td>Sales & Marketing Associate• Singaporeans/PR•HIGH commission•Training Provided •Travel Opportunities</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>WOLA RECRUITMENT PTE. LTD.</td><td>Retail Sales Assistant / Promoter (TCM) / Chinatown / Up to $3,000 + Commission + AWS</td><td>Islandwide</td><td>2026-12-12</td></tr>
+<tr><td>DFI Retail Group</td><td>Retail Sales Associate (Health & Wellness)</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>FASTGIG PTE. LTD.</td><td>Retail Sales Promoter (Islandwide Hiring // AWS Provided)</td><td>Islandwide</td><td>2026-12-12</td></tr>
+<tr><td>STAFFLINK SERVICES PRIVATE LIMITED</td><td>Retail Sales Promoter (Basic up to $3k! + commission + AWS + flexi benefits!)</td><td>Islandwide</td><td>2026-12-12</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>3 Months Part-Time Sports Retail Assistant ($12.80/hr) #NJN</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>TALENCIAL PTE. LTD.</td><td>Retail Associate</td><td>Islandwide</td><td>2026-12-12</td></tr>
+<tr><td>IMM</td><td>Sneakers & Sportswear Retail Assistant / International Sports Brand / IMM</td><td>Islandwide</td><td>2026-12-12</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Beauty Retail Assistant / Up to $2,600 Gross / Multiple Locations</td><td>Islandwide</td><td>2026-12-12</td></tr>
+<tr><td>HUENG LUEI CO PTE LTD</td><td>Project Admin Assistant</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>DESS STEEL ENGINEERING PTE. LTD.</td><td>Junior Admin Executive / Assistant</td><td>Singapore</td><td>2026-12-12</td></tr>
+<tr><td>SWIFT SEARCH GLOBAL PTE. LTD.</td><td>Executive Assistant to CEO- 5 Days- Bukit Merah</td><td>Bukit Merah +2</td><td>2026-12-12</td></tr>
 </table>

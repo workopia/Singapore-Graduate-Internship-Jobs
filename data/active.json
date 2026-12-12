@@ -1,7 +1,109 @@
 {
- "asOf": "2026-12-11",
- "count": 917,
+ "asOf": "2026-12-12",
+ "count": 920,
  "jobs": {
+  "e72d990ace1504b7a805d7c77e769583": {
+   "id": "e72d990ace1504b7a805d7c77e769583",
+   "company": "Sanofi Consumer Healthcare",
+   "role": "Rsv & Pmed Franchise Intern (vaccines)",
+   "location": "City Of Singapore"
+  },
+  "65b71e0a35c97e3bd969ddd5ccee29d3": {
+   "id": "65b71e0a35c97e3bd969ddd5ccee29d3",
+   "company": "Micron Technology",
+   "role": "Intern - Yield Enhancement Lab Technician",
+   "location": "Singapore"
+  },
+  "80e1feff7ea80b9ec176a0920b3bb057": {
+   "id": "80e1feff7ea80b9ec176a0920b3bb057",
+   "company": "Micron Technology",
+   "role": "Intern - Fab Support Tool Technician",
+   "location": "Singapore"
+  },
+  "c31970f9a83f2f475d1052fef2fcc921": {
+   "id": "c31970f9a83f2f475d1052fef2fcc921",
+   "company": "Micron Technology",
+   "role": "Intern - Nand Product Engineering - Probe Ai/ml",
+   "location": "Singapore"
+  },
+  "f14ae3efb8273e7bf303767cf4cf70c5": {
+   "id": "f14ae3efb8273e7bf303767cf4cf70c5",
+   "company": "Micron Technology",
+   "role": "Intern - Manufacturing",
+   "location": "Singapore"
+  },
+  "dec5dbd3b2246ed34a66bb898dfc2067": {
+   "id": "dec5dbd3b2246ed34a66bb898dfc2067",
+   "company": "Davide Campari Milano S.p.A",
+   "role": "Marketing & Commercial Intern (private Clients)",
+   "location": "Singapore"
+  },
+  "9f0a732501fe38501b2ec0149a57e87e": {
+   "id": "9f0a732501fe38501b2ec0149a57e87e",
+   "company": "Micron Technology Inc",
+   "role": "Intern - Fab Support Tool Technician",
+   "location": "Singapore"
+  },
+  "a0bae79a1c6bbfcba40fd6edc6eb654b": {
+   "id": "a0bae79a1c6bbfcba40fd6edc6eb654b",
+   "company": "Micron Technology Inc",
+   "role": "Intern - Yield Enhancement Lab Technician",
+   "location": "Singapore"
+  },
+  "60afd858d2c71a2ecf245309f8822425": {
+   "id": "60afd858d2c71a2ecf245309f8822425",
+   "company": "ResMed Inc",
+   "role": "Intern, Manufacturing Digital Transformation",
+   "location": "Singapore"
+  },
+  "2b6cd994cc6e812c3927d2e726493118": {
+   "id": "2b6cd994cc6e812c3927d2e726493118",
+   "company": "Siemens AG",
+   "role": "Cybersecurity Intern",
+   "location": "Singapore - Central +1"
+  },
+  "8542dbf1b7acafe93ca07f6554f970c5": {
+   "id": "8542dbf1b7acafe93ca07f6554f970c5",
+   "company": "Continental",
+   "role": "Digital Transformation & Analytics Intern",
+   "location": "Singapore"
+  },
+  "a32d92827101092bfc99c6fc3a7e2451": {
+   "id": "a32d92827101092bfc99c6fc3a7e2451",
+   "company": "Micron Technology Inc",
+   "role": "Intern - Manufacturing",
+   "location": "Singapore"
+  },
+  "b18eb36e4b416cee349d676958946f05": {
+   "id": "b18eb36e4b416cee349d676958946f05",
+   "company": "Micron Technology Inc",
+   "role": "Intern - Nand Product Engineering - Probe Ai/ml",
+   "location": "Singapore"
+  },
+  "6658f32481ab38eb78c8ba40ce034f52": {
+   "id": "6658f32481ab38eb78c8ba40ce034f52",
+   "company": "Honeywell International",
+   "role": "Intern (bachelor's) Comms",
+   "location": "Joo Koon"
+  },
+  "d806e80e36d2abd58849758a8e5e9547": {
+   "id": "d806e80e36d2abd58849758a8e5e9547",
+   "company": "Activate Interactive",
+   "role": "Marketing Intern - In26007",
+   "location": "Singapore"
+  },
+  "aaf48a5a60dfd6c1e6be7d889064e575": {
+   "id": "aaf48a5a60dfd6c1e6be7d889064e575",
+   "company": "ASM International",
+   "role": "Asm Global Internships",
+   "location": "Singapore"
+  },
+  "adbc200f3d948c736b92db9a90c37952": {
+   "id": "adbc200f3d948c736b92db9a90c37952",
+   "company": "Pantheonpublic",
+   "role": "Client Solutions Intern",
+   "location": "Singapore"
+  },
   "56064461848d15ce76b98a8b65a4d894": {
    "id": "56064461848d15ce76b98a8b65a4d894",
    "company": "Infineon",
@@ -44,6 +146,12 @@
    "role": "Intern, Product Management",
    "location": "Singapore"
   },
+  "fed26df50fd780c4755d417e149805eb": {
+   "id": "fed26df50fd780c4755d417e149805eb",
+   "company": "Delivery Hero (foodpanda)",
+   "role": "Intern, Md Office",
+   "location": "Singapore"
+  },
   "5215761ece4e07fad5875205b077e371": {
    "id": "5215761ece4e07fad5875205b077e371",
    "company": "CapitaLand",
@@ -66,12 +174,6 @@
    "id": "06c5f437f6658fe0ee5d09d122377b0d",
    "company": "Stranger Soccer",
    "role": "Customer Experience And Growth Intern",
-   "location": "Singapore"
-  },
-  "aaf48a5a60dfd6c1e6be7d889064e575": {
-   "id": "aaf48a5a60dfd6c1e6be7d889064e575",
-   "company": "ASM International",
-   "role": "Asm Global Internships",
    "location": "Singapore"
   },
   "55757abe8346f66e721f8d2be2df2c54": {
@@ -372,114 +474,6 @@
    "id": "eec637693b4dbc142f8a4528a150a78c",
    "company": "Micron Technology",
    "role": "Intern - Manufacturing Dry Etch Technician",
-   "location": "Singapore"
-  },
-  "605d1132d860227c2ef3b82d66dff383": {
-   "id": "605d1132d860227c2ef3b82d66dff383",
-   "company": "Micron Technology",
-   "role": "Intern - Yield Enhancement Lab Technician",
-   "location": "Singapore"
-  },
-  "5df8ae5106c65ecd8c344c18c09cd2ba": {
-   "id": "5df8ae5106c65ecd8c344c18c09cd2ba",
-   "company": "Micron Technology",
-   "role": "Intern - Msb Equipment Technician",
-   "location": "Singapore"
-  },
-  "3ac91e841367d38bd35e283dffae093e": {
-   "id": "3ac91e841367d38bd35e283dffae093e",
-   "company": "Micron Technology",
-   "role": "Intern - Nti Nand Pi",
-   "location": "Singapore"
-  },
-  "44df975f382f764465c7a549b2c23263": {
-   "id": "44df975f382f764465c7a549b2c23263",
-   "company": "Micron Technology",
-   "role": "Intern - Advanced Nand Technology (ant) Process Integration",
-   "location": "Singapore"
-  },
-  "6f708ce0b29813e26bc31a9e6e06e0d3": {
-   "id": "6f708ce0b29813e26bc31a9e6e06e0d3",
-   "company": "Micron Technology",
-   "role": "Intern - Msh Manufacturing",
-   "location": "Singapore"
-  },
-  "05766a51b10de544102feb297b524700": {
-   "id": "05766a51b10de544102feb297b524700",
-   "company": "Micron Technology",
-   "role": "Intern - Manufacturing Dry Etch",
-   "location": "Singapore"
-  },
-  "666d559b10c20b9b5c03ae91a62db81a": {
-   "id": "666d559b10c20b9b5c03ae91a62db81a",
-   "company": "Micron Technology",
-   "role": "Intern - Digital Automation And Solutions Team",
-   "location": "Singapore"
-  },
-  "83a0312bc026789ba3ab2f9af429c8db": {
-   "id": "83a0312bc026789ba3ab2f9af429c8db",
-   "company": "Micron Technology",
-   "role": "Intern - Manufacturing Technician (dry Etch)",
-   "location": "Singapore"
-  },
-  "c74c083627ee18b26521f0e7202ce4e7": {
-   "id": "c74c083627ee18b26521f0e7202ce4e7",
-   "company": "Micron Technology",
-   "role": "Intern - Manufacturing Chemical Vapor Deposition (cvd)technician",
-   "location": "Singapore"
-  },
-  "34ca48b74b4fd3ab05c727b6216f28bb": {
-   "id": "34ca48b74b4fd3ab05c727b6216f28bb",
-   "company": "Micron Technology Inc",
-   "role": "Intern - Advanced Nand Technology (ant) Process Integration",
-   "location": "Singapore"
-  },
-  "16c5cab2d933be7cc0d0f2a5353e57da": {
-   "id": "16c5cab2d933be7cc0d0f2a5353e57da",
-   "company": "Micron Technology Inc",
-   "role": "Intern - Nti Nand Pi",
-   "location": "Singapore"
-  },
-  "09517b2ea3e4052556da8e17537f7d3b": {
-   "id": "09517b2ea3e4052556da8e17537f7d3b",
-   "company": "Micron Technology Inc",
-   "role": "Intern - Manufacturing Chemical Vapor Deposition (cvd)technician",
-   "location": "Singapore"
-  },
-  "f4e028c258d8953deb9af80db50f7eda": {
-   "id": "f4e028c258d8953deb9af80db50f7eda",
-   "company": "Micron Technology Inc",
-   "role": "Intern - Msh Manufacturing",
-   "location": "Singapore"
-  },
-  "e8a603f9cf7a6cb1b2635c3476e7e453": {
-   "id": "e8a603f9cf7a6cb1b2635c3476e7e453",
-   "company": "WS Audiology",
-   "role": "Operations &amp; Customer Service Excellence Intern",
-   "location": "Singapore"
-  },
-  "ccd36928b3aec50fa51b3b482a0ef48f": {
-   "id": "ccd36928b3aec50fa51b3b482a0ef48f",
-   "company": "Expeditors International of Washington",
-   "role": "Internship Program (for Polytechnic Students In Singapore)",
-   "location": "Singapore"
-  },
-  "33fc8813736992f5ce40c7de4d8289af": {
-   "id": "33fc8813736992f5ce40c7de4d8289af",
-   "company": "The LEGO Group",
-   "role": "Content Creator Intern",
-   "location": "Singapore"
-  },
-  "f3c675489e24368037342528c5101983": {
-   "id": "f3c675489e24368037342528c5101983",
-   "company": "Micron Technology Inc",
-   "role": "Intern - Manufacturing Dry Etch",
-   "location": "Singapore"
-  },
-  "4e9ebb6897a797d5df1546efdd7b6417": {
-   "id": "4e9ebb6897a797d5df1546efdd7b6417",
-   "company": "Micron Technology Inc",
-   "role": "Intern - Yield Enhancement Lab Technician",
    "location": "Singapore"
   },
   "6877f51daaa01892": {
@@ -962,6 +956,18 @@
    "role": "Sales & Events Trainee [WEEKLY PAYOUT🤑]",
    "location": "Islandwide"
   },
+  "4191b923f3a3c4c51e808901c263c356": {
+   "id": "4191b923f3a3c4c51e808901c263c356",
+   "company": "TikTok",
+   "role": "Fullstack Software Engineer - Intern (tiktok Social) - 2027 Start",
+   "location": "Singapore"
+  },
+  "ce666c38797a39e7683233bbb81fda04": {
+   "id": "ce666c38797a39e7683233bbb81fda04",
+   "company": "Rapsodo",
+   "role": "It Intern (it Operations & Cybersecurity)",
+   "location": "Singapore"
+  },
   "462ded88030d9f24b27e1bbc93f59dee": {
    "id": "462ded88030d9f24b27e1bbc93f59dee",
    "company": "Razer Inc.",
@@ -1206,6 +1212,30 @@
    "id": "3158edc576f7de39031657e70ea0bb3a",
    "company": "Xiaomi",
    "role": "Computer Software Engineer (fresh Graduate)",
+   "location": "Singapore"
+  },
+  "e98513a22a434088fe9fc95662fa232c": {
+   "id": "e98513a22a434088fe9fc95662fa232c",
+   "company": "Bank of America",
+   "role": "Assistant Vice President/vice President Software Engineer",
+   "location": "Singapore"
+  },
+  "891f75da17defc5540c325a0131998ff": {
+   "id": "891f75da17defc5540c325a0131998ff",
+   "company": "Illumina Inc",
+   "role": "Software Engineer 2",
+   "location": "Singapore"
+  },
+  "9e9265d47dec6e0eb2698549ed2342ff": {
+   "id": "9e9265d47dec6e0eb2698549ed2342ff",
+   "company": "Activate Interactive",
+   "role": "Front-end Software Engineer - A26495",
+   "location": "Singapore"
+  },
+  "345235ca572c51fd319d2635593e185c": {
+   "id": "345235ca572c51fd319d2635593e185c",
+   "company": "BlockchainHQ",
+   "role": "Low Latency Back-end Engineer, Trading Execution",
    "location": "Singapore"
   },
   "8f2210f760517d53e50505bd39b57534": {
@@ -1664,30 +1694,6 @@
    "role": "IT Support Specialist (POS)",
    "location": "Marina"
   },
-  "8ba76f728e02f7b0": {
-   "id": "8ba76f728e02f7b0",
-   "company": "AGAPE CP HOLDINGS PTE. LTD.",
-   "role": "IT Support Technician",
-   "location": "Singapore"
-  },
-  "e7cab194a32b4731": {
-   "id": "e7cab194a32b4731",
-   "company": "NCS PTE. LTD.",
-   "role": "Service Desk Engineer",
-   "location": "Singapore"
-  },
-  "8ef95b966d7779d3f81144d2d4f8d735": {
-   "id": "8ef95b966d7779d3f81144d2d4f8d735",
-   "company": "Google",
-   "role": "Software Engineer Lll, Android Velocity And Quality Ai Agents",
-   "location": "Singapore"
-  },
-  "e72ee4f2fa3f4a4d": {
-   "id": "e72ee4f2fa3f4a4d",
-   "company": "EXCELTECH COMPUTERS PTE. LTD.",
-   "role": "Desktop Support Engineer – Patching & Deployment",
-   "location": "Singapore"
-  },
   "11390305e41a95f39c14bf536f870d07": {
    "id": "11390305e41a95f39c14bf536f870d07",
    "company": "Plaud",
@@ -1976,12 +1982,6 @@
    "role": "Genai And Data Analytics Intern (jan - July 2027)",
    "location": "Central Region"
   },
-  "6068463e67ae2a71f0f2320deaaa5c09": {
-   "id": "6068463e67ae2a71f0f2320deaaa5c09",
-   "company": "Merck & Co., Inc.",
-   "role": "Intern- Distribution, Logistics & Warehousing Quality Data Analyst",
-   "location": "Singapore"
-  },
   "2d9d289a6c604eae2a120a102803b238": {
    "id": "2d9d289a6c604eae2a120a102803b238",
    "company": "SEA",
@@ -2210,6 +2210,12 @@
    "role": "Data Scientist (analytics), Omnicommerce",
    "location": "Singapore"
   },
+  "9f3edd072a860493d2104c3459896005": {
+   "id": "9f3edd072a860493d2104c3459896005",
+   "company": "American Express",
+   "role": "Analyst - Data Science",
+   "location": "Singapore"
+  },
   "f80a1b8391069296": {
    "id": "f80a1b8391069296",
    "company": "RECRUIT EXPRESS PTE LTD",
@@ -2275,12 +2281,6 @@
    "company": "RECRUIT EXPRESS PTE LTD",
    "role": "6 Months Data Analyst - AI / FMCG / PowerBI/SQL / Up to $6000 / #NKA",
    "location": "Bugis"
-  },
-  "d81aaee486bb2a9b90704827e940d493": {
-   "id": "d81aaee486bb2a9b90704827e940d493",
-   "company": "American Express",
-   "role": "Analyst - Data Science",
-   "location": "Singapore"
   },
   "d8a6473f52c15c4e": {
    "id": "d8a6473f52c15c4e",
@@ -2671,6 +2671,24 @@
    "company": "CODEX SOLUTIONS PTE. LTD.",
    "role": "AI Software Engineer",
    "location": "D05 Pasir Panjang"
+  },
+  "f4b28d388a4574bdc5fe409fadef24d6": {
+   "id": "f4b28d388a4574bdc5fe409fadef24d6",
+   "company": "FTI Consulting",
+   "role": "Intern, Risk & Investigations",
+   "location": "Singapore"
+  },
+  "2352ebc9cd913b810b484e288cc3ba1e": {
+   "id": "2352ebc9cd913b810b484e288cc3ba1e",
+   "company": "ING",
+   "role": "Intern, Acquisition Finance",
+   "location": "Singapore"
+  },
+  "7c19e292011d3ecfc51b7e0e75d05abf": {
+   "id": "7c19e292011d3ecfc51b7e0e75d05abf",
+   "company": "ESR Group",
+   "role": "Intern, Internal Audit",
+   "location": "Singapore"
   },
   "5b66fa92f650fd82c0cd63e1915c1aff": {
    "id": "5b66fa92f650fd82c0cd63e1915c1aff",
@@ -3584,6 +3602,18 @@
    "role": "Accountant",
    "location": "Singapore"
   },
+  "5a16ecf549e92efccf0f151cd2f98bd0": {
+   "id": "5a16ecf549e92efccf0f151cd2f98bd0",
+   "company": "Morgan Stanley UK",
+   "role": "Research Associate - Asean",
+   "location": "Singapore"
+  },
+  "e3acdf4bb737871399440caf599447f9": {
+   "id": "e3acdf4bb737871399440caf599447f9",
+   "company": "Singapore Health Services Pte Ltd",
+   "role": "Coordinator (research Database)",
+   "location": "Singapore"
+  },
   "8dfe183cf0b0b9c70704b0515f880747": {
    "id": "8dfe183cf0b0b9c70704b0515f880747",
    "company": "Singapore University of Technology and Design",
@@ -3739,6 +3769,12 @@
    "company": "BGC GROUP PTE. LTD.",
    "role": "Research Assistant (6+6 Month Contract / SGD 4000 - SGD 4200) – JO 29774",
    "location": "Queenstown"
+  },
+  "536849a6b77e5b56": {
+   "id": "536849a6b77e5b56",
+   "company": "HYPERSCAL SOLUTIONS PTE. LTD.",
+   "role": "Research Assistant (1-year contract), SCIS",
+   "location": "D07 Middle Road"
   },
   "88cf519d06ee83de": {
    "id": "88cf519d06ee83de",
@@ -4046,23 +4082,11 @@
    "role": "CHILDRENS DENTAL CLINIC RECEPTIONIST",
    "location": "Islandwide"
   },
-  "573edb283d281b255b1102452fd58fcb": {
-   "id": "573edb283d281b255b1102452fd58fcb",
-   "company": "National Healthcare Group PTE Ltd",
-   "role": "Research Asst",
-   "location": "Sg"
-  },
-  "93038c132d1190d1": {
-   "id": "93038c132d1190d1",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Staff Nurse (Inpatient Ward, Cardiology and Operating Theatre Exposure) #HDC1",
-   "location": "Cairnhill"
-  },
-  "b5a9efb376ae8426": {
-   "id": "b5a9efb376ae8426",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Enrolled Nurse (Specialist Outpatient Clinic, Patient Care, Office Hours) #HDC1",
-   "location": "Cairnhill"
+  "322313aac4b5e9cf123a98321ba7460c": {
+   "id": "322313aac4b5e9cf123a98321ba7460c",
+   "company": "Johnson Controls OpenBlue",
+   "role": "Service Technician - Apprenticeship",
+   "location": "Singapore"
   },
   "3f99c4c7eb7a503f2e0438bcf05cc6d5": {
    "id": "3f99c4c7eb7a503f2e0438bcf05cc6d5",
@@ -4304,6 +4328,18 @@
    "role": "[0580] Service Technician [M&E // Automatic Access Solutions] - Class 3 License / Training Provided / 5 days!! / $2.8k",
    "location": "Marina"
   },
+  "dc34f188bf1236b3": {
+   "id": "dc34f188bf1236b3",
+   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
+   "role": "Service Engineer (Shipboard Electrical Systems) [5 DAYS / ISLANDWIDE] (KCKC)",
+   "location": "Islandwide"
+  },
+  "2d9d474e32ba7d57": {
+   "id": "2d9d474e32ba7d57",
+   "company": "THE SUPREME HR ADVISORY PTE. LTD.",
+   "role": "Assistant Service Technician (Training Provided) [5.5 DAYS / ISLANDWIDE] (KCKC)",
+   "location": "Islandwide"
+  },
   "943c11a17e9c5d6d": {
    "id": "943c11a17e9c5d6d",
    "company": "BGR ENGINEERING PTE. LTD.",
@@ -4526,23 +4562,29 @@
    "role": "TECHNICIAN",
    "location": "Islandwide"
   },
-  "cc592cb11d656960": {
-   "id": "cc592cb11d656960",
-   "company": "58 RECRUITMENT PTE. LTD.",
-   "role": "Excavator Repair",
+  "549c2269b5bc6d94f06fba0bc96ce575": {
+   "id": "549c2269b5bc6d94f06fba0bc96ce575",
+   "company": "WesternUnion",
+   "role": "Retail Sales And Customer Service Associate (full Time) - Singapore",
    "location": "Singapore"
   },
-  "ce0a30841fe6d480": {
-   "id": "ce0a30841fe6d480",
-   "company": "TRUST RECRUIT PTE. LTD.",
-   "role": "Field Service Engineer (Cleanroom / Semiconductor/Training Provided)",
-   "location": "Islandwide"
+  "6daefefab91bc084992133b78eb33b50": {
+   "id": "6daefefab91bc084992133b78eb33b50",
+   "company": "Singapore Health Services Pte Ltd",
+   "role": "Patient Service Associate Executive (punggol)",
+   "location": "Singapore"
   },
-  "0eab62d6e6b190de": {
-   "id": "0eab62d6e6b190de",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "NO EXPERIENCE REQUIRED / Service Engineer / Field Service Engineer / Degree in Mechanical / Engineering / $3.8K–$4K + AWS + Transport & HP Allowances / West Engineering MNC #HYT",
-   "location": "Cairnhill"
+  "b805b628f71d02d90385d9691546c685": {
+   "id": "b805b628f71d02d90385d9691546c685",
+   "company": "WesternUnion",
+   "role": "Cashier & Sales Associate (part Time) - Singapore",
+   "location": "Singapore"
+  },
+  "bce1919b49df4dac486916a12c7ff36e": {
+   "id": "bce1919b49df4dac486916a12c7ff36e",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Food & Beverage Service Associate",
+   "location": "Singapore"
   },
   "d378d8184eab924e86a2a6d52108a01e": {
    "id": "d378d8184eab924e86a2a6d52108a01e",
@@ -4616,6 +4658,12 @@
    "role": "Customer Engagement Associate",
    "location": "D01 Marina"
   },
+  "7e5f49f36da9d230": {
+   "id": "7e5f49f36da9d230",
+   "company": "BUSINESS ENGINEERS ASIA PTE. LTD.",
+   "role": "IMMEDIATE WEEKEND ONLY - SAT & SUN; WAREHOUSE SUPPORT",
+   "location": "D25 Kranji"
+  },
   "964139d59bc69871": {
    "id": "964139d59bc69871",
    "company": "ALTIUS ORG",
@@ -4638,6 +4686,18 @@
    "id": "9435e4aa61abcb45",
    "company": "STALLIONSWORK",
    "role": "B2B SALES ASSOCIATE - YOUNG AND FUN ENVIRONMENT",
+   "location": "Islandwide"
+  },
+  "00046898b924231c": {
+   "id": "00046898b924231c",
+   "company": "GROWTH SYNDICATE",
+   "role": "🔥 Sales Associate / Full Training Provided",
+   "location": "Islandwide"
+  },
+  "e25fb1cf97a9f76b": {
+   "id": "e25fb1cf97a9f76b",
+   "company": "GROWTH SYNDICATE",
+   "role": "🌟 Sales Associate / Work With Friends / Weekly Pay",
    "location": "Islandwide"
   },
   "7bf006571dc66b0a": {
@@ -4675,6 +4735,12 @@
    "company": "NATIONAL UNIVERSITY HOSPITAL (SINGAPORE)",
    "role": "Pharmacy Retail Associate - Alexandra Hospital (Testing)",
    "location": "Singapore"
+  },
+  "11e1569a1ca3194e": {
+   "id": "11e1569a1ca3194e",
+   "company": "FRAGRANCE FOODSTUFF PTE LTD",
+   "role": "Retail Sales Assistant(FT/PT)-Changi Airport/5–6Day Work Week/Salary up to $2,500+High Commission",
+   "location": "D25 Kranji"
   },
   "3f47ca7c71373a6d": {
    "id": "3f47ca7c71373a6d",
@@ -4741,6 +4807,12 @@
    "company": "RECRUIT EXPRESS PTE LTD",
    "role": "Warehouse Assistant (3 Months, Kranji) #ESY",
    "location": "Kranji"
+  },
+  "cb935ec0c96473ab": {
+   "id": "cb935ec0c96473ab",
+   "company": "INTERMECH MACHINERY PTE LTD",
+   "role": "Warehouse Assistant",
+   "location": "D25 Kranji"
   },
   "7453a58b425551e4": {
    "id": "7453a58b425551e4",
@@ -4826,6 +4898,12 @@
    "role": "🏝[Entry Level] Events Management Sales Associate🏝",
    "location": "Marina"
   },
+  "2ce4ac313cc6be10": {
+   "id": "2ce4ac313cc6be10",
+   "company": "THRIVE ORGANIZATION PTE. LTD.",
+   "role": "🌍 (Travel Opportunities!) ✈️ (No Experience Needed!) 🔥 Sales & Marketing Associate",
+   "location": "D01 Marina"
+  },
   "790d512d48ab50fd": {
    "id": "790d512d48ab50fd",
    "company": "CatSmart Supply & Distribution Pte Ltd",
@@ -4866,6 +4944,12 @@
    "id": "b16ae5e8e6434e51",
    "company": "INLINEX PRIVATE LIMITED",
    "role": "Part-time Skate Fitting & Sales Assistant (Weekends)",
+   "location": "Singapore"
+  },
+  "85a8e909246caec1": {
+   "id": "85a8e909246caec1",
+   "company": "NATURAL COOL AIRCONDITIONING & ENGINEERING PTE LTD",
+   "role": "E- Commerce Assistant",
    "location": "Singapore"
   },
   "bc10f495c8ff96a1": {
@@ -4958,71 +5042,17 @@
    "role": "Sales Support Coordinator (Quotations & Orders)",
    "location": "Singapore"
   },
-  "cff31350631944ca": {
-   "id": "cff31350631944ca",
-   "company": "TALENT RISE SG",
-   "role": "Sales & Marketing Associate [Entry Level]",
-   "location": "D01 Marina"
-  },
-  "6fc2b2a9d33fa6f5": {
-   "id": "6fc2b2a9d33fa6f5",
-   "company": "TALENT RISE SG",
-   "role": "Customer Service & Sales Associate [Entry Level]",
-   "location": "D01 Marina"
-  },
-  "2728e9fdf943d56e": {
-   "id": "2728e9fdf943d56e",
-   "company": "STRIVE MARKETING GROUP",
-   "role": "Sales & Marketing Associate• Singaporeans/PR•HIGH commission•Training Provided •Travel Opportunities",
+  "4ccf36521b0e7d91490ceb828d99d65a": {
+   "id": "4ccf36521b0e7d91490ceb828d99d65a",
+   "company": "Airbus",
+   "role": "Logistics Officer",
    "location": "Singapore"
   },
-  "ae5f4f0d2e0185e7": {
-   "id": "ae5f4f0d2e0185e7",
-   "company": "WOLA RECRUITMENT PTE. LTD.",
-   "role": "Retail Sales Assistant / Promoter (TCM) / Chinatown / Up to $3,000 + Commission + AWS",
-   "location": "Islandwide"
-  },
-  "9e5e97343ef55240": {
-   "id": "9e5e97343ef55240",
-   "company": "DFI Retail Group",
-   "role": "Retail Sales Associate (Health & Wellness)",
+  "46fd9fa3be18b770b5c4409878cbd574": {
+   "id": "46fd9fa3be18b770b5c4409878cbd574",
+   "company": "DKSH Corporate Shared Services Center Sdn Bhd",
+   "role": "Logistics Coordinator",
    "location": "Singapore"
-  },
-  "f6e21750b1f0945a": {
-   "id": "f6e21750b1f0945a",
-   "company": "FASTGIG PTE. LTD.",
-   "role": "Retail Sales Promoter (Islandwide Hiring // AWS Provided)",
-   "location": "Islandwide"
-  },
-  "e40391ee15184174": {
-   "id": "e40391ee15184174",
-   "company": "STAFFLINK SERVICES PRIVATE LIMITED",
-   "role": "Retail Sales Promoter (Basic up to $3k! + commission + AWS + flexi benefits!)",
-   "location": "Islandwide"
-  },
-  "80871cf6c508c1d7": {
-   "id": "80871cf6c508c1d7",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "3 Months Part-Time Sports Retail Assistant ($12.80/hr) #NJN",
-   "location": "Singapore"
-  },
-  "25d75274c4b76186": {
-   "id": "25d75274c4b76186",
-   "company": "TALENCIAL PTE. LTD.",
-   "role": "Retail Associate",
-   "location": "Islandwide"
-  },
-  "b8e4ad63b654cd9d": {
-   "id": "b8e4ad63b654cd9d",
-   "company": "IMM",
-   "role": "Sneakers & Sportswear Retail Assistant / International Sports Brand / IMM",
-   "location": "Islandwide"
-  },
-  "1f435afd627c6de4": {
-   "id": "1f435afd627c6de4",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "Beauty Retail Assistant / Up to $2,600 Gross / Multiple Locations",
-   "location": "Islandwide"
   },
   "5a49896a5b7ebd2fa07218a114329cf2": {
    "id": "5a49896a5b7ebd2fa07218a114329cf2",
@@ -5402,6 +5432,12 @@
    "role": "🌟 MARKETING ASSOCIATES / NO EXP NEEDED ‼️💥",
    "location": "Singapore"
   },
+  "8267afbcdb9049a6": {
+   "id": "8267afbcdb9049a6",
+   "company": "AXISREACH RECRUITMENT",
+   "role": "🔥 [Entry Level] Leadership Track — Marketing & Events Associate 🌟",
+   "location": "Singapore"
+  },
   "29d67e5352808327": {
    "id": "29d67e5352808327",
    "company": "ANRADUS PTE. LTD.",
@@ -5485,24 +5521,6 @@
    "company": "PINNACLE ADVENTURE PTE. LTD.",
    "role": "ADMINISTRATIVE ASSISTANT",
    "location": "Singapore"
-  },
-  "a0574eaf568795b6": {
-   "id": "a0574eaf568795b6",
-   "company": "HUENG LUEI CO PTE LTD",
-   "role": "Project Admin Assistant",
-   "location": "Singapore"
-  },
-  "fe18bcf5dfd1f7a3": {
-   "id": "fe18bcf5dfd1f7a3",
-   "company": "DESS STEEL ENGINEERING PTE. LTD.",
-   "role": "Junior Admin Executive / Assistant",
-   "location": "Singapore"
-  },
-  "5f06fa9186a6e4a5": {
-   "id": "5f06fa9186a6e4a5",
-   "company": "SWIFT SEARCH GLOBAL PTE. LTD.",
-   "role": "Executive Assistant to CEO- 5 Days- Bukit Merah",
-   "location": "Bukit Merah +2"
   }
  }
 }
