@@ -30048,4 +30048,21 @@
 <tr><td>TEST MAX MANUFACTURING PTE. LTD.</td><td>Junior administrative assistant</td><td>Singapore</td><td>2026-12-13</td></tr>
 <tr><td>JOB EXPRESS SERVICES PTE. LTD.</td><td>Admin Assistant (Up to $2800 / 5 Days / Clementi)</td><td>Singapore</td><td>2026-12-13</td></tr>
 <tr><td>PINNACLE ADVENTURE PTE. LTD.</td><td>ADMINISTRATIVE ASSISTANT</td><td>Singapore</td><td>2026-12-13</td></tr>
+<tr><td>ALLIED SEARCH PTE. LTD.</td><td>Internship - IT System Operator</td><td>Singapore</td><td>2026-12-14</td></tr>
+<tr><td>STEWARD LEADERSHIP INSTITUTE LIMITED</td><td>Events Management Intern</td><td>Cairnhill</td><td>2026-12-14</td></tr>
+<tr><td>BEN LINE AGENCIES (SINGAPORE) PTE LTD</td><td>Group FP&A Analyst (Finance Management Trainee)</td><td>Singapore</td><td>2026-12-14</td></tr>
+<tr><td>SEA</td><td>IT Security Intern (6 months)</td><td>Singapore</td><td>2026-12-14</td></tr>
+<tr><td>AECOM UK</td><td>Digital Solutions Programmer</td><td>Singapore</td><td>2026-12-14</td></tr>
+<tr><td>DKSH Corporate Shared Services Center Sdn Bhd</td><td>Intern Group Internal Audit</td><td>Singapore</td><td>2026-12-14</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Locum Clinic Staff Nurse – (Central/ 5.5 days office hours) #HGNT</td><td>Islandwide</td><td>2026-12-14</td></tr>
+<tr><td>THE SUPREME HR ADVISORY PTE. LTD.</td><td>[0580] Youth Care Associate - Perm Night / Social Service - North East / 4 days - Shift Work</td><td>Marina</td><td>2026-12-14</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>*URGENT* Healthcare Assistants Needed ! / $17/hr - $20/hr, TCF@West #HJY</td><td>Singapore</td><td>2026-12-14</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Pharmacy Support Assistant (Medication Packing, Stock Rotation, Full Training Provided) #HDCS</td><td>Cairnhill</td><td>2026-12-14</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Medication/Dispensing Technician / Must have Diploma in Pharmaceutical Science - #HJZ</td><td>Cairnhill</td><td>2026-12-14</td></tr>
+<tr><td>Healthify Medical</td><td>HEALTHCARE INTERN / TEMPORARY CLINIC ASSISTANT (January – June 2027)</td><td>Singapore</td><td>2026-12-14</td></tr>
+<tr><td>RECRUIT NOW SINGAPORE PTE. LTD.</td><td>Service Technician (Marine & Offshore Equipment)</td><td>D25 Kranji</td><td>2026-12-14</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>[US MNC Medical Tech] Production Technician x Many @Changi #HLV</td><td>Changi</td><td>2026-12-14</td></tr>
+<tr><td>SWIFT SEARCH GLOBAL PTE. LTD.</td><td>🚢 Export Customer Service Coordinator / $3,500 / 5 Days</td><td>Jurong East +1</td><td>2026-12-14</td></tr>
+<tr><td>METROCON PTE. LTD.</td><td>PERSONAL ASSISTANT CUM OPERATIONS COORDINATOR</td><td>Upper Thomson</td><td>2026-12-14</td></tr>
+<tr><td>GRAND CREST SOLUTIONS PTE. LTD.</td><td>OPERATIONS LIASION ASSISTANT</td><td>Singapore</td><td>2026-12-14</td></tr>
 </table>
