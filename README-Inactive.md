@@ -30387,4 +30387,46 @@
 <tr><td>CHINA ENERGY ENGINEERING GROUP SHANXI NO.3 ELECTRIC POWER CONSTRUCTION CO., LTD. (SINGAPORE BRANCH)</td><td>safty officer</td><td>Singapore</td><td>2026-12-16</td></tr>
 <tr><td>ZENITH 1 MARKETING</td><td>Brand Communications Associate</td><td>Singapore</td><td>2026-12-16</td></tr>
 <tr><td>RECRUIT EXPRESS PTE LTD</td><td>(No Exp Ok) 6 Months Temp Pharmacy Assistant @Tai Seng - Up to $15/hr #HLV</td><td>Cairnhill</td><td>2026-12-16</td></tr>
+<tr><td>Stranger Soccer</td><td>Customer Experience And Growth Intern</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>ADEPT BUSINESS CONSULTANCY PTE. LTD.</td><td>Financial Advisory Intern</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>PROVIDENCE CARE LIMITED</td><td>Youth Engagement & Programme Intern</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Skills and Workforce Development Agency</td><td>TAE Sector Engagement Intern (TPPD)</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>KGI SECURITIES (SINGAPORE) PTE. LTD.</td><td>Design Intern (Product & Brand)</td><td>Marina</td><td>2026-12-17</td></tr>
+<tr><td>PREMIER FIDUCIARY PTE. LTD.</td><td>Marketing Intern</td><td>Marina</td><td>2026-12-17</td></tr>
+<tr><td>BIG 3 MEDIA PTE. LTD.</td><td>Project Management Intern</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Activate Interactive</td><td>Marketing Intern - In26007</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>ASM</td><td>Asm Global Internships</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Pantheonpublic</td><td>Client Solutions Intern</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Infineon</td><td>Internship - Operation Planning And Control</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Infineon</td><td>Internship - Corporate Communications</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Bank of Singapore</td><td>Internship: Group Operations & Technology, Group Engineering, Digital Channels (avatar Banking) [january To May 2027]</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>United Overseas Bank</td><td>Uob Better U Internship 2027</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Micron Technology Inc</td><td>Intern - Manufacturing Diffusion</td><td>Singapore Fab F10N/X</td><td>2026-12-17</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Manufacturing Diffusion</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Workato</td><td>Intern, Product Management</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Delivery Hero (foodpanda)</td><td>Intern, Md Office</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>CapitaLand</td><td>Intern, Investment & Portfolio Management, Clctml (jan 27 - Jun 27)</td><td>Central Singapore +1</td><td>2026-12-17</td></tr>
+<tr><td>International Flavors & Fragrances Inc. (IFF)</td><td>Taste Quality Intern</td><td>Chin Bee</td><td>2026-12-17</td></tr>
+<tr><td>ECOMMERCE ENABLERS PTE. LTD.</td><td>Management Associate</td><td>D05 Pasir Panjang</td><td>2026-12-17</td></tr>
+<tr><td>Xiaomi</td><td>Computer Software Engineer (fresh Graduate)</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Micron Technology</td><td>Intern- Data Scientist</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>EssilorLuxottica</td><td>Data Analyst Intern (clinical & Product Evaluation)</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Coherent Aerospace & Defense</td><td>Intern, Business Intelligence</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Razer Inc</td><td>Applied Ai Intern (voice)</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>SUMAYYAH HIJRATUL JANNAH ENTERPRISE</td><td>Agentic AI Associate</td><td>Marina</td><td>2026-12-17</td></tr>
+<tr><td>Motorola Solutions</td><td>Business Analyst - Intern</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Hewlett Packard Enterprise</td><td>Supply Chain Business Analyst Intern</td><td>Central Singapore</td><td>2026-12-17</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Contract Fund Accountant, Hedge Fund Services (Foreign Bank) #BLM</td><td>Cairnhill</td><td>2026-12-17</td></tr>
+<tr><td>SEAbridge Partners PTE. LTD.</td><td>Accountant - Part Time & Flexi Schedule</td><td>Marina</td><td>2026-12-17</td></tr>
+<tr><td>WSH EXPERTS PTE. LTD.</td><td>Laboratory Support Officer</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Singapore University of Technology and Design</td><td>Research Assistant</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>Lam Research</td><td>Field Service Engineer 1</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>THE SUPREME HR ADVISORY PTE. LTD.</td><td>YR23- Vending Machine Repair / 6 Days / Woodland</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>PACIFIC SAFETY AGENCY PTE. LTD.</td><td>Service Technician with Driving License</td><td>Singapore</td><td>2026-12-17</td></tr>
+<tr><td>ANRADUS PTE. LTD.</td><td>Wastewater Treatment Plant Technician #10563</td><td>Islandwide</td><td>2026-12-17</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Warehouse Assistant (3 months/PHARMA MNC) - Training Provided/Office hrs/West #HAO</td><td>Islandwide +3</td><td>2026-12-17</td></tr>
+<tr><td>ZEN CAREER PTE. LTD.</td><td>Warehouse Assistant (Forklift Operator)</td><td>Islandwide</td><td>2026-12-17</td></tr>
+<tr><td>CIEL HAIR SALON KOREAN PTE. LTD.</td><td>Part-time Marketing Assistant</td><td>D09 Cairnhill</td><td>2026-12-17</td></tr>
+<tr><td>ASIA AGENCIES PTE. LTD.</td><td>Admin Assistant (graphic dept)</td><td>D25 Kranji</td><td>2026-12-17</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>*Fast Hire* Contract Administrative Associate / Resume Booster Opportunity, Till June 2027 - #HJZ</td><td>D09 Cairnhill</td><td>2026-12-17</td></tr>
 </table>
