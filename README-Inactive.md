@@ -30727,4 +30727,37 @@
 <tr><td>RECRUIT EXPRESS PTE LTD</td><td>Human Resources Administrative Assistant (Employee Records, Onboarding Support, Office Hours, Full Training Provided) #HDCS</td><td>D09 Cairnhill</td><td>2026-12-18</td></tr>
 <tr><td>STARSEARCH</td><td>Brand Marketing Assistant</td><td>Islandwide</td><td>2026-12-18</td></tr>
 <tr><td>THRIVE ORGANIZATION PTE. LTD.</td><td>📖 (Dear Diary, A New Chapter Begins!) ✨ (Training Provided!) Marketing Asso</td><td>D01 Marina</td><td>2026-12-18</td></tr>
+<tr><td>ACADEMY VIDEO PRODUCTIONS PTE LTD</td><td>Content Creator Intern</td><td>D09 Cairnhill</td><td>2026-12-19</td></tr>
+<tr><td>BANK OF CHINA LIMITED</td><td>Intern - Credit Analyst Risk Management Department</td><td>Marina</td><td>2026-12-19</td></tr>
+<tr><td>LAM SENG HANG COMPANY PRIVATE LIMITED</td><td>Supply Chain Intern</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>TFW MANAGEMENT SERVICES PTE LTD</td><td>Marketing Communications Intern</td><td>D07 Middle Road</td><td>2026-12-19</td></tr>
+<tr><td>TE Connectivity</td><td>R&d Intern</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>HRNET TECHNOLOGIES PTE. LTD.</td><td>DaysProduct Management Intern</td><td>D09 Cairnhill</td><td>2026-12-19</td></tr>
+<tr><td>HRNET TECHNOLOGIES PTE. LTD.</td><td>Product Management Intern</td><td>D09 Cairnhill</td><td>2026-12-19</td></tr>
+<tr><td>Firmenich</td><td>Hnc Taste Internship</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>ONE UNITED ASIA CAPITAL PTE. LTD.</td><td>Administrative Intern</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>ONE UNITED ASIA CAPITAL PTE. LTD.</td><td>Marketing Intern</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>STRIVE MARKETING GROUP</td><td>ADVERTISING REPRESENTATIVE Trainee / High Commission / Training Provided</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>Synapxe Pte Ltd</td><td>Uni Internship Jan To July 2027 - Data Analyst, Datalake Projects On Healix</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>STMicroelectronics</td><td>Intern, Material Planner & Data Analyst</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>TIKTOK PTE. LTD.</td><td>Data Scientist Graduate (User Growth) - 2027 Start</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>TikTok Shop</td><td>LLM & Agent Algorithm Graduate (Search)</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>TikTok Shop</td><td>LLM & Agent Algorithm Graduate (Search) - 2027 Start (PhD)</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>Standard Chartered Bank</td><td>Applied Ai Analyst, Cib Ai Coe (singapore, China)</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>FOMO PAY PTE. LTD.</td><td>Accounting Intern</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>JCI</td><td>Intern, Business Analyst</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>PERSONNEL LINK JOBHUB PTE. LTD.</td><td>Fresh graduate - Regional Business Consultant/Engineer - Up to $4250</td><td>Islandwide</td><td>2026-12-19</td></tr>
+<tr><td>Deloitte</td><td>T&l: Associate - Merger And Acquisition Tax (2026 Graduate)</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>Schaeffler</td><td>Internal Auditor Asia Pacific</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>HYUNDAI CORPORATION SINGAPORE PTE. LTD.</td><td>Accountant</td><td>Marina</td><td>2026-12-19</td></tr>
+<tr><td>NATIONAL UNIVERSITY OF SINGAPORE</td><td>Research Assistant (Analysis and Testing of Concurrent Go Programs)</td><td>D05 Pasir Panjang</td><td>2026-12-19</td></tr>
+<tr><td>Lam Research</td><td>Field Service Engineer 1</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Technician (Joo Koon, Biopharma Industry, Cleanroom Environment, 6 Months) #HJY</td><td>Joo Koon</td><td>2026-12-19</td></tr>
+<tr><td>TAIYO TECHNOLOGY SINGAPORE PTE LTD</td><td>Injection Mould Technician</td><td>D25 Kranji</td><td>2026-12-19</td></tr>
+<tr><td>CERTACT ENGINEERING PTE. LTD.</td><td>Junior Production Engineering Technician (CAD/UG-NX)</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>NEXBRIDGE RECRUITMENT PTE. LTD.</td><td>Medical Sales Associate / No Relevant Experience Needed</td><td>Islandwide</td><td>2026-12-19</td></tr>
+<tr><td>ZENVORA NOVA ENTERPRISE</td><td>🚀 Sales & Business Growth Journey ⭐</td><td>Islandwide</td><td>2026-12-19</td></tr>
+<tr><td>ES-TEAM LIGHTING PTE LTD</td><td>Procurement Coordinator/Executive</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>Thong Teck Home For Senior Citizens</td><td>Case Coordinator</td><td>Singapore</td><td>2026-12-19</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>3 Months Part-time Executive (Min Dip, Healthcare Sector) @West #HLV</td><td>Cairnhill</td><td>2026-12-19</td></tr>
 </table>

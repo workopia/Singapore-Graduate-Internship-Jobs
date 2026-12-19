@@ -1,7 +1,67 @@
 {
- "asOf": "2026-12-18",
- "count": 924,
+ "asOf": "2026-12-19",
+ "count": 916,
  "jobs": {
+  "bddfe1ec835b1c4fafc2318c52568dce": {
+   "id": "bddfe1ec835b1c4fafc2318c52568dce",
+   "company": "Edwards Lifesciences",
+   "role": "Intern, Sterilization & Packaging",
+   "location": "Singapore"
+  },
+  "536aea5524d27834b76f24df49d58e0b": {
+   "id": "536aea5524d27834b76f24df49d58e0b",
+   "company": "Edwards Lifesciences",
+   "role": "Intern, Production",
+   "location": "Singapore"
+  },
+  "7e90e7ab550b9b2b85297fd5520b877c": {
+   "id": "7e90e7ab550b9b2b85297fd5520b877c",
+   "company": "Edwards Lifesciences",
+   "role": "Intern, Process Technology",
+   "location": "Singapore"
+  },
+  "5bbd986292464de805c7def5ba8004c9": {
+   "id": "5bbd986292464de805c7def5ba8004c9",
+   "company": "Thales Group",
+   "role": "Hardware Intern",
+   "location": "Singapore"
+  },
+  "d2ebe2c8dcfc35c00af29c63a5594590": {
+   "id": "d2ebe2c8dcfc35c00af29c63a5594590",
+   "company": "Marvell Technology",
+   "role": "Business Planning System Analyst Intern - Bachelor's Degree Summer 2027",
+   "location": "Singapore"
+  },
+  "c08b92d9203383de77581e8b5996b05e": {
+   "id": "c08b92d9203383de77581e8b5996b05e",
+   "company": "Micron Technology",
+   "role": "Intern - Mfg Photo Equipment",
+   "location": "Singapore"
+  },
+  "ce3a4986033de9607f0a78a5515ed268": {
+   "id": "ce3a4986033de9607f0a78a5515ed268",
+   "company": "Siemens Mobility",
+   "role": "Project Management Office (pmo) Intern - Bim",
+   "location": "Singapore - Central +1"
+  },
+  "c7377d610c4c351df3598c2bee503799": {
+   "id": "c7377d610c4c351df3598c2bee503799",
+   "company": "Infineon",
+   "role": "Internship - Ai Agent Development & Logistics Digitalization",
+   "location": "Singapore"
+  },
+  "533b3ba51800d716e7d7405dadabb4bc": {
+   "id": "533b3ba51800d716e7d7405dadabb4bc",
+   "company": "Infineon",
+   "role": "Internship - Hr Talent Acquisition, Emerging Talent",
+   "location": "Singapore"
+  },
+  "a257eb92dbfaa42c3e9ca4e384ed9654": {
+   "id": "a257eb92dbfaa42c3e9ca4e384ed9654",
+   "company": "Amperesand",
+   "role": "Firmware Intern",
+   "location": "Singapore"
+  },
   "b1ecafcc62af2ccd6b0d00693d87911a": {
    "id": "b1ecafcc62af2ccd6b0d00693d87911a",
    "company": "Micron",
@@ -422,66 +482,6 @@
    "role": "Operations Intern",
    "location": "Singapore"
   },
-  "f79cb1af7b1a35c4": {
-   "id": "f79cb1af7b1a35c4",
-   "company": "ACADEMY VIDEO PRODUCTIONS PTE LTD",
-   "role": "Content Creator Intern",
-   "location": "D09 Cairnhill"
-  },
-  "60c9d9c0ef887892": {
-   "id": "60c9d9c0ef887892",
-   "company": "BANK OF CHINA LIMITED",
-   "role": "Intern - Credit Analyst Risk Management Department",
-   "location": "Marina"
-  },
-  "e343d6cea5b503c0": {
-   "id": "e343d6cea5b503c0",
-   "company": "LAM SENG HANG COMPANY PRIVATE LIMITED",
-   "role": "Supply Chain Intern",
-   "location": "Singapore"
-  },
-  "a9e859c7fbd0e74c": {
-   "id": "a9e859c7fbd0e74c",
-   "company": "TFW MANAGEMENT SERVICES PTE LTD",
-   "role": "Marketing Communications Intern",
-   "location": "D07 Middle Road"
-  },
-  "17b15278724d1d4e24a4b0df19a51651": {
-   "id": "17b15278724d1d4e24a4b0df19a51651",
-   "company": "TE Connectivity",
-   "role": "R&d Intern",
-   "location": "Singapore"
-  },
-  "7a553bc9e93c8367": {
-   "id": "7a553bc9e93c8367",
-   "company": "HRNET TECHNOLOGIES PTE. LTD.",
-   "role": "DaysProduct Management Intern",
-   "location": "D09 Cairnhill"
-  },
-  "87d672c5de416b0b": {
-   "id": "87d672c5de416b0b",
-   "company": "HRNET TECHNOLOGIES PTE. LTD.",
-   "role": "Product Management Intern",
-   "location": "D09 Cairnhill"
-  },
-  "e14afe6d3e9189cee1287f15a6127218": {
-   "id": "e14afe6d3e9189cee1287f15a6127218",
-   "company": "Firmenich",
-   "role": "Hnc Taste Internship",
-   "location": "Singapore"
-  },
-  "960fedb5aee9555d": {
-   "id": "960fedb5aee9555d",
-   "company": "ONE UNITED ASIA CAPITAL PTE. LTD.",
-   "role": "Administrative Intern",
-   "location": "Singapore"
-  },
-  "9bddbb4ef64fb343": {
-   "id": "9bddbb4ef64fb343",
-   "company": "ONE UNITED ASIA CAPITAL PTE. LTD.",
-   "role": "Marketing Intern",
-   "location": "Singapore"
-  },
   "19d4517743ba1476778f0cbfb8960a72": {
    "id": "19d4517743ba1476778f0cbfb8960a72",
    "company": "Seatrium",
@@ -540,6 +540,12 @@
    "id": "8bc40e17df794234",
    "company": "SEATRIUM (SG) PTE. LTD.",
    "role": "Mechanical Engineer (Management Trainee)",
+   "location": "Singapore"
+  },
+  "6b08e987b54f7b0e": {
+   "id": "6b08e987b54f7b0e",
+   "company": "POND TREASURE3 PTE. LTD.",
+   "role": "MANAGEMENT TRAINNEE",
    "location": "Singapore"
   },
   "37bb7c653db0ef7f": {
@@ -955,12 +961,6 @@
    "company": "PACIFIC INTERNATIONAL LINES (PRIVATE) LIMITED",
    "role": "Management Associate – Business Process Excellence (BPE)",
    "location": "Golden Mile"
-  },
-  "5195eb17ce520065": {
-   "id": "5195eb17ce520065",
-   "company": "STRIVE MARKETING GROUP",
-   "role": "ADVERTISING REPRESENTATIVE Trainee / High Commission / Training Provided",
-   "location": "Singapore"
   },
   "4191b923f3a3c4c51e808901c263c356": {
    "id": "4191b923f3a3c4c51e808901c263c356",
@@ -1676,6 +1676,12 @@
    "role": "Software Engineer (PC-based) / Up till $5,000",
    "location": "D22 Jurong +2"
   },
+  "be55424295b6ad6d564a220b48167a95": {
+   "id": "be55424295b6ad6d564a220b48167a95",
+   "company": "Ensign InfoSecurity",
+   "role": "Intern, Ai Engineer",
+   "location": "Singapore"
+  },
   "31a9fca8135ce4e29438e7355ca73717": {
    "id": "31a9fca8135ce4e29438e7355ca73717",
    "company": "KPMG Services Pte Ltd",
@@ -1940,18 +1946,6 @@
    "role": "Data Infrastructure & Analysis Project Intern (evaluation And Investigation) - 2027 Start",
    "location": "Singapore"
   },
-  "267daa580c28335b83d2fd0f1d35e9ea": {
-   "id": "267daa580c28335b83d2fd0f1d35e9ea",
-   "company": "Synapxe Pte Ltd",
-   "role": "Uni Internship Jan To July 2027 - Data Analyst, Datalake Projects On Healix",
-   "location": "Singapore"
-  },
-  "0374f495aa3b15cf04d18147adcc27d7": {
-   "id": "0374f495aa3b15cf04d18147adcc27d7",
-   "company": "STMicroelectronics",
-   "role": "Intern, Material Planner & Data Analyst",
-   "location": "Singapore"
-  },
   "2d9d289a6c604eae2a120a102803b238": {
    "id": "2d9d289a6c604eae2a120a102803b238",
    "company": "SEA",
@@ -2150,23 +2144,11 @@
    "role": "Algorithm Engineer Graduate (global Live - Strategy) - 2026 Start (phd)",
    "location": "Singapore"
   },
-  "1e11205294034408": {
-   "id": "1e11205294034408",
-   "company": "TIKTOK PTE. LTD.",
-   "role": "Data Scientist Graduate (User Growth) - 2027 Start",
-   "location": "Singapore"
-  },
-  "8d461a5813c42c6792142471dd98fcb2": {
-   "id": "8d461a5813c42c6792142471dd98fcb2",
-   "company": "TikTok Shop",
-   "role": "LLM & Agent Algorithm Graduate (Search)",
-   "location": "Singapore"
-  },
-  "4c6507da25cfbe2c070f8118c56fa3ba": {
-   "id": "4c6507da25cfbe2c070f8118c56fa3ba",
-   "company": "TikTok Shop",
-   "role": "LLM & Agent Algorithm Graduate (Search) - 2027 Start (PhD)",
-   "location": "Singapore"
+  "e9729185260402462d032bd80fb24901": {
+   "id": "e9729185260402462d032bd80fb24901",
+   "company": "GovTech Singapore",
+   "role": "Data Scientist (rad)",
+   "location": "Paya Lebar Quarter"
   },
   "a5d006f64bc7ecd59d5414279dd5e7c9": {
    "id": "a5d006f64bc7ecd59d5414279dd5e7c9",
@@ -2642,12 +2624,6 @@
    "role": "Localization AI Innovation Specialist, Data Center Learning Localization",
    "location": "Singapore"
   },
-  "cf027dc0b3ce66f8bffbd5f2caffa1f7": {
-   "id": "cf027dc0b3ce66f8bffbd5f2caffa1f7",
-   "company": "Standard Chartered Bank",
-   "role": "Applied Ai Analyst, Cib Ai Coe (singapore, China)",
-   "location": "Singapore"
-  },
   "f58846b9b03a306a11ef33e082b6f50e": {
    "id": "f58846b9b03a306a11ef33e082b6f50e",
    "company": "KPMG Services Pte Ltd",
@@ -3056,18 +3032,6 @@
    "role": "Data Operations - Ai Data Operations Project Intern (pgc & Emerging Products) - 2026 Start (bs/ms）",
    "location": "Singapore"
   },
-  "8952f3b29a32b5ad": {
-   "id": "8952f3b29a32b5ad",
-   "company": "FOMO PAY PTE. LTD.",
-   "role": "Accounting Intern",
-   "location": "Singapore"
-  },
-  "c5a569a3ae6c7dfc104a41609c649051": {
-   "id": "c5a569a3ae6c7dfc104a41609c649051",
-   "company": "JCI",
-   "role": "Intern, Business Analyst",
-   "location": "Singapore"
-  },
   "574713fecde32b7ab6a8901722a4f321": {
    "id": "574713fecde32b7ab6a8901722a4f321",
    "company": "SEA",
@@ -3134,16 +3098,16 @@
    "role": "Business Analyst Graduate (gbs) - 2027 Start",
    "location": "Singapore"
   },
-  "661fdd628f20b5ef": {
-   "id": "661fdd628f20b5ef",
-   "company": "PERSONNEL LINK JOBHUB PTE. LTD.",
-   "role": "Fresh graduate - Regional Business Consultant/Engineer - Up to $4250",
-   "location": "Islandwide"
+  "bbb49158f8782081aa4d3cedb8ee568e": {
+   "id": "bbb49158f8782081aa4d3cedb8ee568e",
+   "company": "Michael Page Singapore",
+   "role": "Investment Analyst",
+   "location": "Singapore"
   },
-  "d792feabf83daf1b265bb1540102d996": {
-   "id": "d792feabf83daf1b265bb1540102d996",
-   "company": "Deloitte",
-   "role": "T&l: Associate - Merger And Acquisition Tax (2026 Graduate)",
+  "5506c4b5ef872fdce9b5b64c30248be7": {
+   "id": "5506c4b5ef872fdce9b5b64c30248be7",
+   "company": "Schaeffler",
+   "role": "Internal Auditor Asia Pacific",
    "location": "Singapore"
   },
   "9785f24346723bbff978159c77542a20": {
@@ -3199,12 +3163,6 @@
    "company": "GREENMED PTE. LTD.",
    "role": "Accounts & Inventory Assistant",
    "location": "Pasir Panjang"
-  },
-  "38c3d3138ae46c40403bd0bfea74aaa7": {
-   "id": "38c3d3138ae46c40403bd0bfea74aaa7",
-   "company": "Schaeffler",
-   "role": "Internal Auditor Asia Pacific",
-   "location": "Singapore"
   },
   "f10710422b209174d72836081eb21a1d": {
    "id": "f10710422b209174d72836081eb21a1d",
@@ -3619,12 +3577,6 @@
    "company": "NSG SPACE PRIVATE LIMITED",
    "role": "Accountant",
    "location": "D05 Pasir Panjang"
-  },
-  "ef94856143618bf4": {
-   "id": "ef94856143618bf4",
-   "company": "HYUNDAI CORPORATION SINGAPORE PTE. LTD.",
-   "role": "Accountant",
-   "location": "Marina"
   },
   "6abc61610568b0590942c5dd542a062f": {
    "id": "6abc61610568b0590942c5dd542a062f",
@@ -4076,6 +4028,12 @@
    "role": "Dental Assistant",
    "location": "Beach Road"
   },
+  "e5b23d38b66f1227": {
+   "id": "e5b23d38b66f1227",
+   "company": "MY FIRST DENTIST PTE. LTD.",
+   "role": "Dental Assistant",
+   "location": "Singapore"
+  },
   "a8bc10413e1a1d67": {
    "id": "a8bc10413e1a1d67",
    "company": "NATIONAL UNIVERSITY OF SINGAPORE",
@@ -4100,11 +4058,23 @@
    "role": "Research Assistant (Formal Methods for Safe and Secure Hardware)",
    "location": "D05 Pasir Panjang"
   },
-  "8b7d75c229f0aad9": {
-   "id": "8b7d75c229f0aad9",
-   "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-   "role": "Research Assistant (Analysis and Testing of Concurrent Go Programs)",
-   "location": "D05 Pasir Panjang"
+  "f79f0d7d8b494f8a00c9576e60e16ac4": {
+   "id": "f79f0d7d8b494f8a00c9576e60e16ac4",
+   "company": "Mulgrave",
+   "role": "Manufacturing Technician",
+   "location": "Singapore"
+  },
+  "3dbbcfc7fd155e9d874348c454330052": {
+   "id": "3dbbcfc7fd155e9d874348c454330052",
+   "company": "Lam Research",
+   "role": "Field Service Engineer 1",
+   "location": "Singapore"
+  },
+  "0b30d3e92d989a5dcf087f192cf1b07b": {
+   "id": "0b30d3e92d989a5dcf087f192cf1b07b",
+   "company": "Stefanini",
+   "role": "Field Services",
+   "location": "Singapore"
   },
   "e4f5f82cc9fbfb6186dd47d5bb470cda": {
    "id": "e4f5f82cc9fbfb6186dd47d5bb470cda",
@@ -4250,12 +4220,6 @@
    "role": "Technician",
    "location": "Singapore"
   },
-  "7f132c99373f50307e9cfcf9928c62d8": {
-   "id": "7f132c99373f50307e9cfcf9928c62d8",
-   "company": "Lam Research",
-   "role": "Field Service Engineer 1",
-   "location": "Singapore"
-  },
   "a422dd7d82949190b75a57df67015721": {
    "id": "a422dd7d82949190b75a57df67015721",
    "company": "Randstad Singapore",
@@ -4315,6 +4279,12 @@
    "company": "ONE CONSULTING (GLOBAL) PTE. LTD.",
    "role": "Technician",
    "location": "Islandwide"
+  },
+  "d0919a21d2c6985e": {
+   "id": "d0919a21d2c6985e",
+   "company": "TRANE DISTRIBUTION PTE. LTD.",
+   "role": "SERVICE TECHNICIAN/ ENGINEER",
+   "location": "Singapore"
   },
   "7d3dff6f91cefcf1": {
    "id": "7d3dff6f91cefcf1",
@@ -4446,7 +4416,7 @@
    "id": "c01dc17fcddbfed5",
    "company": "THE SUPREME HR ADVISORY PTE. LTD.",
    "role": "Electrical Technician (VEP) - LCYL",
-   "location": "Singapore"
+   "location": "D01 Marina"
   },
   "d538e7f459f8f037": {
    "id": "d538e7f459f8f037",
@@ -4568,22 +4538,16 @@
    "role": "Technician",
    "location": "Singapore"
   },
-  "00d257076e997d72": {
-   "id": "00d257076e997d72",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Technician (Joo Koon, Biopharma Industry, Cleanroom Environment, 6 Months) #HJY",
-   "location": "Joo Koon"
+  "7b6adaf3e3a8af5dd20f8033957e84ab": {
+   "id": "7b6adaf3e3a8af5dd20f8033957e84ab",
+   "company": "Certis",
+   "role": "Sales Coordinator",
+   "location": "Singapore"
   },
-  "e8c59ae5d52cd32a": {
-   "id": "e8c59ae5d52cd32a",
-   "company": "TAIYO TECHNOLOGY SINGAPORE PTE LTD",
-   "role": "Injection Mould Technician",
-   "location": "D25 Kranji"
-  },
-  "f54b16a0c27e4e66": {
-   "id": "f54b16a0c27e4e66",
-   "company": "CERTACT ENGINEERING PTE. LTD.",
-   "role": "Junior Production Engineering Technician (CAD/UG-NX)",
+  "249e5feab6cf5107240414affa9077cc": {
+   "id": "249e5feab6cf5107240414affa9077cc",
+   "company": "Crocs",
+   "role": "Store Sales Associate",
    "location": "Singapore"
   },
   "d163fb137295e007fe9a798b9486e23e": {
@@ -5054,17 +5018,11 @@
    "role": "Sales Associate",
    "location": "Singapore"
   },
-  "468a995176836718": {
-   "id": "468a995176836718",
-   "company": "NEXBRIDGE RECRUITMENT PTE. LTD.",
-   "role": "Medical Sales Associate / No Relevant Experience Needed",
-   "location": "Islandwide"
-  },
-  "fe17350a1ddfb679": {
-   "id": "fe17350a1ddfb679",
-   "company": "ZENVORA NOVA ENTERPRISE",
-   "role": "🚀 Sales & Business Growth Journey ⭐",
-   "location": "Islandwide"
+  "7b6f889540eb056ba03ae69a640d822f": {
+   "id": "7b6f889540eb056ba03ae69a640d822f",
+   "company": "CHARLES & KEITH GROUP",
+   "role": "Logistics Assistant",
+   "location": "Singapore"
   },
   "3c8d6d2a55a19ca11abb256d61ce7f8e": {
    "id": "3c8d6d2a55a19ca11abb256d61ce7f8e",
@@ -5239,6 +5197,18 @@
    "company": "Thye Hua Kwan Moral Society",
    "role": "Admin Assistant",
    "location": "Singapore"
+  },
+  "36ce1f9113d53468": {
+   "id": "36ce1f9113d53468",
+   "company": "FOOD PARADISE ENTERPRISE HOLDING PTE. LTD.",
+   "role": "Administrative Assistant （AA001)",
+   "location": "D25 Kranji"
+  },
+  "95ac273136a81dd8": {
+   "id": "95ac273136a81dd8",
+   "company": "FOOD PARADISE ENTERPRISE HOLDING PTE. LTD.",
+   "role": "Administrative Assistant",
+   "location": "D25 Kranji"
   },
   "83ead963766fcb89": {
    "id": "83ead963766fcb89",
@@ -5527,24 +5497,6 @@
    "company": "UNICOAT PTE. LTD.",
    "role": "Contracts Administrative Assistant",
    "location": "Singapore"
-  },
-  "fb95c77a65a9fe29": {
-   "id": "fb95c77a65a9fe29",
-   "company": "ES-TEAM LIGHTING PTE LTD",
-   "role": "Procurement Coordinator/Executive",
-   "location": "Singapore"
-  },
-  "11774db9f434cccd": {
-   "id": "11774db9f434cccd",
-   "company": "Thong Teck Home For Senior Citizens",
-   "role": "Case Coordinator",
-   "location": "Singapore"
-  },
-  "7521485057bd2f51": {
-   "id": "7521485057bd2f51",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "3 Months Part-time Executive (Min Dip, Healthcare Sector) @West #HLV",
-   "location": "Cairnhill"
   }
  }
 }
