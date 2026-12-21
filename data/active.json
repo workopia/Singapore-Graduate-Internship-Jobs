@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-20",
- "count": 882,
+ "asOf": "2026-12-21",
+ "count": 879,
  "jobs": {
   "b673ac7e57a284554f61105e6fee1e7b": {
    "id": "b673ac7e57a284554f61105e6fee1e7b",
@@ -1136,6 +1136,12 @@
    "role": "Sg Campus Recruitment - Game Programmer",
    "location": "Singapore"
   },
+  "b741ba278e8053d5a86183fdfff1a0bd": {
+   "id": "b741ba278e8053d5a86183fdfff1a0bd",
+   "company": "Julius Baer",
+   "role": "Facilities Support Specialist",
+   "location": "Singapore"
+  },
   "3ab0cc789ab3e2b3": {
    "id": "3ab0cc789ab3e2b3",
    "company": "TRUST RECRUIT PTE. LTD.",
@@ -1610,12 +1616,6 @@
    "role": "Software Engineer – AI-Assisted Engineering & Tech Uplift",
    "location": "Singapore"
   },
-  "42d94f43ce600d18": {
-   "id": "42d94f43ce600d18",
-   "company": "WSH EXPERTS PTE. LTD.",
-   "role": "ICT Support officer(Infocomm Technology, West)",
-   "location": "Islandwide"
-  },
   "be55424295b6ad6d564a220b48167a95": {
    "id": "be55424295b6ad6d564a220b48167a95",
    "company": "Ensign InfoSecurity",
@@ -1800,24 +1800,6 @@
    "id": "ebfc1eadab569023",
    "company": "VQ PRO PTE. LTD.",
    "role": "Data Analyst Intern (3 to 6 months)",
-   "location": "Singapore"
-  },
-  "034c20cbb7294203e1e0bc0dd5a923ad": {
-   "id": "034c20cbb7294203e1e0bc0dd5a923ad",
-   "company": "Ensign Infosecurity Pte. Ltd",
-   "role": "Intern, Ai Engineer (full-stack)",
-   "location": "Singapore"
-  },
-  "5d1475b3a28ca38a37f315005539213b": {
-   "id": "5d1475b3a28ca38a37f315005539213b",
-   "company": "JCI",
-   "role": "Intern, Data Analyst",
-   "location": "Singapore"
-  },
-  "bf91d4ca348e7416bc0c8362a67c7300": {
-   "id": "bf91d4ca348e7416bc0c8362a67c7300",
-   "company": "JCI",
-   "role": "Business Intern, Business Analytics",
    "location": "Singapore"
   },
   "2d9d289a6c604eae2a120a102803b238": {
@@ -2912,6 +2894,18 @@
    "role": "Accountant Admin",
    "location": "Hillview"
   },
+  "4a6f67bfabb7c213": {
+   "id": "4a6f67bfabb7c213",
+   "company": "BDO LLP",
+   "role": "Audit Associate",
+   "location": "D07 Middle Road"
+  },
+  "4565514d9f40be29": {
+   "id": "4565514d9f40be29",
+   "company": "BDO LLP",
+   "role": "IT Audit Associate",
+   "location": "D07 Middle Road"
+  },
   "b69a31a31181f214": {
    "id": "b69a31a31181f214",
    "company": "ACUMEN ADVISORY PTE. LTD.",
@@ -3072,7 +3066,7 @@
    "id": "4499d2d614dcb8c0",
    "company": "THE SUPREME HR ADVISORY PTE. LTD.",
    "role": "Accountant (Full set) - LCYL",
-   "location": "Singapore"
+   "location": "D01 Marina"
   },
   "e5657e41ac4e0dfd": {
    "id": "e5657e41ac4e0dfd",
@@ -3362,18 +3356,6 @@
    "role": "Junior Business Analyst (Government Sector)",
    "location": "Islandwide"
   },
-  "6594fb9599898a48": {
-   "id": "6594fb9599898a48",
-   "company": "DUOWOODS CAPITAL MANAGEMENT PTE. LTD.",
-   "role": "Business Analyst",
-   "location": "Marina"
-  },
-  "b8ab9e0c0b108a69": {
-   "id": "b8ab9e0c0b108a69",
-   "company": "TECH AALTO PTE. LTD.",
-   "role": "Business Analyst (SharePoint)",
-   "location": "Islandwide"
-  },
   "6e77f465802feb4b": {
    "id": "6e77f465802feb4b",
    "company": "HRNET VENTURES PTE. LTD.",
@@ -3547,6 +3529,12 @@
    "company": "NATIONAL UNIVERSITY OF SINGAPORE",
    "role": "Research Assistant (AI for Computational Electrocatalysis)",
    "location": "Pasir Panjang"
+  },
+  "2d73fda3a715351a": {
+   "id": "2d73fda3a715351a",
+   "company": "PERSOL SINGAPORE PTE. LTD.",
+   "role": "Process Technician (Semicon, Kent Ridge)",
+   "location": "Islandwide"
   },
   "68400bf10ab46775": {
    "id": "68400bf10ab46775",
@@ -3848,10 +3836,10 @@
    "role": "Research Assistant (experimental Euv Nanophotonics)",
    "location": "NTU Main Campus"
   },
-  "4e81e717ba56c0f4cddc12bf3b9e822b": {
-   "id": "4e81e717ba56c0f4cddc12bf3b9e822b",
-   "company": "S. Rajaratnam School of International Studies (RSIS)",
-   "role": "Research Assistant (environmental Engineering/ Civil Engineering/ Chemical Engineering)",
+  "f82c8182d4183a9f820b56436a75f88a": {
+   "id": "f82c8182d4183a9f820b56436a75f88a",
+   "company": "Broadcom",
+   "role": "Process Technician",
    "location": "Singapore"
   },
   "28c55fc985d6c059bcba079d1d3d939c": {
@@ -4045,6 +4033,12 @@
    "company": "AVIATION LABOUR GROUP PTE. LTD.",
    "role": "Aerospace Electroplating Technician",
    "location": "Islandwide"
+  },
+  "01ad0f4b78d74e15": {
+   "id": "01ad0f4b78d74e15",
+   "company": "CROWNE PLAZA CHANGI AIRPORT",
+   "role": "Technician",
+   "location": "D17 Changi"
   },
   "1aa9ae0f54a14db4f2fab156adaf8bf9": {
    "id": "1aa9ae0f54a14db4f2fab156adaf8bf9",
@@ -4321,18 +4315,6 @@
    "company": "PSK ASIA INC.",
    "role": "Service Engineer (Semiconductor)",
    "location": "Islandwide"
-  },
-  "ebb8ac541631fcfa": {
-   "id": "ebb8ac541631fcfa",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Production Technician x Many @Changi/West (MNC) #HLV",
-   "location": "Changi"
-  },
-  "f92196f58326875d": {
-   "id": "f92196f58326875d",
-   "company": "GLOBAL HYDRAULICS PTE. LTD.",
-   "role": "Technician (Welding & Fabrication)",
-   "location": "Singapore"
   },
   "aa9cbe1edfb68ab6": {
    "id": "aa9cbe1edfb68ab6",

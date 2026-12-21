@@ -31016,4 +31016,13 @@
 <tr><td>Doodle Labs</td><td>Part-Time Administrative Assistant (2-3 days a week)</td><td>Singapore</td><td>2026-12-20</td></tr>
 <tr><td>FIEMA INTERNATIONAL PTE. LTD.</td><td>Account & Admin Assistant (Part Time)</td><td>Singapore</td><td>2026-12-20</td></tr>
 <tr><td>UNICOAT PTE. LTD.</td><td>Contracts Administrative Assistant</td><td>Singapore</td><td>2026-12-20</td></tr>
+<tr><td>WSH EXPERTS PTE. LTD.</td><td>ICT Support officer(Infocomm Technology, West)</td><td>Islandwide</td><td>2026-12-21</td></tr>
+<tr><td>Ensign Infosecurity Pte. Ltd</td><td>Intern, Ai Engineer (full-stack)</td><td>Singapore</td><td>2026-12-21</td></tr>
+<tr><td>JCI</td><td>Intern, Data Analyst</td><td>Singapore</td><td>2026-12-21</td></tr>
+<tr><td>JCI</td><td>Business Intern, Business Analytics</td><td>Singapore</td><td>2026-12-21</td></tr>
+<tr><td>DUOWOODS CAPITAL MANAGEMENT PTE. LTD.</td><td>Business Analyst</td><td>Marina</td><td>2026-12-21</td></tr>
+<tr><td>TECH AALTO PTE. LTD.</td><td>Business Analyst (SharePoint)</td><td>Islandwide</td><td>2026-12-21</td></tr>
+<tr><td>S. Rajaratnam School of International Studies (RSIS)</td><td>Research Assistant (environmental Engineering/ Civil Engineering/ Chemical Engineering)</td><td>Singapore</td><td>2026-12-21</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Production Technician x Many @Changi/West (MNC) #HLV</td><td>Changi</td><td>2026-12-21</td></tr>
+<tr><td>GLOBAL HYDRAULICS PTE. LTD.</td><td>Technician (Welding & Fabrication)</td><td>Singapore</td><td>2026-12-21</td></tr>
 </table>
