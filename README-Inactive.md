@@ -31300,4 +31300,50 @@
 <tr><td>SILVER EAGLE INDUSTRIES PTE. LTD.</td><td>ADMINISTRATIVE ASSISTANT</td><td>Singapore</td><td>2026-12-23</td></tr>
 <tr><td>THE SUPREME HR ADVISORY PTE. LTD.</td><td>[0580] Admin Coordinator (Domestic Helper Agency) / Holland Village / $3k</td><td>Singapore</td><td>2026-12-23</td></tr>
 <tr><td>HL INTERIORS BUILDERS PTE. LTD.</td><td>Administrative Assistant (5-Day Week / Mon–Fri )</td><td>Singapore</td><td>2026-12-23</td></tr>
+<tr><td>sea</td><td>A&a - Amplify Program Audit & Assurance - Singapore</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Givaudan</td><td>Intern</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>GlaxoSmithKline</td><td>Internship - Manufacturing Operations, Singapore (july To December 2027)</td><td>Tuas</td><td>2026-12-24</td></tr>
+<tr><td>Delivery Hero (foodpanda)</td><td>Intern, Paid Social & Paid Search</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Sartorius</td><td>Marketing Specialist (intern)</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Allianz Technology SE</td><td>Intern, Strategy</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>THE FOREIGN PROJECT PTE. LTD.</td><td>Marketing Intern (February 8 Commencement) University / Tertiary Students welcomed</td><td>Marina</td><td>2026-12-24</td></tr>
+<tr><td>ONE NORTH MARKETING</td><td>Sales and promoter Internship</td><td>Marina</td><td>2026-12-24</td></tr>
+<tr><td>ALCOTECH PTE. LTD.</td><td>Marketing and Business Operations Intern (May / Aug 2027)</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>ALCOTECH PTE. LTD.</td><td>Marketing and Business Operations Intern (6 months, May or Aug 2027 start)</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Nestle SA</td><td>Intern</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>lactalisexperience</td><td>Regional Marketing & Events Intern Foodservice (h/f) - Singapour</td><td>Singapour</td><td>2026-12-24</td></tr>
+<tr><td>Lactalis Group</td><td>Regional Marketing &amp; Events Intern Foodservice (h/f) - Singapour</td><td>Singapour</td><td>2026-12-24</td></tr>
+<tr><td>SunLife</td><td>Marketing Intern</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Rolls-Royce</td><td>Fan Blade Singapore Operations Intern</td><td>Seletar +1</td><td>2026-12-24</td></tr>
+<tr><td>Rolls-Royce</td><td>Business, Enterprise &amp; Corporate Functions Intern</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Rolls-Royce</td><td>Engineering, Technology &amp; Safety Intern</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>HORT THERAPEUTICS PTE. LTD.</td><td>Programme Management Intern</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Edwards Lifesciences</td><td>Intern, Sterilization & Packaging</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Edwards Lifesciences</td><td>Intern, Production</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Edwards Lifesciences</td><td>Intern, Process Technology</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Thales Group</td><td>Hardware Intern</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Marvell Technology</td><td>Business Planning System Analyst Intern - Bachelor's Degree Summer 2027</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Micron Technology</td><td>Intern - Mfg Photo Equipment</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>GSK</td><td>Environment Health & Safety (ehs) Advisor Trainee (attach And Train Programme)</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>SEARCHASIA CONSULTING PTE. LTD.</td><td>Software Engineer (Semiconductor R&D)</td><td>Islandwide</td><td>2026-12-24</td></tr>
+<tr><td>StaffKing Pte Ltd</td><td>Software Engineer C / C++ (Semiconductor & AI/ML) - Yishun</td><td>Islandwide</td><td>2026-12-24</td></tr>
+<tr><td>FA SYSTEMS AUTOMATION (S) PTE LTD</td><td>Software Engineer (Machine Automation)</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>UNITED MICROELECTRONICS CORPORATION (SINGAPORE BRANCH)</td><td>Software Engineer (IT CIM)</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>Avanade</td><td>Digital Business Analyst Intern</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>BLUESKYE SHIPPING (S) PTE. LTD.</td><td>ACCOUNTS ASSISTANT (FREIGHT FORWARDER / LOGISTICS)</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>RWS MULTI-LINGUAL SOLUTIONS SINGAPORE PTE. LTD.</td><td>Linguistic AI Auditor - Tamil</td><td>Golden Mile</td><td>2026-12-24</td></tr>
+<tr><td>SG REHAB PTE. LTD.</td><td>Urgent Locum Physiotherapist (South) - Singaporean/PR only - Ad Hoc - Jan 2027</td><td>Islandwide</td><td>2026-12-24</td></tr>
+<tr><td>MCI Consulting Pte Ltd</td><td>Locum Physiotherapist / Central / Up to $10K - JH</td><td>Islandwide</td><td>2026-12-24</td></tr>
+<tr><td>ASHFORD MEDICAL CENTRE PTE. LTD.</td><td>Physiotherapist</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>MIN A LEVEL / DIPLOMA / ADMIN/CLINIC / DENTAL ASSISTANT / TRAINING PROVIDED #HTJ</td><td>Cairnhill</td><td>2026-12-24</td></tr>
+<tr><td>THE SUPREME HR ADVISORY PTE. LTD.</td><td>[0580] Electronic Equipment Technician (VEP Systems) / 4 days week / Shift work</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>TEMP-TEAM PTE LTD</td><td>Soldering Technician (3-Month Temp / $15–$18 per hour)</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>WIRA SERVICES CONTRACTOR</td><td>ELECTRICAL TECHNICIAN</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>ADAPT GLOBAL SERVICES PTE. LTD.</td><td>Building Technician</td><td>Islandwide</td><td>2026-12-24</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Hvac Technician</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>944game Inc</td><td>Manufacturing Technician I</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>PPD (Thermo Fisher) UK</td><td>Engineer, Field Service</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>THE SUPREME HR ADVISORY PTE. LTD.</td><td>6723 - Retail Sales Associate [Rotate Shift / up to $2400 + Allowance + Comm]</td><td>Marina Bay Sands</td><td>2026-12-24</td></tr>
+<tr><td>BUSINESS EDGE PERSONNEL SERVICES PTE LTD</td><td>Part-time School Operations Support / Toa Payoh</td><td>Singapore</td><td>2026-12-24</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Temp Operations Associate (6-Month Contract) / Chemical MNC / north</td><td>Singapore</td><td>2026-12-24</td></tr>
 </table>
