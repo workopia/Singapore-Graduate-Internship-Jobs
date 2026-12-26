@@ -1,11 +1,17 @@
 {
- "asOf": "2026-12-25",
- "count": 872,
+ "asOf": "2026-12-26",
+ "count": 868,
  "jobs": {
   "4b6c188cd71980b2ccc8a49522fe4db1": {
    "id": "4b6c188cd71980b2ccc8a49522fe4db1",
    "company": "Micron Technology",
    "role": "Intern - Manufacturing Pvd",
+   "location": "Singapore"
+  },
+  "3d36eb3e5f3a48b3d69f0c4d8856dbad": {
+   "id": "3d36eb3e5f3a48b3d69f0c4d8856dbad",
+   "company": "Point72 Asset Management LP",
+   "role": "Quantitative Researcher Intern",
    "location": "Singapore"
   },
   "a0ea2eb9275258c54228e4ce33ee87f0": {
@@ -476,12 +482,6 @@
    "role": "Intern - Test Equipment Engineering (burn-in Systems)",
    "location": "Msb"
   },
-  "6010ba53a7ae6bd5f5d66afaa385d041": {
-   "id": "6010ba53a7ae6bd5f5d66afaa385d041",
-   "company": "Micron",
-   "role": "Intern - Manufacturing Cvd Technician",
-   "location": "Singapore"
-  },
   "5d6ecfab28dfed40f441255720d4ad16": {
    "id": "5d6ecfab28dfed40f441255720d4ad16",
    "company": "TP ICAP",
@@ -553,6 +553,12 @@
    "company": "INNOVATION ORGANIZATION PTE. LTD.",
    "role": "Sales Trainee (Advancement & Travel Opportunities)",
    "location": "Islandwide"
+  },
+  "d6e7536ab69b8276": {
+   "id": "d6e7536ab69b8276",
+   "company": "ELEVATEH ORG",
+   "role": "Event Marketing Trainee (Entry-level, Chance to Travel!!)",
+   "location": "D01 Marina"
   },
   "60cd6fcf273257b4": {
    "id": "60cd6fcf273257b4",
@@ -956,12 +962,6 @@
    "role": "Management Trainee (Operations)",
    "location": "Islandwide"
   },
-  "5a0b6978bb0ea798": {
-   "id": "5a0b6978bb0ea798",
-   "company": "SUMMIT POWER INTERNATIONAL LIMITED",
-   "role": "Management Associate",
-   "location": "D01 Marina"
-  },
   "3caaca2792af7e6a6c0344f4229fcfb3": {
    "id": "3caaca2792af7e6a6c0344f4229fcfb3",
    "company": "TikTok",
@@ -1026,18 +1026,6 @@
    "id": "136762b82623d5a95167c43002f849e1",
    "company": "TikTok",
    "role": "Backend Software Engineer - Intern (global E-commerce) - 2027 Start",
-   "location": "Singapore"
-  },
-  "fed530a23a1d201400f3d441132d3160": {
-   "id": "fed530a23a1d201400f3d441132d3160",
-   "company": "Synapxe Pte Ltd",
-   "role": "Poly Internship Mar 2027 To Feb 2028 - Healthcare Systems Business Analyst",
-   "location": "Singapore"
-  },
-  "cacff1a83eb715c7a7b97784bea9fc8f": {
-   "id": "cacff1a83eb715c7a7b97784bea9fc8f",
-   "company": "Ensign Infosecurity Pte. Ltd",
-   "role": "Intern, Software Engineer",
    "location": "Singapore"
   },
   "aaff0007d3fee0b0": {
@@ -1128,6 +1116,12 @@
    "id": "6003f88cc825dd9f",
    "company": "COMBUILDER PTE LTD",
    "role": "IT Application Support Analyst (Rotational 8 hours shift)",
+   "location": "Singapore"
+  },
+  "f712c86c7978c6f12d950070e559da5a": {
+   "id": "f712c86c7978c6f12d950070e559da5a",
+   "company": "Tencent",
+   "role": "Software Engineer Ii 108559",
    "location": "Singapore"
   },
   "98b73ff70664c626a732e8128310df5b": {
@@ -1603,12 +1597,6 @@
    "company": "ES-TEAM LIGHTING PTE LTD",
    "role": "Technical Support Officer/Executive",
    "location": "Singapore"
-  },
-  "1715344e22a9397927b79eb0f717f7ff": {
-   "id": "1715344e22a9397927b79eb0f717f7ff",
-   "company": "National Institute of Education",
-   "role": "Research Engineer I (ground Mission Software)",
-   "location": "Ntu Main Campus"
   },
   "d18f2c7cc26d5945a18806dc661e50d8": {
    "id": "d18f2c7cc26d5945a18806dc661e50d8",
@@ -2780,12 +2768,6 @@
    "role": "Intern, Audit (data Analytics) (jan 27 - Jun 27)",
    "location": "Central Singapore"
   },
-  "b5d8ec355f6f4bc8ae687c9df65ed804": {
-   "id": "b5d8ec355f6f4bc8ae687c9df65ed804",
-   "company": "Synapxe Pte Ltd",
-   "role": "Poly Internship Mar 2027 To Feb 2028 - National Billing System Implementation &amp; Business Analyst",
-   "location": "Singapore"
-  },
   "574713fecde32b7ab6a8901722a4f321": {
    "id": "574713fecde32b7ab6a8901722a4f321",
    "company": "SEA",
@@ -2826,12 +2808,6 @@
    "id": "412d7c25a62b956f",
    "company": "IET PTE. LTD.",
    "role": "Campus Accounts Admin Assistant #School #Novena",
-   "location": "Singapore"
-  },
-  "5ab08e801443c7dd": {
-   "id": "5ab08e801443c7dd",
-   "company": "INTERTEK TESTING SERVICES (SINGAPORE) PTE LTD",
-   "role": "Trainee Social Compliance Auditor",
    "location": "Singapore"
   },
   "af762fc9a3d69c27b203e9210cc01ab7": {
@@ -4274,6 +4250,12 @@
    "role": "Service Engineer",
    "location": "Singapore"
   },
+  "1b97b603836f1cde3fdece72415e4a76": {
+   "id": "1b97b603836f1cde3fdece72415e4a76",
+   "company": "H&M",
+   "role": "Full Time Sales Advisor (orchard Building)",
+   "location": "Singapore"
+  },
   "0461fc8b0e35b50a20ba3987a1f11d40": {
    "id": "0461fc8b0e35b50a20ba3987a1f11d40",
    "company": "NETS",
@@ -4406,6 +4388,12 @@
    "role": "✨ Customer Relationship Associate / Executive (Airport Retail)",
    "location": "Singapore"
   },
+  "a913cc1f530aa255": {
+   "id": "a913cc1f530aa255",
+   "company": "MAXHUNT RESOURCE PTE. LTD.",
+   "role": "Retail Assistant",
+   "location": "Singapore"
+  },
   "5444402380444ea6": {
    "id": "5444402380444ea6",
    "company": "Turtle Wisma Pte. Ltd.",
@@ -4428,6 +4416,12 @@
    "id": "bdc109bd97564e80",
    "company": "HRNET VENTURES PTE. LTD.",
    "role": "📚 Retail Sales Assistant / Up to $2,400 / 5-Day Work Week",
+   "location": "Islandwide"
+  },
+  "6ac7a1594a7ca6f0": {
+   "id": "6ac7a1594a7ca6f0",
+   "company": "ACTIVE MANPOWER RESOURCES PTE. LTD.",
+   "role": "SHOP SALES ASSISTANT",
    "location": "Islandwide"
   },
   "1040450c1d0ccbbc": {
@@ -4736,24 +4730,6 @@
    "role": "Luxury Retail Sales Associate",
    "location": "Middle Road"
   },
-  "56f87153acbe30c5": {
-   "id": "56f87153acbe30c5",
-   "company": "RECRUIT NOW SINGAPORE PTE. LTD.",
-   "role": "Sales Associate (Bedding) / Up till $2,200 basic + mth comm",
-   "location": "Singapore"
-  },
-  "e315871f551e8cc9": {
-   "id": "e315871f551e8cc9",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "3 Months Temp Retail Assistant #ESS",
-   "location": "Cairnhill"
-  },
-  "ec535947a46c5106": {
-   "id": "ec535947a46c5106",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "Fashion Retail Assistant (Maternity Cover) / $2,500 + Incentives / Orchard",
-   "location": "Orchard"
-  },
   "44957aafeb43825a682cf94b6d1321a3": {
    "id": "44957aafeb43825a682cf94b6d1321a3",
    "company": "TikTok",
@@ -4939,6 +4915,12 @@
    "company": "BUSINESS EDGE PERSONNEL SERVICES PTE LTD",
    "role": "Clinic Assistant: Operations @ Orchard",
    "location": "Singapore"
+  },
+  "b3150a9dcac616ce": {
+   "id": "b3150a9dcac616ce",
+   "company": "SKILLMATCH RECRUITMENT",
+   "role": "Events Crew / Events Coordinator",
+   "location": "Islandwide"
   },
   "57d82b6368283f48": {
    "id": "57d82b6368283f48",
@@ -5226,12 +5208,6 @@
    "id": "09040f5a14b28ecd",
    "company": "RECRUIT EXPRESS PTE LTD",
    "role": "Part-Time Administrative Assistant, Nursing Education (Central/ $12/hr/ 3-Month Renewable) #HGNT",
-   "location": "Islandwide"
-  },
-  "c7c4cf0d1c9a66ee": {
-   "id": "c7c4cf0d1c9a66ee",
-   "company": "WECRUIT PTE. LTD.",
-   "role": "Admin Assistant (West / 5 days / 14/H / 3 months contract) [EL]",
    "location": "Islandwide"
   }
  }

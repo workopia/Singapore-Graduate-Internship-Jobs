@@ -31612,4 +31612,15 @@
 <tr><td>PEOPLEFIRST HR CONSULTANCY PTE. LTD.</td><td>🔥 URGENT HIRING / TEMP LOGISTIC ADMIN ASSISTANT 🔥 5-6 Mths / $12 per hr / AMK</td><td>Singapore</td><td>2026-12-25</td></tr>
 <tr><td>SHR GLOBAL TALENT</td><td>Warehouse Operation Coordinator</td><td>Singapore</td><td>2026-12-25</td></tr>
 <tr><td>SYSPRO LABS PRIVATE LIMITED</td><td>Admin & Operations Coordinator</td><td>Singapore</td><td>2026-12-25</td></tr>
+<tr><td>Micron</td><td>Intern - Manufacturing Cvd Technician</td><td>Singapore</td><td>2026-12-26</td></tr>
+<tr><td>SUMMIT POWER INTERNATIONAL LIMITED</td><td>Management Associate</td><td>D01 Marina</td><td>2026-12-26</td></tr>
+<tr><td>Synapxe Pte Ltd</td><td>Poly Internship Mar 2027 To Feb 2028 - Healthcare Systems Business Analyst</td><td>Singapore</td><td>2026-12-26</td></tr>
+<tr><td>Ensign Infosecurity Pte. Ltd</td><td>Intern, Software Engineer</td><td>Singapore</td><td>2026-12-26</td></tr>
+<tr><td>National Institute of Education</td><td>Research Engineer I (ground Mission Software)</td><td>Ntu Main Campus</td><td>2026-12-26</td></tr>
+<tr><td>Synapxe Pte Ltd</td><td>Poly Internship Mar 2027 To Feb 2028 - National Billing System Implementation &amp; Business Analyst</td><td>Singapore</td><td>2026-12-26</td></tr>
+<tr><td>INTERTEK TESTING SERVICES (SINGAPORE) PTE LTD</td><td>Trainee Social Compliance Auditor</td><td>Singapore</td><td>2026-12-26</td></tr>
+<tr><td>RECRUIT NOW SINGAPORE PTE. LTD.</td><td>Sales Associate (Bedding) / Up till $2,200 basic + mth comm</td><td>Singapore</td><td>2026-12-26</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>3 Months Temp Retail Assistant #ESS</td><td>Cairnhill</td><td>2026-12-26</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Fashion Retail Assistant (Maternity Cover) / $2,500 + Incentives / Orchard</td><td>Orchard</td><td>2026-12-26</td></tr>
+<tr><td>WECRUIT PTE. LTD.</td><td>Admin Assistant (West / 5 days / 14/H / 3 months contract) [EL]</td><td>Islandwide</td><td>2026-12-26</td></tr>
 </table>
