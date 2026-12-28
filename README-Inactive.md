@@ -31732,4 +31732,11 @@
 <tr><td>United Overseas Bank</td><td>Programme Coordinator Intern (mar - Sep 2027)</td><td>Central Region</td><td>2026-12-27</td></tr>
 <tr><td>Perkins&Will</td><td>Proposal & Marketing Coordinator (remote)</td><td>Singapore</td><td>2026-12-27</td></tr>
 <tr><td>RECRUIT EXPRESS PTE LTD</td><td>Part-Time Administrative Assistant, Nursing Education (Central/ $12/hr/ 3-Month Renewable) #HGNT</td><td>Islandwide</td><td>2026-12-27</td></tr>
+<tr><td>HR SG PTE. LTD.</td><td>Sales Trainee (Graduate Development Programme)</td><td>Singapore</td><td>2026-12-28</td></tr>
+<tr><td>J. ARON & COMPANY (SINGAPORE) PTE.</td><td>2027 / APEJ / Singapore / FICC and Equities (Sales and Trading) Quantitative Strats / Summer Associate</td><td>Singapore</td><td>2026-12-28</td></tr>
+<tr><td>J. ARON & COMPANY (SINGAPORE) PTE.</td><td>2027 / APEJ / Singapore / FICC and Equities (Sales and Trading) Quantitative Strats / Summer Analyst</td><td>Singapore</td><td>2026-12-28</td></tr>
+<tr><td>GOLDMAN SACHS (SINGAPORE) PTE.</td><td>2027 / APEJ / Singapore / FICC and Equities (Sales and Trading) Quantitative Strats / Summer Associate</td><td>Singapore</td><td>2026-12-28</td></tr>
+<tr><td>GOLDMAN SACHS (SINGAPORE) PTE.</td><td>2027 / APEJ / Singapore / FICC and Equities (Sales and Trading) Quantitative Strats / Summer Analyst</td><td>Singapore</td><td>2026-12-28</td></tr>
+<tr><td>TRINITY HR SOLUTIONS PTE. LTD.</td><td>Business Analyst</td><td>Islandwide</td><td>2026-12-28</td></tr>
+<tr><td>THE DIGITAL SPACEE PTE. LTD.</td><td>Digital Sales & Marketing Associate</td><td>Anson</td><td>2026-12-28</td></tr>
 </table>
