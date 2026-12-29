@@ -31739,4 +31739,83 @@
 <tr><td>GOLDMAN SACHS (SINGAPORE) PTE.</td><td>2027 / APEJ / Singapore / FICC and Equities (Sales and Trading) Quantitative Strats / Summer Analyst</td><td>Singapore</td><td>2026-12-28</td></tr>
 <tr><td>TRINITY HR SOLUTIONS PTE. LTD.</td><td>Business Analyst</td><td>Islandwide</td><td>2026-12-28</td></tr>
 <tr><td>THE DIGITAL SPACEE PTE. LTD.</td><td>Digital Sales & Marketing Associate</td><td>Anson</td><td>2026-12-28</td></tr>
+<tr><td>GlaxoSmithKline</td><td>Internship - Operations Improvement (pilot Plant), Singapore (july To December 2027)</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>GlaxoSmithKline</td><td>Internship - Process Engineering (pilot Plant), Singapore (july To December 2027)</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>GlaxoSmithKline</td><td>Internship - Pilot Plant Engineering (maintenance & Project), Singapore (july To December 2027)</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>GE Aerospace</td><td>Quality Intern</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>GE Aerospace</td><td>Flight Deck Intern</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>GE Aerospace</td><td>Machining Process Intern</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>GE Aerospace</td><td>Welding Intern</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>Marvell Technology</td><td>Analog Layout Intern - Bachelor's Degree Summer 2027</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>Micron</td><td>Intern - Mfg Equipment</td><td>Fab 10w</td><td>2026-12-29</td></tr>
+<tr><td>The Pique Lab</td><td>Secondary Math Teacher, Management Associate</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>FEI SIONG FOOD MANAGEMENT PTE. LTD.</td><td>F&B Management Trainee</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>STRIKE TALENTS PTE. LTD.</td><td>Marketing Experience Trainee</td><td>Islandwide</td><td>2026-12-29</td></tr>
+<tr><td>COMBUILDER PTE LTD</td><td>Software Engineer (C++) — AMK</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>G ELEMENT PTE LTD</td><td>Software Engineer</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>Activate Interactive Pte Ltd</td><td>Full Stack Engineer - A26497</td><td>EDB Singapore</td><td>2026-12-29</td></tr>
+<tr><td>GOLDEN HILL ASSET MANAGEMENT PRIVATE LIMITED</td><td>Assistant Investment Analyst</td><td>Marina</td><td>2026-12-29</td></tr>
+<tr><td>KAPTIVATE LLP</td><td>Investment Solution Executive</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>PINKERTON (SINGAPORE) PTE LTD</td><td>Threat Assessment Analyst</td><td>D01 Marina</td><td>2026-12-29</td></tr>
+<tr><td>ONE PLUS ONE HUMAN RESOURCES PTE. LTD.</td><td>Accounts Admin (Junior)</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>Singapore University of Technology and Design</td><td>Research Assistant</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>S. Rajaratnam School of International Studies (RSIS)</td><td>Research Associate (computer Engineering/computer Science/electronics Engineering)</td><td>Ntu Main Campus</td><td>2026-12-29</td></tr>
+<tr><td>S. Rajaratnam School of International Studies (RSIS)</td><td>Research Assistant (electrical And Electronic Engineering/physics/optics)</td><td>NTU Main Campus</td><td>2026-12-29</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Nursing Attendant / Scholarship Opportunities! - #HJZ</td><td>Cairnhill</td><td>2026-12-29</td></tr>
+<tr><td>ANRADUS PTE. LTD.</td><td>Clinic Assistant #10616</td><td>Serangoon North</td><td>2026-12-29</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>🏥 *New* Healthcare Assistant [Laboratory Assistant / Care Support Associate / Pharmacy Assistant] - #HJZ</td><td>Cairnhill</td><td>2026-12-29</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Locum Healthcare Assistant (Home Care) / $15/hr / Flexible Assignments</td><td>Cairnhill</td><td>2026-12-29</td></tr>
+<tr><td>NASCANS PTE. LTD.</td><td>Student Care Mentor [EastSpring Pri] - Work Near your home!</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Pharmacy Technician, Sterile Compounding (1-year contract) #HZT</td><td>Cairnhill</td><td>2026-12-29</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>*Fast Hire* Pharmacy Technician / Diploma in Pharmaceutical Science - #HJZ</td><td>Cairnhill</td><td>2026-12-29</td></tr>
+<tr><td>INSTITUTE OF MENTAL HEALTH</td><td>Pharmacy Technician</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>SINGHEALTH POLYCLINICS</td><td>Physiotherapist</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>ANRADUS PTE. LTD.</td><td>Front Desk Receptionist #10597</td><td>Islandwide</td><td>2026-12-29</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>*New* Temp Dental Assistant / Training Provided! - #HJZ</td><td>Cairnhill</td><td>2026-12-29</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Temp Dental Assistant / Resume Booster, Min GCE A Levels! - #HJZ</td><td>Cairnhill</td><td>2026-12-29</td></tr>
+<tr><td>Micron Technology</td><td>Process Technician - F10 Pee Odt</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>Stafflink Services Private Limited</td><td>Packaging Equipment Maintenance Technician (6-Month Contract)</td><td>Anson</td><td>2026-12-29</td></tr>
+<tr><td>Chinatown Business Association</td><td>Maintenance Technician</td><td>D01 Marina</td><td>2026-12-29</td></tr>
+<tr><td>RAY TECH SINGAPORE PTE. LTD.</td><td>Assistant Engineer (Field Service)</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>THE SUPREME HR ADVISORY PTE. LTD.</td><td>Warehouse Assistant / Forklift License / Clementi / 5.5 Days / Up To $3K - 4461</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>LEADER MARINE (SINGAPORE) PTE. LTD.</td><td>Warehouse Assistant</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Warehouse Assistant (3-Month Contract / Loyang / Start Jan 2027)</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Warehouse Assistant (3-Month Contract / Loyang / Start 2 Jan 2027)</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Warehouse Inventory Assistant (Class 3 / 3A) / $2,500 – $2,800 / Ang Mo Kio</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>SERIAL MICROELECTRONICS PTE LTD</td><td>Warehouse Assistant</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Warehouse Assistant / $15 - $16 /hr / 12 HR - Night shift (3-4 Working Days) / East</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>JOBNEX RECRUITMENT PTE. LTD.</td><td>Part-Time Warehouse Assistant (Temporary)</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Warehouse Assistant @ Loyang / Min 3 months</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>Saint-Gobain</td><td>WAREHOUSE ASSISTANT / SENOKO</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Inbound Warehouse Assistant / Storekeeper / $14/hr / Day Shift, 5 Days/Week / Loyang</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Warehouse Assistant (Goods Receiving) / $14/hr / 5-Day Work Week / Loyang</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Contract Warehouse Assistant / $14/h / Monday to Friday / Loyang / 3-month Contract</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>Seppic Inc</td><td>Warehouse Assistant</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>AURATALENTSG</td><td>🐸[NO EXPERIENCE] FUN SALES ASSOCIATE 🐸</td><td>D05 Pasir Panjang</td><td>2026-12-29</td></tr>
+<tr><td>MAXIMUS ORGANISATION SG PTE. LTD.</td><td>In-Store Campaign Sales Associate</td><td>Marina</td><td>2026-12-29</td></tr>
+<tr><td>MAXIMUS ORGANISATION SG PTE. LTD.</td><td>Consultative Sales Associate – Training Provided</td><td>Marina</td><td>2026-12-29</td></tr>
+<tr><td>AURATALENTSG</td><td>🌟 [NO EXPERIENCE] Customer Service Events Coordinator 🌟</td><td>D01 Marina</td><td>2026-12-29</td></tr>
+<tr><td>AURATALENTSG</td><td>🌟Entry-Level Events Coordinator (Training Provided) 🌟</td><td>Pasir Panjang</td><td>2026-12-29</td></tr>
+<tr><td>KARTHIKA ENTERPRISES PTE. LTD.</td><td>Operations Coordinator</td><td>Islandwide</td><td>2026-12-29</td></tr>
+<tr><td>BUSINESS EDGE PERSONNEL SERVICES PTE LTD</td><td>Clinic Assistant: Operations @ Orchard</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>SKILLMATCH RECRUITMENT</td><td>Events Crew / Events Coordinator</td><td>Islandwide</td><td>2026-12-29</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>6 months Temp Events/ Community outreach Executive (No Exp OK! Up to $3000)-Northeast #HAC</td><td>Kovan</td><td>2026-12-29</td></tr>
+<tr><td>INNOVATION ORGANIZATION PTE. LTD.</td><td>Events & Customer Engagement Associate</td><td>Marina</td><td>2026-12-29</td></tr>
+<tr><td>MHL ENTERPRISES PTE. LTD.</td><td>HR & Admin Executive (with Basic Accounts Support)</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>CHALLENGER TECHNOLOGIES LIMITED</td><td>Receptionist & Human Resources Assistant</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>LD CONSULTANCY PTE. LTD.</td><td>Part-Time Real Estate Marketing & Prospecting Assistant</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>BAN TECK HAN ENTERPRISE CO PTE LTD</td><td>Admin Assistant (Invoicing)</td><td>Islandwide</td><td>2026-12-29</td></tr>
+<tr><td>CANWORKONE.SG EMPLOYMENT PTE. LTD.</td><td>General Admin / Affairs Assistant</td><td>Islandwide</td><td>2026-12-29</td></tr>
+<tr><td>HANYANE TRADING PTE. LTD.</td><td>CUSTOMER SERVICE COORDINATOR</td><td>Islandwide</td><td>2026-12-29</td></tr>
+<tr><td>PROSKILL WORKFORCE PTE. LTD.</td><td>Part-Time Administrative Assistant (WSH / EHS Support)</td><td>Islandwide</td><td>2026-12-29</td></tr>
+<tr><td>TERRANEX PTE. LTD.</td><td>Admin & Operation Assistant</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>NEXZ ESSENTIAL PTE. LTD.</td><td>Stock Allocation and Ordering Admin Assistant</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>PRO ESSENTIAL PTE. LTD.</td><td>Stock Allocation and Ordering Admin Assistant</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>VIVRE CREATIVE DESIGN PTE. LTD.</td><td>ADMINISTRATIVE ASSISTANT</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>HR SG PTE. LTD.</td><td>Clinic Operations Support Executive (Administrative)</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>LIONSBOT INTERNATIONAL PTE. LTD.</td><td>Customer Service Coordinator</td><td>Singapore</td><td>2026-12-29</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>*Entry Level* Healthcare Project Coordinator - #HJZ</td><td>Cairnhill</td><td>2026-12-29</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Project Coordinator, Healthcare Innovation / Training Provied - #HJZ</td><td>Cairnhill</td><td>2026-12-29</td></tr>
+<tr><td>RANDSTAD PTE. LIMITED</td><td>Architectural Coordinator (Condominium project)</td><td>Marina</td><td>2026-12-29</td></tr>
+<tr><td>PERSOL SINGAPORE PTE. LTD.</td><td>Project Coordinator (Banking, PMO, Changi)</td><td>Islandwide</td><td>2026-12-29</td></tr>
 </table>
