@@ -1,7 +1,79 @@
 {
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "count": 860,
  "jobs": {
+  "c8a16cb0d1a8e8b08eb7104b699c49da": {
+   "id": "c8a16cb0d1a8e8b08eb7104b699c49da",
+   "company": "Siemens AG",
+   "role": "Industrial Automation & Digitalisation Intern",
+   "location": "Singapore - Central +1"
+  },
+  "7cd314fd5d3e805ae178c4d8c29014d8": {
+   "id": "7cd314fd5d3e805ae178c4d8c29014d8",
+   "company": "Micron Technology",
+   "role": "Intern - Automation Technician",
+   "location": "Singapore"
+  },
+  "7ed28ca944644b2b7cd60973f1fa773d": {
+   "id": "7ed28ca944644b2b7cd60973f1fa773d",
+   "company": "Micron Technology",
+   "role": "Intern, Test Engineering",
+   "location": "Singapore"
+  },
+  "e96910cfce0363e5d8320be50347c822": {
+   "id": "e96910cfce0363e5d8320be50347c822",
+   "company": "Micron Technology",
+   "role": "Intern - Metrology & Real Time Defects Analysis Technician",
+   "location": "Singapore"
+  },
+  "e305f8f55339398a814e65e93e16f129": {
+   "id": "e305f8f55339398a814e65e93e16f129",
+   "company": "Micron",
+   "role": "Intern - Metrology & Real Time Defects Analysis Technician",
+   "location": "Singapore"
+  },
+  "ae6d807739b8aa3dcf955a9afe304802": {
+   "id": "ae6d807739b8aa3dcf955a9afe304802",
+   "company": "Micron",
+   "role": "Intern - Automation Technician",
+   "location": "Msb"
+  },
+  "85bd2a5e9d4b21474d94e0750ca4f5d7": {
+   "id": "85bd2a5e9d4b21474d94e0750ca4f5d7",
+   "company": "Micron",
+   "role": "Intern, Test Engineering",
+   "location": "Msb"
+  },
+  "dfa1dfeec1c5a7307b2fe13c578a7ce7": {
+   "id": "dfa1dfeec1c5a7307b2fe13c578a7ce7",
+   "company": "JLL",
+   "role": "Tax Intern",
+   "location": "Singapore"
+  },
+  "8de247fb23d75a8d5fae16ecc8e339af": {
+   "id": "8de247fb23d75a8d5fae16ecc8e339af",
+   "company": "Infineon",
+   "role": "Internship - Data Engineering & Analytics",
+   "location": "Singapore"
+  },
+  "24431aa9d4ed9e37857c930c26c9eb44": {
+   "id": "24431aa9d4ed9e37857c930c26c9eb44",
+   "company": "Infineon",
+   "role": "Internship - Full Stack Application Development",
+   "location": "Singapore"
+  },
+  "d610867098aea2e499a24e0909e8aa0b": {
+   "id": "d610867098aea2e499a24e0909e8aa0b",
+   "company": "Rolls-Royce",
+   "role": "Intern, Digital Manufacturing Technology",
+   "location": "Seletar +1"
+  },
+  "34779003f971541b00c1bde3051a49f9": {
+   "id": "34779003f971541b00c1bde3051a49f9",
+   "company": "Marriott International",
+   "role": "University Intern-ap",
+   "location": "Singapore"
+  },
   "875f93cd55b4bc533ebba22f209277de": {
    "id": "875f93cd55b4bc533ebba22f209277de",
    "company": "Signify",
@@ -43,6 +115,12 @@
    "company": "Rolls-Royce",
    "role": "Intern, Manufacturing Services (FBSG)",
    "location": "Seletar +1"
+  },
+  "34f0f46ebadd321edb5973473eb5d78b": {
+   "id": "34f0f46ebadd321edb5973473eb5d78b",
+   "company": "Rolls-Royce",
+   "role": "Intern, Service Order Management",
+   "location": "Tukang"
   },
   "2e2e7386b84800c917aba1d1e00fea5f": {
    "id": "2e2e7386b84800c917aba1d1e00fea5f",
@@ -403,84 +481,6 @@
    "company": "AIKIT PTE. LTD.",
    "role": "Marketing Intern",
    "location": "D05 Pasir Panjang"
-  },
-  "6fb7f867ad2f78b7": {
-   "id": "6fb7f867ad2f78b7",
-   "company": "ANTARES MANAGEMENT SERVICES PTE. LTD.",
-   "role": "Tech Project Management Intern",
-   "location": "D09 Cairnhill"
-  },
-  "125ce0534507ff8e": {
-   "id": "125ce0534507ff8e",
-   "company": "SPORTS PARAGON SINGAPORE PTE. LTD.",
-   "role": "MARKETING INTERN",
-   "location": "Singapore"
-  },
-  "9a892a0166e37a61": {
-   "id": "9a892a0166e37a61",
-   "company": "LEATHERSOLUTION PTE. LTD.",
-   "role": "Social Commerce & Marketing Intern",
-   "location": "Singapore"
-  },
-  "15842ed31a8cc66e": {
-   "id": "15842ed31a8cc66e",
-   "company": "FREEMEN ASIA PACIFIC PRIVATE LIMITED",
-   "role": "Marketing Intern (Social Media & Content)",
-   "location": "Singapore"
-  },
-  "ca49b06630508c16": {
-   "id": "ca49b06630508c16",
-   "company": "AC P. COMPUTER TRAINING & CONSULTANCY PTE LTD",
-   "role": "Sales & Marketing Intern",
-   "location": "Singapore"
-  },
-  "64657e85062f176ed3c3bcb811db2f39": {
-   "id": "64657e85062f176ed3c3bcb811db2f39",
-   "company": "Infineon",
-   "role": "Internship - Data Analyst Automotive Tactical & Strategic Planning",
-   "location": "Singapore"
-  },
-  "6152123ee3bdb4d0e6f0ee9135a68757": {
-   "id": "6152123ee3bdb4d0e6f0ee9135a68757",
-   "company": "sea",
-   "role": "T&l - Amplify Program Tax & Legal - Singapore",
-   "location": "Singapore"
-  },
-  "c1518255a7e23b607f8a26e955463837": {
-   "id": "c1518255a7e23b607f8a26e955463837",
-   "company": "ABB UK",
-   "role": "Ai Agent Ecosystem & Operations Intern",
-   "location": "Central Singapore"
-  },
-  "8b922251981a189ba30017ad5914ef45": {
-   "id": "8b922251981a189ba30017ad5914ef45",
-   "company": "GlaxoSmithKline",
-   "role": "Internship - Marketing (multiple Vacancies), Singapore (july To December 2027)",
-   "location": "Singapore"
-  },
-  "449bc9880ca02d553c143d988a66b924": {
-   "id": "449bc9880ca02d553c143d988a66b924",
-   "company": "GlaxoSmithKline",
-   "role": "Internship - International Commercial Strategy And Operations (respiratory), Singapore (july To December 2027)",
-   "location": "Rochester Park"
-  },
-  "b1e76f7b7ad032064b8d39fb95bb0897": {
-   "id": "b1e76f7b7ad032064b8d39fb95bb0897",
-   "company": "GlaxoSmithKline",
-   "role": "Internship - International Simplification And Ai, Singapore (july To December 2027)",
-   "location": "Rochester Park"
-  },
-  "06a87e53b0f840405369d0545e961a31": {
-   "id": "06a87e53b0f840405369d0545e961a31",
-   "company": "GlaxoSmithKline",
-   "role": "Internship - Occupational Health, Singapore (july To December 2027)",
-   "location": "Rochester Park"
-  },
-  "5945e70523cd83e6736c7e1f8ed57a48": {
-   "id": "5945e70523cd83e6736c7e1f8ed57a48",
-   "company": "GlaxoSmithKline",
-   "role": "Internship – Supply Chain, Singapore (july To December 2027)",
-   "location": "Rochester Park"
   },
   "f3bf38ec882ddeb4": {
    "id": "f3bf38ec882ddeb4",
@@ -1976,6 +1976,12 @@
    "role": "Ai Scientist",
    "location": "Ntu Main Campus"
   },
+  "99321f4e55884d15344b53456c459559": {
+   "id": "99321f4e55884d15344b53456c459559",
+   "company": "Thermo Fisher Scientific",
+   "role": "Proteomics Data Analyst",
+   "location": "Singapore"
+  },
   "c88c09504ceca693": {
    "id": "c88c09504ceca693",
    "company": "ILLUMINA INTERNATIONAL GENOMICS PTE. LTD.",
@@ -2414,12 +2420,6 @@
    "role": "Faculty Member - Educator-track/ Practice-track In Physical Ai (engineering Product Development)",
    "location": "Singapore"
   },
-  "298229688a248480": {
-   "id": "298229688a248480",
-   "company": "UNISYNC SYSTEMS PTE. LTD.",
-   "role": "Data scientist",
-   "location": "Middle Road"
-  },
   "0a911f46d50081d4": {
    "id": "0a911f46d50081d4",
    "company": "THE BANK OF NOVA SCOTIA",
@@ -2761,6 +2761,12 @@
    "company": "IET PTE. LTD.",
    "role": "Campus Accounts Admin Assistant #School #Novena",
    "location": "Singapore"
+  },
+  "26c20b9ab640c3a34903e2859a69d564": {
+   "id": "26c20b9ab640c3a34903e2859a69d564",
+   "company": "Health Sciences Authority (Singapore)",
+   "role": "Business Analyst",
+   "location": "Hdb Hub"
   },
   "f8b65b1c41b75a75af1f6246e7f342ea": {
    "id": "f8b65b1c41b75a75af1f6246e7f342ea",
@@ -3236,11 +3242,11 @@
    "role": "IT Audit Associate",
    "location": "D07 Middle Road"
   },
-  "b69a31a31181f214": {
-   "id": "b69a31a31181f214",
-   "company": "ACUMEN ADVISORY PTE. LTD.",
-   "role": "Audit Associate",
-   "location": "Singapore"
+  "58cdd618dfc3ce440d60d24f6ee5ee4e": {
+   "id": "58cdd618dfc3ce440d60d24f6ee5ee4e",
+   "company": "National Institute of Education",
+   "role": "Research Assistant (food Science/food Technology/biochemistry/biotechnology/molecular Biology/biomedical Science/life Sciences)",
+   "location": "NTU Main Campus"
   },
   "3ddeabdc3cf42f690d59bd02b2b5af05": {
    "id": "3ddeabdc3cf42f690d59bd02b2b5af05",
@@ -3716,11 +3722,17 @@
    "role": "Research Assistant [lkcmedicine]",
    "location": "Ntu Novena Campus"
   },
-  "8d876a1c3a68ccdb8ac441d2ee1f876a": {
-   "id": "8d876a1c3a68ccdb8ac441d2ee1f876a",
-   "company": "S. Rajaratnam School of International Studies (RSIS)",
-   "role": "Research Associate (computer Science)",
-   "location": "Ntu Main Campus"
+  "51fb7cf2cc264931a700a2f850e4a703": {
+   "id": "51fb7cf2cc264931a700a2f850e4a703",
+   "company": "ST Engineering",
+   "role": "Job Title: Trainee Technician, Av",
+   "location": "Singapore"
+  },
+  "b4257efa3d5b91649c70014645ad6110": {
+   "id": "b4257efa3d5b91649c70014645ad6110",
+   "company": "Teradyne",
+   "role": "Spare Control And Repair Technician (teradyne, Singapore)",
+   "location": "Singapore"
   },
   "08307aeb5ff7b7aec422b886cbe84b16": {
    "id": "08307aeb5ff7b7aec422b886cbe84b16",
@@ -4190,16 +4202,10 @@
    "role": "Electrical Engineering Technician (VEP) - LCYL",
    "location": "D01 Marina"
   },
-  "e4f5f82cc9fbfb6186dd47d5bb470cda": {
-   "id": "e4f5f82cc9fbfb6186dd47d5bb470cda",
-   "company": "Carrier Corporation",
-   "role": "Service Technician",
-   "location": "608521"
-  },
-  "5ba459c88941bd830065e117117d3ccb": {
-   "id": "5ba459c88941bd830065e117117d3ccb",
-   "company": "Google",
-   "role": "Data Center Facilities Mechanical Technician",
+  "bd328f388c73b412d607a2f4528d0bce": {
+   "id": "bd328f388c73b412d607a2f4528d0bce",
+   "company": "POP MART Global",
+   "role": "Sales Associate",
    "location": "Singapore"
   },
   "53a95e4f6c01b6e2ef756b3ce08cd3b6": {
@@ -4676,10 +4682,10 @@
    "role": "Sales Coordinator (Taiseng)",
    "location": "Singapore"
   },
-  "ac76168652d8aa56": {
-   "id": "ac76168652d8aa56",
-   "company": "SEARCH PERSONNEL PRIVATE LIMITED",
-   "role": "Sales Support Executive / Sales Administrator",
+  "ce39213412a44cc546904d8a40e62a75": {
+   "id": "ce39213412a44cc546904d8a40e62a75",
+   "company": "IMG",
+   "role": "Coordinator, Events",
    "location": "Singapore"
   },
   "1e63346fde35b09cea1b988c5fb3966b": {
@@ -5155,12 +5161,6 @@
    "company": "AURATALENTSG",
    "role": "📈Brand Marketing Assistant [NO EXPERIENCE NEEDED] 📈",
    "location": "Marina"
-  },
-  "80dea6c1850cd913": {
-   "id": "80dea6c1850cd913",
-   "company": "ENVIRONMENT HEALTH & SAFETY PTE. LTD.",
-   "role": "Admin Assistant",
-   "location": "Islandwide"
   }
  }
 }

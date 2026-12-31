@@ -32014,4 +32014,24 @@
 <tr><td>RECRUIT EXPRESS SERVICES PTE. LTD.</td><td>Operations Assistant / Executive (Sea Freight Import Billing, CW1)</td><td>Islandwide</td><td>2026-12-30</td></tr>
 <tr><td>RECRUIT EXPRESS PTE LTD</td><td>Operation Executive (Vessel Operation) #JTL</td><td>Cairnhill</td><td>2026-12-30</td></tr>
 <tr><td>MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD</td><td>Campaign Operations Coordinator (Banking / CNY Campaign)</td><td>Anson</td><td>2026-12-30</td></tr>
+<tr><td>ANTARES MANAGEMENT SERVICES PTE. LTD.</td><td>Tech Project Management Intern</td><td>D09 Cairnhill</td><td>2026-12-31</td></tr>
+<tr><td>SPORTS PARAGON SINGAPORE PTE. LTD.</td><td>MARKETING INTERN</td><td>Singapore</td><td>2026-12-31</td></tr>
+<tr><td>LEATHERSOLUTION PTE. LTD.</td><td>Social Commerce & Marketing Intern</td><td>Singapore</td><td>2026-12-31</td></tr>
+<tr><td>FREEMEN ASIA PACIFIC PRIVATE LIMITED</td><td>Marketing Intern (Social Media & Content)</td><td>Singapore</td><td>2026-12-31</td></tr>
+<tr><td>AC P. COMPUTER TRAINING & CONSULTANCY PTE LTD</td><td>Sales & Marketing Intern</td><td>Singapore</td><td>2026-12-31</td></tr>
+<tr><td>Infineon</td><td>Internship - Data Analyst Automotive Tactical & Strategic Planning</td><td>Singapore</td><td>2026-12-31</td></tr>
+<tr><td>sea</td><td>T&l - Amplify Program Tax & Legal - Singapore</td><td>Singapore</td><td>2026-12-31</td></tr>
+<tr><td>ABB UK</td><td>Ai Agent Ecosystem & Operations Intern</td><td>Central Singapore</td><td>2026-12-31</td></tr>
+<tr><td>GlaxoSmithKline</td><td>Internship - Marketing (multiple Vacancies), Singapore (july To December 2027)</td><td>Singapore</td><td>2026-12-31</td></tr>
+<tr><td>GlaxoSmithKline</td><td>Internship - International Commercial Strategy And Operations (respiratory), Singapore (july To December 2027)</td><td>Rochester Park</td><td>2026-12-31</td></tr>
+<tr><td>GlaxoSmithKline</td><td>Internship - International Simplification And Ai, Singapore (july To December 2027)</td><td>Rochester Park</td><td>2026-12-31</td></tr>
+<tr><td>GlaxoSmithKline</td><td>Internship - Occupational Health, Singapore (july To December 2027)</td><td>Rochester Park</td><td>2026-12-31</td></tr>
+<tr><td>GlaxoSmithKline</td><td>Internship – Supply Chain, Singapore (july To December 2027)</td><td>Rochester Park</td><td>2026-12-31</td></tr>
+<tr><td>UNISYNC SYSTEMS PTE. LTD.</td><td>Data scientist</td><td>Middle Road</td><td>2026-12-31</td></tr>
+<tr><td>ACUMEN ADVISORY PTE. LTD.</td><td>Audit Associate</td><td>Singapore</td><td>2026-12-31</td></tr>
+<tr><td>S. Rajaratnam School of International Studies (RSIS)</td><td>Research Associate (computer Science)</td><td>Ntu Main Campus</td><td>2026-12-31</td></tr>
+<tr><td>Carrier Corporation</td><td>Service Technician</td><td>608521</td><td>2026-12-31</td></tr>
+<tr><td>Google</td><td>Data Center Facilities Mechanical Technician</td><td>Singapore</td><td>2026-12-31</td></tr>
+<tr><td>SEARCH PERSONNEL PRIVATE LIMITED</td><td>Sales Support Executive / Sales Administrator</td><td>Singapore</td><td>2026-12-31</td></tr>
+<tr><td>ENVIRONMENT HEALTH & SAFETY PTE. LTD.</td><td>Admin Assistant</td><td>Islandwide</td><td>2026-12-31</td></tr>
 </table>
