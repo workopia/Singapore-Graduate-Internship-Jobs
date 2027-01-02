@@ -32285,4 +32285,21 @@
 <tr><td>EXION MARKETING</td><td>Direct Acquisition Assistant (Entry Level, No Experience Needed)</td><td>Marina</td><td>2027-01-01</td></tr>
 <tr><td>EXION MARKETING</td><td>Client Acquisition Assistant (Entry Level, No Experience Needed)</td><td>Singapore</td><td>2027-01-01</td></tr>
 <tr><td>AURATALENTSG</td><td>📈Brand Marketing Assistant [NO EXPERIENCE NEEDED] 📈</td><td>Marina</td><td>2027-01-01</td></tr>
+<tr><td>Apple</td><td>Finance Data Analyst Intern (6-month Full-time)</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>RWS MULTI-LINGUAL SOLUTIONS SINGAPORE PTE. LTD.</td><td>AI Language Evaluators</td><td>Middle Road</td><td>2027-01-02</td></tr>
+<tr><td>RWS MULTI-LINGUAL SOLUTIONS SINGAPORE PTE. LTD.</td><td>AI Data Specialist - Chinese (Mandarin or Cantonese)</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>ASCENTIUM BUSINESS SERVICES PTE. LTD.</td><td>Accounting Intern</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>SCOR</td><td>Actuarial Intern, South Asia Business Data</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>SCOR</td><td>Actuarial Intern</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>WPP Production</td><td>Accounting/ Finance Intern (6 Months)</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>PEOPLE PROFILERS PTE. LTD.</td><td>Business Analyst (Stock Brokerage)</td><td>Marina</td><td>2027-01-02</td></tr>
+<tr><td>NTT SINGAPORE PTE. LTD.</td><td>Business Analyst (AI)</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>FRIENDS DENTAL SURGEONS</td><td>Dental Surgery Assistant (4-5 days, up to $3600, attractive benefits)</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>GLY GLOBAL PTE. LTD.</td><td>Dental Associates</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>Lam Research</td><td>Field Service Engineer 1</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>TVS Transportation PTE. LTD.</td><td>WAREHOUSE ASSISTANT</td><td>Singapore</td><td>2027-01-02</td></tr>
+<tr><td>ANRADUS PTE. LTD.</td><td>Warehouse Coordinator (FMCG / Inventory & Logistics) #10633</td><td>Islandwide</td><td>2027-01-02</td></tr>
+<tr><td>RECRUIT EXPRESS PTE LTD</td><td>Supply Chain Coordinator / Healthcare Environment - #HJZ</td><td>Cairnhill</td><td>2027-01-02</td></tr>
+<tr><td>TALENT FIRST PTE. LTD.</td><td>Logistics Coordinator (West / 5 days work)</td><td>Islandwide</td><td>2027-01-02</td></tr>
+<tr><td>JOTUN (SINGAPORE) PTE LTD</td><td>Logistics Coordinator</td><td>Singapore</td><td>2027-01-02</td></tr>
 </table>

@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01",
- "count": 852,
+ "asOf": "2027-01-02",
+ "count": 847,
  "jobs": {
   "6b8f31547b383aafe904e002331a13a9": {
    "id": "6b8f31547b383aafe904e002331a13a9",
@@ -1784,12 +1784,6 @@
    "role": "Ai Agent & Automation Project Intern (tiktok Live) - 2027 Start",
    "location": "Singapore"
   },
-  "b1fbdcc8f3378c1666e1abfce0ab6144": {
-   "id": "b1fbdcc8f3378c1666e1abfce0ab6144",
-   "company": "Apple",
-   "role": "Finance Data Analyst Intern (6-month Full-time)",
-   "location": "Singapore"
-  },
   "2d9d289a6c604eae2a120a102803b238": {
    "id": "2d9d289a6c604eae2a120a102803b238",
    "company": "SEA",
@@ -1897,6 +1891,18 @@
    "company": "Singtel",
    "role": "Associate Engineer",
    "location": "Singapore"
+  },
+  "20e5ba49dacbe96988af80dd46853b86": {
+   "id": "20e5ba49dacbe96988af80dd46853b86",
+   "company": "Reolink",
+   "role": "Audio Ai Research Scientist / Specialist",
+   "location": "Tai Seng Exchange"
+  },
+  "8498d885beca01ffad076d1dd0d56e58": {
+   "id": "8498d885beca01ffad076d1dd0d56e58",
+   "company": "Reolink",
+   "role": "Ai Research / Ai Perception Specialist",
+   "location": "Tai Seng Exchange"
   },
   "289ca40be508d96a": {
    "id": "289ca40be508d96a",
@@ -2360,18 +2366,6 @@
    "role": "AI Workflow & Operations Specialist",
    "location": "Marina"
   },
-  "7f599692231cc2e0": {
-   "id": "7f599692231cc2e0",
-   "company": "RWS MULTI-LINGUAL SOLUTIONS SINGAPORE PTE. LTD.",
-   "role": "AI Language Evaluators",
-   "location": "Middle Road"
-  },
-  "fad6d457e9926f3b": {
-   "id": "fad6d457e9926f3b",
-   "company": "RWS MULTI-LINGUAL SOLUTIONS SINGAPORE PTE. LTD.",
-   "role": "AI Data Specialist - Chinese (Mandarin or Cantonese)",
-   "location": "Singapore"
-  },
   "0a911f46d50081d4": {
    "id": "0a911f46d50081d4",
    "company": "THE BANK OF NOVA SCOTIA",
@@ -2504,16 +2498,16 @@
    "role": "Business Admin Intern",
    "location": "Singapore"
   },
-  "7c85b3f317c881a5": {
-   "id": "7c85b3f317c881a5",
-   "company": "HYPERSCAL SOLUTIONS PTE. LTD.",
-   "role": "Accounting Intern",
-   "location": "Singapore"
-  },
   "f24326e9ea61399c": {
    "id": "f24326e9ea61399c",
    "company": "DIVERSIFIED SOLUTIONS PRIVATE LIMITED",
    "role": "Accounting Intern (Part-time)",
+   "location": "Singapore"
+  },
+  "7c85b3f317c881a5": {
+   "id": "7c85b3f317c881a5",
+   "company": "HYPERSCAL SOLUTIONS PTE. LTD.",
+   "role": "Accounting Intern",
    "location": "Singapore"
   },
   "7a5704922b5b36ce": {
@@ -2642,30 +2636,6 @@
    "role": "Business Analytics & Strategy Project Intern (gbs) - 2026 Start",
    "location": "Singapore"
   },
-  "a03df905133db73d": {
-   "id": "a03df905133db73d",
-   "company": "ASCENTIUM BUSINESS SERVICES PTE. LTD.",
-   "role": "Accounting Intern",
-   "location": "Singapore"
-  },
-  "9311d3fca38ed8ed0d38386ad297a989": {
-   "id": "9311d3fca38ed8ed0d38386ad297a989",
-   "company": "SCOR",
-   "role": "Actuarial Intern, South Asia Business Data",
-   "location": "Singapore"
-  },
-  "1ccf9604e9b67100bb3b10ead8e3be53": {
-   "id": "1ccf9604e9b67100bb3b10ead8e3be53",
-   "company": "SCOR",
-   "role": "Actuarial Intern",
-   "location": "Singapore"
-  },
-  "c0d04326051351bb5918f32ebf1aebea": {
-   "id": "c0d04326051351bb5918f32ebf1aebea",
-   "company": "WPP Production",
-   "role": "Accounting/ Finance Intern (6 Months)",
-   "location": "Singapore"
-  },
   "574713fecde32b7ab6a8901722a4f321": {
    "id": "574713fecde32b7ab6a8901722a4f321",
    "company": "SEA",
@@ -2713,6 +2683,12 @@
    "company": "IET PTE. LTD.",
    "role": "Campus Accounts Admin Assistant #School #Novena",
    "location": "Singapore"
+  },
+  "a1bc70d380bdc5d0baf466ece1ca1a94": {
+   "id": "a1bc70d380bdc5d0baf466ece1ca1a94",
+   "company": "NETS",
+   "role": "Regulatory Compliance Specialist",
+   "location": "Braddell"
   },
   "26c20b9ab640c3a34903e2859a69d564": {
    "id": "26c20b9ab640c3a34903e2859a69d564",
@@ -2875,6 +2851,12 @@
    "company": "WORXASSIST PTE. LTD.",
    "role": "Investment Analyst, Portfolio Management",
    "location": "Pasir Panjang"
+  },
+  "20716adfae8194dd": {
+   "id": "20716adfae8194dd",
+   "company": "JPMORGAN CHASE BANK, N.A.",
+   "role": "Global Payments Screening Operations (Japanese & Mandarin Speaker) - Analyst",
+   "location": "Islandwide"
   },
   "1fb4fa91a595edd23fb4bfcce290ab74": {
    "id": "1fb4fa91a595edd23fb4bfcce290ab74",
@@ -3182,18 +3164,6 @@
    "role": "Business Analyst (Credit Origination)",
    "location": "Islandwide"
   },
-  "20549948cf1aa818": {
-   "id": "20549948cf1aa818",
-   "company": "PEOPLE PROFILERS PTE. LTD.",
-   "role": "Business Analyst (Stock Brokerage)",
-   "location": "Marina"
-  },
-  "4840a9bb42d92625": {
-   "id": "4840a9bb42d92625",
-   "company": "NTT SINGAPORE PTE. LTD.",
-   "role": "Business Analyst (AI)",
-   "location": "Singapore"
-  },
   "2fff3d537cb2b0495a1668e4e50ebc9c": {
    "id": "2fff3d537cb2b0495a1668e4e50ebc9c",
    "company": "National Healthcare Group PTE Ltd",
@@ -3259,6 +3229,12 @@
    "company": "SMILEPOINT DENTAL CENTRE PTE. LTD.",
    "role": "Clinic Associate (Front Desk and Dental Assistant)",
    "location": "Islandwide"
+  },
+  "b23c0791fac3fe37": {
+   "id": "b23c0791fac3fe37",
+   "company": "LOYAL DENTAL PTE. LTD.",
+   "role": "Dental Assistant",
+   "location": "D08 Little India"
   },
   "944a62760735a698": {
    "id": "944a62760735a698",
@@ -3500,6 +3476,12 @@
    "role": "Research Assistant/Research Engineer I (Computational Material Science)",
    "location": "Singapore"
   },
+  "1d1d41211bb08504": {
+   "id": "1d1d41211bb08504",
+   "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+   "role": "Research Assistant (Embodied AI)",
+   "location": "Singapore"
+  },
   "db98d77104d99c6e": {
    "id": "db98d77104d99c6e",
    "company": "LONZA BIOLOGICS",
@@ -3662,20 +3644,8 @@
    "role": "Part Time Dental Assistant",
    "location": "Joo Chiat"
   },
-  "900d2188049dbf4f": {
-   "id": "900d2188049dbf4f",
-   "company": "FRIENDS DENTAL SURGEONS",
-   "role": "Dental Surgery Assistant (4-5 days, up to $3600, attractive benefits)",
-   "location": "Singapore"
-  },
-  "8c19fa20c7b79d00": {
-   "id": "8c19fa20c7b79d00",
-   "company": "GLY GLOBAL PTE. LTD.",
-   "role": "Dental Associates",
-   "location": "Singapore"
-  },
-  "63acd36ff0324ee01adc531e98b3cdf7": {
-   "id": "63acd36ff0324ee01adc531e98b3cdf7",
+  "c859f89c03afe1beea9f5f0b414076e7": {
+   "id": "c859f89c03afe1beea9f5f0b414076e7",
    "company": "Lam Research",
    "role": "Field Service Engineer 1",
    "location": "Singapore"
@@ -4256,6 +4226,12 @@
    "role": "Part-Time Retail Ambassador",
    "location": "D02 Anson"
   },
+  "bdf6759adc26646b": {
+   "id": "bdf6759adc26646b",
+   "company": "COTTON ON SINGAPORE PTE. LTD.",
+   "role": "Full Time Retail",
+   "location": "Islandwide"
+  },
   "86484df3c2f276be": {
    "id": "86484df3c2f276be",
    "company": "ZINUS SINGAPORE PTE. LTD.",
@@ -4628,12 +4604,6 @@
    "role": "Warehouse Operations Associate / Up to $16/Hour / 12-Hour Shifts / Loyang",
    "location": "Singapore"
   },
-  "3b19270a921c0974": {
-   "id": "3b19270a921c0974",
-   "company": "TVS Transportation PTE. LTD.",
-   "role": "WAREHOUSE ASSISTANT",
-   "location": "Singapore"
-  },
   "797fd84d07243ee3c102df0491e99e2a": {
    "id": "797fd84d07243ee3c102df0491e99e2a",
    "company": "Health Sciences Authority (Singapore)",
@@ -4874,6 +4844,12 @@
    "role": "Finance & Operations Coordinator – Procurement & Contracts (Leading Bank)",
    "location": "Islandwide"
   },
+  "57d82b6368283f48": {
+   "id": "57d82b6368283f48",
+   "company": "AURATALENTSG",
+   "role": "🫟 Events Services Assistant 🫟 (Training Provided - Entry Level)",
+   "location": "D11 Watten Estate"
+  },
   "2e443fa96b647495": {
    "id": "2e443fa96b647495",
    "company": "NOVEX ORGANIZATION",
@@ -4896,6 +4872,24 @@
    "id": "e56866fce12eb4c9",
    "company": "NOVEX ORGANIZATION",
    "role": "🪩Customer Service Events Coordinator🪩",
+   "location": "Singapore"
+  },
+  "4c77182ae41e03a2": {
+   "id": "4c77182ae41e03a2",
+   "company": "NOVEX ORGANIZATION",
+   "role": "💫 Entry-Level Events Coordinator [Training Provided] 💫",
+   "location": "Singapore"
+  },
+  "360fa221d5da1afe": {
+   "id": "360fa221d5da1afe",
+   "company": "NOVEX ORGANIZATION",
+   "role": "👫 [Training Provided] Events Coordinator Executive",
+   "location": "Singapore"
+  },
+  "4db31b0a5256586a": {
+   "id": "4db31b0a5256586a",
+   "company": "NOVEX ORGANIZATION",
+   "role": "🏃🏻‍♂️‍➡️Event Coordinator [Entry level]",
    "location": "Singapore"
   },
   "eb2f0d9e26ece1c4": {
@@ -5088,30 +5082,6 @@
    "id": "1aca728806f340ed",
    "company": "AURATALENTSG",
    "role": "🧸 Campaign Operations Coordinator (Training Provided)",
-   "location": "Singapore"
-  },
-  "f8d54fdaacf45a08": {
-   "id": "f8d54fdaacf45a08",
-   "company": "ANRADUS PTE. LTD.",
-   "role": "Warehouse Coordinator (FMCG / Inventory & Logistics) #10633",
-   "location": "Islandwide"
-  },
-  "2f99c033c99c052a": {
-   "id": "2f99c033c99c052a",
-   "company": "RECRUIT EXPRESS PTE LTD",
-   "role": "Supply Chain Coordinator / Healthcare Environment - #HJZ",
-   "location": "Cairnhill"
-  },
-  "5b9db6e0a5b731ff": {
-   "id": "5b9db6e0a5b731ff",
-   "company": "TALENT FIRST PTE. LTD.",
-   "role": "Logistics Coordinator (West / 5 days work)",
-   "location": "Islandwide"
-  },
-  "ced7e2d82c7f583a": {
-   "id": "ced7e2d82c7f583a",
-   "company": "JOTUN (SINGAPORE) PTE LTD",
-   "role": "Logistics Coordinator",
    "location": "Singapore"
   }
  }
